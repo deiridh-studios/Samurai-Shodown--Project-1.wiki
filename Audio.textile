@@ -29,8 +29,10 @@ Stages:
 
 
 MENU:
-* "":/
-* "":/
-* "":/
-* "":/
-* "":/
+* "CONTINUE":https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Audio/Menu%20and%20Start/Samurai%20Shodown%20-%20CONTINUE.mp3/
+* "ENTER MENU":https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Audio/Menu%20and%20Start/Samurai%20Shodown%20-%20ENTER%20MENU.mp3/
+* "GAME OVER":https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Audio/Menu%20and%20Start/Samurai%20Shodown%20-%20GAME%20OVER.mp3/
+* "MENU SOUNDTRACK":https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Audio/Menu%20and%20Start/Samurai%20Shodown%20-%20MENU%20SOUNDTRACK.wav/
+* "SELECTING IN MENU":https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Audio/Menu%20and%20Start/Samurai%20Shodown%20-%20SELECTING%20IN%20MENU.mp3/
+* "SELECTING STAGE":https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Audio/Menu%20and%20Start/Samurai%20Shodown%20-%20SELECTING%20STAGE.mp3/
+* "START":https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Audio/Menu%20and%20Start/Samurai%20Shodown%20-%20START.mp3/
