@@ -1,6 +1,6 @@
 # Page Content
 
-1. Genre
+1. [Genre](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/wiki/General-Analysis#genre)
 2. Similar games
 3. Market positioning
 4. Technical profile
