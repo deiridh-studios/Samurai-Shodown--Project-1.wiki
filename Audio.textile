@@ -27,3 +27,10 @@ Stages:
 * "Ukyo - Japan":https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Audio/Stages%20Soundtracks/Samurai%20Shodown%20-%20Ukyo%20-%20Japan%20-%20With%20Referee's%20Voice.mp3/
 * "Wan-Fu - China":https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Audio/Stages%20Soundtracks/Samurai%20Shodown%20-%20Wan-Fu%20-%20China%20-%20With%20Referee's%20Voice.mp3/
 
+
+MENU:
+* "":/
+* "":/
+* "":/
+* "":/
+* "":/
