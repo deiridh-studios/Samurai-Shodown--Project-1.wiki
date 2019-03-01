@@ -1,5 +1,5 @@
-#AUDIO
-* "Fighters' Names":/
+# AUDIO
+* "Fighters' Names":https://github.com/deiridh-studios/Samurai-Shodown--Project-1/wiki/Audio/#Fighters’ Names/
 
 
 #Fighters' Names:
