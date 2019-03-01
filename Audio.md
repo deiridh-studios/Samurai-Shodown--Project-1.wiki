@@ -1,5 +1,7 @@
-* "Fighters' Names":https://github.com/deiridh-studios/Samurai-Shodown--Project-1/wiki/Audio/
-
+# Page Content:
+* "Fighters' Names":https://github.com/deiridh-studios/Samurai-Shodown--Project-1/wiki/Audio/FightersNames/
+* "Menu":https://github.com/deiridh-studios/Samurai-Shodown--Project-1/wiki/Audio/MENU/
+* "Stages":https://github.com/deiridh-studios/Samurai-Shodown--Project-1/wiki/Audio/Stages/
 ***
 
 
