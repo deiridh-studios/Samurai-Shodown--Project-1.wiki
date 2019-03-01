@@ -1,9 +1,9 @@
-* "Fighters' Names":https://github.com/deiridh-studios/Samurai-Shodown--Project-1/wiki/Audio/#Fighters’Names/
+* "Fighters' Names":https://github.com/deiridh-studios/Samurai-Shodown--Project-1/wiki/Audio/
 
 ***
 
 
-#Fighters' Names:
+# Fighters' Names:
 * "Charlotte":https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Audio/Characters%20Names/Samurai%20Shodown%20-%20Charlotte.mp3/
 * "Earthquake":https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Audio/Characters%20Names/Samurai%20Shodown%20-%20Earthquake.mp3/
 * "Galford":https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Audio/Characters%20Names/Samurai%20Shodown%20-%20Galford.mp3/
