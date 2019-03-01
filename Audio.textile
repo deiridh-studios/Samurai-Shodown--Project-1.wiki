@@ -1,4 +1,8 @@
-Fighters' Names:
+#AUDIO
+* "Fighters' Names":/
+
+
+#Fighters' Names:
 * "Charlotte":https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Audio/Characters%20Names/Samurai%20Shodown%20-%20Charlotte.mp3/
 * "Earthquake":https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Audio/Characters%20Names/Samurai%20Shodown%20-%20Earthquake.mp3/
 * "Galford":https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Audio/Characters%20Names/Samurai%20Shodown%20-%20Galford.mp3/
@@ -13,7 +17,7 @@ Fighters' Names:
 * "Wan Fu":https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Audio/Characters%20Names/Samurai%20Shodown%20-%20Wan%20Fu.mp3/
 
 
-Stages:
+#Stages:
 * "Charlotte - F.R.A":https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Audio/Stages%20Soundtracks/Samurai%20Shodown%20-%20Charlotte%20-%20F.R.A%20-%20With%20Referee's%20Voice.mp3/
 * "Earthquake - Texas":https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Audio/Stages%20Soundtracks/Samurai%20Shodown%20-%20Earthquake%20-%20Texas%20-%20Without%20Referee's%20Voice.mp3/
 * "Galford - San Francisco":https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Audio/Stages%20Soundtracks/Samurai%20Shodown%20-%20Galford%20-%20San%20Francisco%20-%20With%20Referee's%20Voice.mp3/
