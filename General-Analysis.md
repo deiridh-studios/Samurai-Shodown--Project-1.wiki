@@ -41,3 +41,37 @@ The last 2D fighting video game to make a huge impact before the release of Samu
 _Mortal Kombat (up) & Fatality of Mortal Kombat (down)_
 
 ***
+# Similar Games
+## Street Fighter II
+As seen in the brief history of the 2D fighting video game genre, Street Fighter II is one of the most important and influential video games that the history of video games have seen. The game released by Capcom as an [arcade video game](https://en.wikipedia.org/wiki/Arcade_game) in 1991 consists of the World Warrior tournament sponsored by [Bison](https://en.wikipedia.org/wiki/M._Bison), the main villain of the game who wants to use this tournament for his own benefits. This game was the one that achieved the popularity of the public, so every company tried to replicate it or make a better one (this is one of the main reasons Samurai Shodown was made). Samurai Shodown also has some similarities with Street Fighter II, such as a rooster of more than two characters to play, a world map that shows each character's location and some aspects of the story (like the close connection that the main villain and some playable character share), not to mention the similarities  of their design that share the main character of both games ([Ryu](https://en.wikipedia.org/wiki/Ryu_(Street_Fighter)) from Street Fighter II and[Haohmaru](https://snk.fandom.com/wiki/Haohmaru) from Samurai Shodown).
+
+![](https://i.ytimg.com/vi/X31NzB57phw/maxresdefault.jpg)![](https://cdn.wikimg.net/en/strategywiki/images/e/ea/SS_Haohmaru.png)
+
+_Ryu vs Bison in Street Fighter II (up) & Haohmaru from Samurai Shodown (down)_
+
+![](https://external-preview.redd.it/CSogdc1e7pFu3pG9SVRz1yGnuo6WWZN9EIWhiAoLiYk.jpg?width=1024&auto=webp&s=c68bac704c8fecfc95ab86d7ee2b1f031b7a0360)![](https://www.mobygames.com/images/shots/l/75577-samurai-shodown-sega-cd-screenshot-gen-an-vs-kyoshiro-battle.gif)
+
+_World map of Street Fighter II (up) & world map of Samurai Shodown (down)_
+
+## Fatal Fury
+[Fatal Fury: King of Fighters](https://en.wikipedia.org/wiki/Fatal_Fury:_King_of_Fighters) is the first 2D fighting video game made by [SNK](https://en.wikipedia.org/wiki/SNK) (the company that has also made Samurai Shodown) and was released as an arcade video game for the [Neo Geo system](https://en.wikipedia.org/wiki/Neo_Geo_(system)) (the system used in SNK video games) in 1991. This game consists of a tournament called "King of Fighters" which is sponsored by the main villain [Geese Howard](https://en.wikipedia.org/wiki/Geese_Howard), the sons of a fighter who Geese killed ten years ago helped join the tournament with a friend in order to get revenge. Even though this game is created by the same company, Fatal Fury almost has no similarities with Samurai Shodown (apart from the ones that share every 2D fighting video game of the time). However, Fatal Fury has some singular aspects that Samurai Shodown will also have, for example the combos aren't shown in the arcade machine like most of the fighting games, but instead, they are shown throughout the game between fights.
+
+![](https://i.ytimg.com/vi/bG-4ZwWJPQw/hqdefault.jpg)
+
+_Fatal Fury: King of fighters_
+
+## Shogun Warriors
+One of the most similar video games to Samurai Shodown is [Shogun Warriors](https://en.wikipedia.org/wiki/Shogun_Warriors_(video_game)), created by [Kaneko](https://en.wikipedia.org/wiki/Kaneko) in 1992 as an arcade game. This game, even though it wasn't as popular as Samurai Shodown has a lot of ideas and concepts that the latter game would pick up later and perfection them. The first and most obvious similarity between the two games is the art and the setting (both games are set in the feudal era of Japan), the art is so similar that some characters of both games are quite similar (such as Ninja from Shogun Warriors and [Hanzo](https://snk.fandom.com/wiki/Hanzo_Hattori) from Samurai Shodown). Also, both games have weapons that change depending on the character (a characteristic that was quite unusual in the 2D fighting video games of the time) and the inclusion of blood after attacks.
+
+![](https://i.ytimg.com/vi/ZTm5JoX6K2g/maxresdefault.jpg)![](https://cdn.wikimg.net/en/strategywiki/images/e/e5/SS_Hanzo.png)
+
+_Ninja in Shogun Warriors (up) & Hanzo from Samurai Shodown (down)_
+
+## Art of Fighting
+Another game by SNK that was made before Samurai Shodown is [Art of Fighting](https://snk.fandom.com/wiki/Art_of_Fighting), this game was released in 1992 as an arcade game that uses the Neo Geo system. The game consists of the search of [Ryo](https://snk.fandom.com/wiki/Ryo_Sakazaki)'s sister, who has been kidnapped by [Mr. Big](https://snk.fandom.com/wiki/Mr._Big). Ryo, with the help of a friend will fight with some people in order to find his sister and defeat Mr. Big. This game contains two characteristics that Samurai Shodown will improve, the first one is the camera zoom that happens in the fights depending on the attacks used. On the other hand, the second characteristic is the spirit gauge, which will evolve in Samurai Shodown into the [pow bar or rage gauge](https://samurai-shodown.fandom.com/wiki/Rage_Gauge), even though the spirit gauge doesn't have almost anything in common with the later rage gauge, the inclusion of a bar that increases or decreases depending on the attacks and that makes these ones stronger is a concept that wasn't common in the time.
+
+![](https://www.culturaneogeo.com/personajes2/mr%20big/114169-art-of-fighting-neo-geo-screenshot-ryo-vs-mr-big-1s.png)![](https://www.retrogamer.net/wp-content/uploads/2013/10/sams1ih2.jpg)
+
+_Ryo vs Mr. Big in Art of fighting (left) & battle of Samurai Shodown (right)_
+
+***
