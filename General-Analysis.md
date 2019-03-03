@@ -1,7 +1,11 @@
 # Page Content
 
 1. [Genre](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/wiki/General-Analysis#genre)
-2. Similar games
+2. [Similar games](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/wiki/General-Analysis#similar-games)
+    *  [Street Fighter II](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/wiki/General-Analysis#street-fighter-ii)
+    *  [Fatal Fury](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/wiki/General-Analysis#fatal-fury)
+    *  [Shogun Warriors](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/wiki/General-Analysis#shogun-warriors)
+    *  [Art of Fighting](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/wiki/General-Analysis#art-of-fighting)
 3. Market positioning
 4. Technical profile
 5. History of the game
