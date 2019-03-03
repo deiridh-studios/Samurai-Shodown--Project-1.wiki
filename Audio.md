@@ -21,25 +21,25 @@
 
 ***
 # Stages:
-* "Charlotte - F.R.A":https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Audio/Stages%20Soundtracks/Samurai%20Shodown%20-%20Charlotte%20-%20F.R.A%20-%20With%20Referee's%20Voice.mp3/
-* "Earthquake - Texas":https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Audio/Stages%20Soundtracks/Samurai%20Shodown%20-%20Earthquake%20-%20Texas%20-%20Without%20Referee's%20Voice.mp3/
-* "Galford - San Francisco":https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Audio/Stages%20Soundtracks/Samurai%20Shodown%20-%20Galford%20-%20San%20Francisco%20-%20With%20Referee's%20Voice.mp3/
-* "Gen-An - Onigami Isle":https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Audio/Stages%20Soundtracks/Samurai%20Shodown%20-%20Gen-An%20-%20Onigami%20Isle%20-%20With%20Referee's%20Voice.mp3/
-* "Hanzo - Japan":https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Audio/Stages%20Soundtracks/Samurai%20Shodown%20-%20Hanzo%20-%20Japan%20-%20With%20Referee's%20Voice.mp3/
-* "Haohmaru - Japan":https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Audio/Stages%20Soundtracks/Samurai%20Shodown%20-%20Haohmaru%20-%20Japan%20-%20With%20Referee's%20Voice.mp3/
-* "Jubei - Japan":https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Audio/Stages%20Soundtracks/Samurai%20Shodown%20-%20Jubei%20-%20Japan%20-%20With%20Referee's%20Voice.mp3/
-* "Kyoshiro - Tokio":https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Audio/Stages%20Soundtracks/Samurai%20Shodown%20-%20Kyoshiro%20-%20Tokio%20-%20With%20Referee's%20Voice.mp3/
-* "Nakoruru - Hokaiddo":https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Audio/Stages%20Soundtracks/Samurai%20Shodown%20-%20Nakoruru%20-%20Hokaiddo%20-%20With%20Referee's%20Voice.mp3/
-* "Tam Tam - Greenvale":https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Audio/Stages%20Soundtracks/Samurai%20Shodown%20-%20Tam%20Tam%20-%20Greenvale%20-%20With%20Referee's%20Voice.mp3/
-* "Ukyo - Japan":https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Audio/Stages%20Soundtracks/Samurai%20Shodown%20-%20Ukyo%20-%20Japan%20-%20With%20Referee's%20Voice.mp3/
-* "Wan-Fu - China":https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Audio/Stages%20Soundtracks/Samurai%20Shodown%20-%20Wan-Fu%20-%20China%20-%20With%20Referee's%20Voice.mp3/
+* [Charlotte - F.R.A](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Audio/Stages%20Soundtracks/Samurai%20Shodown%20-%20Charlotte%20-%20F.R.A%20-%20With%20Referee's%20Voice.mp3/)
+* [Earthquake - Texas](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Audio/Stages%20Soundtracks/Samurai%20Shodown%20-%20Earthquake%20-%20Texas%20-%20Without%20Referee's%20Voice.mp3/)
+* [Galford - San Francisco](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Audio/Stages%20Soundtracks/Samurai%20Shodown%20-%20Galford%20-%20San%20Francisco%20-%20With%20Referee's%20Voice.mp3/)
+* [Gen-An - Onigami Isle](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Audio/Stages%20Soundtracks/Samurai%20Shodown%20-%20Gen-An%20-%20Onigami%20Isle%20-%20With%20Referee's%20Voice.mp3/)
+* [Hanzo - Japan](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Audio/Stages%20Soundtracks/Samurai%20Shodown%20-%20Hanzo%20-%20Japan%20-%20With%20Referee's%20Voice.mp3/)
+* [Haohmaru - Japan](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Audio/Stages%20Soundtracks/Samurai%20Shodown%20-%20Haohmaru%20-%20Japan%20-%20With%20Referee's%20Voice.mp3/)
+* [Jubei - Japan](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Audio/Stages%20Soundtracks/Samurai%20Shodown%20-%20Jubei%20-%20Japan%20-%20With%20Referee's%20Voice.mp3/)
+* [Kyoshiro - Tokio](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Audio/Stages%20Soundtracks/Samurai%20Shodown%20-%20Kyoshiro%20-%20Tokio%20-%20With%20Referee's%20Voice.mp3/)
+* [Nakoruru - Hokaiddo](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Audio/Stages%20Soundtracks/Samurai%20Shodown%20-%20Nakoruru%20-%20Hokaiddo%20-%20With%20Referee's%20Voice.mp3/)
+* [Tam Tam - Greenvale](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Audio/Stages%20Soundtracks/Samurai%20Shodown%20-%20Tam%20Tam%20-%20Greenvale%20-%20With%20Referee's%20Voice.mp3/)
+* [Ukyo - Japan](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Audio/Stages%20Soundtracks/Samurai%20Shodown%20-%20Ukyo%20-%20Japan%20-%20With%20Referee's%20Voice.mp3/)
+* [Wan-Fu - China](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Audio/Stages%20Soundtracks/Samurai%20Shodown%20-%20Wan-Fu%20-%20China%20-%20With%20Referee's%20Voice.mp3/)
 
-
-MENU:
-* "CONTINUE":https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Audio/Menu%20and%20Start/Samurai%20Shodown%20-%20CONTINUE.mp3/
-* "ENTER MENU":https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Audio/Menu%20and%20Start/Samurai%20Shodown%20-%20ENTER%20MENU.mp3/
-* "GAME OVER":https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Audio/Menu%20and%20Start/Samurai%20Shodown%20-%20GAME%20OVER.mp3/
-* "MENU SOUNDTRACK":https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Audio/Menu%20and%20Start/Samurai%20Shodown%20-%20MENU%20SOUNDTRACK.wav/
-* "SELECTING IN MENU":https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Audio/Menu%20and%20Start/Samurai%20Shodown%20-%20SELECTING%20IN%20MENU.mp3/
-* "SELECTING STAGE":https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Audio/Menu%20and%20Start/Samurai%20Shodown%20-%20SELECTING%20STAGE.mp3/
-* "START":https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Audio/Menu%20and%20Start/Samurai%20Shodown%20-%20START.mp3/
+***
+# Menu:
+* [CONTINUE](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Audio/Menu%20and%20Start/Samurai%20Shodown%20-%20CONTINUE.mp3/)
+* [ENTER MENU](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Audio/Menu%20and%20Start/Samurai%20Shodown%20-%20ENTER%20MENU.mp3/)
+* [GAME OVER](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Audio/Menu%20and%20Start/Samurai%20Shodown%20-%20GAME%20OVER.mp3/)
+* [MENU SOUNDTRACK](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Audio/Menu%20and%20Start/Samurai%20Shodown%20-%20MENU%20SOUNDTRACK.wav/)
+* [SELECTING IN MENU](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Audio/Menu%20and%20Start/Samurai%20Shodown%20-%20SELECTING%20IN%20MENU.mp3/)
+* [SELECTING STAGE](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Audio/Menu%20and%20Start/Samurai%20Shodown%20-%20SELECTING%20STAGE.mp3/)
+* [START](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Audio/Menu%20and%20Start/Samurai%20Shodown%20-%20START.mp3/)
