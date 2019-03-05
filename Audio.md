@@ -50,6 +50,53 @@
 * [Ukyo](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Audio/Characters%20Names/Samurai%20Shodown%20-%20Ukyo.wav/)
 * [Wan Fu](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Audio/Characters%20Names/Samurai%20Shodown%20-%20Wan%20Fu.wav/)
 
+## Characters FX:
+### Common
+* [A (with contact)](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Audio/Characters%20Sounds/Common/Samurai%20Shodown%20-%20A%20-%20Contact.wav/)
+* [A (without contact)](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Audio/Characters%20Sounds/Common/Samurai%20Shodown%20-%20A%20-%20Without%20Contact.wav/)
+* [Attack Protection](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Audio/Characters%20Sounds/Common/Samurai%20Shodown%20-%20Attack%20Protection.wav/)
+* [Attack Protection 2](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Audio/Characters%20Sounds/Common/Samurai%20Shodown%20-%20Attack%20Protection%202.wav/)
+* [B (fast, without contact)](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Audio/Characters%20Sounds/Common/Samurai%20Shodown%20-%20B%20(fast)-%20Without%20Contact.wav/)
+* [B (with contact)](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Audio/Characters%20Sounds/Common/Samurai%20Shodown%20-%20B%20-%20Contact.wav/)
+* [B (without contact)](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Audio/Characters%20Sounds/Common/Samurai%20Shodown%20-%20B%20-%20Without%20Contact.wav/)
+* [Coin](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Audio/Characters%20Sounds/Common/Samurai%20Shodown%20-%20Coin.wav/)
+* [Down Attack](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Audio/Characters%20Sounds/Common/Samurai%20Shodown%20-%20Down%20Attack.wav/)
+* [Draw Swords Start or Attack Protection](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Audio/Characters%20Sounds/Common/Samurai%20Shodown%20-%20Draw%20Swords%20Start%20or%20Attack%20Protection.wav/)
+* [Draw Swords](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Audio/Characters%20Sounds/Common/Samurai%20Shodown%20-%20Draw%20Swords.wav/)
+* [Drop Swords](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Audio/Characters%20Sounds/Common/Samurai%20Shodown%20-%20Drop%20Swords.wav/)
+* [Fall Down](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Audio/Characters%20Sounds/Common/Samurai%20Shodown%20-%20Fall%20Down.wav/)
+* [Jump without Floor Sound](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Audio/Characters%20Sounds/Common/Samurai%20Shodown%20-%20Jump%20without%20Floor%20Sound.wav/)
+* [Jump](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Audio/Characters%20Sounds/Common/Samurai%20Shodown%20-%20Jump.wav)
+* [Take Swords](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Audio/Characters%20Sounds/Common/Samurai%20Shodown%20-%20Take%20Sword.wav/)
+* [Throw Up](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Audio/Characters%20Sounds/Common/Samurai%20Shodown%20-%20Throw%20Up.wav/)
+* [When player touches the floor after a Jump](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Audio/Characters%20Sounds/Common/Samurai%20Shodown%20-%20When%20player%20touches%20the%20floor%20after%20a%20Jump.wav/)
+
+### Gen An
+* [Buzz Saw](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Audio/Characters%20Sounds/Gen%20An/Samurai%20Shodown%20-%20Gen%20An%20-%20Buzz%20Saw.wav/)
+* [Final Falling](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Audio/Characters%20Sounds/Gen%20An/Samurai%20Shodown%20-%20Gen%20An%20-%20Final%20Falling.wav/)
+* [Going Down Attack](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Audio/Characters%20Sounds/Gen%20An/Samurai%20Shodown%20-%20Gen%20An%20-%20Going%20Down%20Attack.wav/)
+* [Hitted 1](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Audio/Characters%20Sounds/Gen%20An/Samurai%20Shodown%20-%20Gen%20An%20-%20Hitted%201.wav/)
+* [Hitted 2](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Audio/Characters%20Sounds/Gen%20An/Samurai%20Shodown%20-%20Gen%20An%20-%20Hitted%202.wav/)
+* [Jump](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Audio/Characters%20Sounds/Gen%20An/Samurai%20Shodown%20-%20Gen%20An%20-%20Jump.wav/)
+* [Celebration](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Audio/Characters%20Sounds/Gen%20An/Samurai%20Shodown%20-%20Gen%20An%20-%20Long%20Celebration.wav/)
+* [Poison Blizzard](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Audio/Characters%20Sounds/Gen%20An/Samurai%20Shodown%20-%20Gen%20An%20-%20Poison%20Blizzard.wav/)
+
+### Galford
+* [A & Jump (with contact)](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Audio/Characters%20Sounds/Galford/Samurai%20Shodown%20-%20Galford%20-%20A%20Jumping%20with%20Contact.wav/)
+* [A & Jump (without contact)](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Audio/Characters%20Sounds/Galford/Samurai%20Shodown%20-%20Galford%20-%20A%20Jumping.wav/)
+* [Celebration](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Audio/Characters%20Sounds/Galford/Samurai%20Shodown%20-%20Galford%20-%20Celebration.wav/)
+* [Fake Wood](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Audio/Characters%20Sounds/Galford/Samurai%20Shodown%20-%20Galford%20-%20Fake%20Wood.wav/)
+* [Final Falling](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Audio/Characters%20Sounds/Galford/Samurai%20Shodown%20-%20Galford%20-%20Final%20Falling.wav/)
+* [Hitted](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Audio/Characters%20Sounds/Galford/Samurai%20Shodown%20-%20Galford%20-%20Hitted.wav/)
+* [Long Attack With Sword](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Audio/Characters%20Sounds/Galford/Samurai%20Shodown%20-%20Galford%20-%20Long%20Attack%20with%20Sword.wav/)
+* [Long Attack](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Audio/Characters%20Sounds/Galford/Samurai%20Shodown%20-%20Galford%20-%20Long%20Attack.wav/)
+* [Mad Dog](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Audio/Characters%20Sounds/Galford/Samurai%20Shodown%20-%20Galford%20-%20Mad%20Dog.wav/)
+* [Plasma Blade](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Audio/Characters%20Sounds/Galford/Samurai%20Shodown%20-%20Galford%20-%20Plasma%20Blade.wav/)
+* [Rush Dog](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Audio/Characters%20Sounds/Galford/Samurai%20Shodown%20-%20Galford%20-%20Rush%20Dog.wav/)
+* [Strike Heads](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Audio/Characters%20Sounds/Galford/Samurai%20Shodown%20-%20Galford%20-%20Strike%20Heads.wav/)
+* [Swadow Replica](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Audio/Characters%20Sounds/Galford/Samurai%20Shodown%20-%20Galford%20-%20Swadow%20Replica.wav/)
+
+
 ***
 
 # Others
