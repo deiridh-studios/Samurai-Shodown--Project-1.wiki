@@ -6,7 +6,7 @@
     *  [Fatal Fury](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/wiki/General-Analysis#fatal-fury)
     *  [Shogun Warriors](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/wiki/General-Analysis#shogun-warriors)
     *  [Art of Fighting](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/wiki/General-Analysis#art-of-fighting)
-3. Market positioning
+3. [Market positioning](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/wiki/General-Analysis#market-positioning)
 4. Technical profile
 5. History of the game
 
