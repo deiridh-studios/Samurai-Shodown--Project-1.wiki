@@ -79,3 +79,39 @@ Another game by SNK that was made before Samurai Shodown is [Art of Fighting](ht
 _Ryo vs Mr. Big in Art of fighting (left) & battle of Samurai Shodown (right)_
 
 ***
+# Market positioning
+Samurai Shodown (or Samurai Spirits as it's called in Japan) was released in 1993 in Japan as an arcade using the Neo Geo system as all the SNK games, also known as Neo Geo MDS (Multi Video System). The game was a quickly success, in the same year it was released worldwide and also it was sold a version for the Neo Geo AES (Advanced Entertainment System), a home console version of the Neo Geo MDS, then in the next year, the game ended up winning lots of awards in Japan.
+
+> [Advertisement of Samurai Shodown for Neo Geo in youtube](https://www.youtube.com/watch?v=W0cbd3HhVBA&feature=youtu.be)
+
+![](https://upload.wikimedia.org/wikipedia/commons/thumb/d/d5/Neo_Geo_full_on.png/270px-Neo_Geo_full_on.png)![](https://upload.wikimedia.org/wikipedia/commons/thumb/8/8e/Neo-Geo-AES-Console-Set.png/375px-Neo-Geo-AES-Console-Set.png)
+
+_Neo Geo MDS (left) & Neo Geo AES (right)_
+
+Samurai Shodown was such a success, that in 1994 (one year after its release), there was made an anime film called [Samurai Shodown: The Motion Picture](https://en.wikipedia.org/wiki/Samurai_Shodown:_The_Motion_Picture). After a year this film was released also in the United States, and in 1999 a sequel was made in the format of 2 OVAs (Original Video Animation) that was never released outside of Japan. Even though there was a sequel, the critics of the first movie weren't really good, having a 4.4 out of 10 in the [IMDb website](https://www.imdb.com/title/tt0148699/).
+
+> [Trailer of Samurai Shodown: The Motion Picture in youtube](https://www.youtube.com/watch?v=xBAi-B7yueE)
+
+![](https://hg101.kontek.net/samuraishodown/animess1coverus.jpg)![](https://hg101.kontek.net/samuraishodown/animess1coverjp1a.jpg)![](https://hg101.kontek.net/samuraishodown/animess1-06a.jpg)
+
+_American DVD cover (left), Japanese VHS cover (middle) & screenshot of the movie (right)_
+
+Even though a lot of versions for diferents platforms were made of the game, most of them were censored because of the critics that violent fighting video games such as Mortal Kombat had (even the games for the Neo Geo outside of Japan were censored). Because of that reason, in some versions the blood was either eliminated or had a different color, the dialogs were changed, some animations were eliminated or changed, the Japanese voices were eliminated and some characters were eliminated. This, of course, wasn't pleasant for the people who bought those versions in order to be able to play in their homes the arcade game. This censor is considered by some people as the birth of the modchips that enabled the players to avoid the censorship.
+
+> [Advertisement of Samurai Shodown for Super Famicon in youtube](https://www.youtube.com/watch?v=JYHMa9AGz3w&feature=youtu.be)
+
+![](https://hg101.kontek.net/samuraishodown/ss1-comp-neogeo.png)![](https://hg101.kontek.net/samuraishodown/ss1-comp-segacd.png)
+
+_A battle between Haohmaru and Ukyo (the refereree is censored): Neo Geo version (left) & Genesis version (right)_
+
+![](https://hg101.kontek.net/samuraishodown/ss1-12.png)![](https://gamefaqs.akamaized.net/screens/a/5/7/gfs_51500_2_1_mid.jpg)
+
+_The playable characters: Neo Geo version (left) & Genesis version (right)_
+
+However, despite all the censorship, Samurai Shodown gained some popularity around the world and made a sequel called [Samurai Shodown II](https://snk.fandom.com/wiki/Samurai_Shodown_II). After Samurai Shodown II, SNK has been making more games, and even though the main focus has been fighting video games, the Samurai Shodown series has had a few mobile games, an [rpg game](https://snk.fandom.com/wiki/Shinsetsu_Samurai_Spirits:_Bushid%C5%8D_Retsuden) and even a [visual novel](https://snk.fandom.com/wiki/Nakoruru:_Ano_Hito_kara_no_Okurimono). Nowadays, Samurai Shodown is still alive and is going to release a [new game](https://snk.fandom.com/wiki/Samurai_Shodown_(2019)) the summer of 2019.
+
+![](https://gonintendo.com/system/file_uploads/uploads/000/039/954/original/l_5a71544b10035.jpg)![](https://i.ytimg.com/vi/0fIBqMjMDtk/hqdefault.jpg)
+
+_Samurai Shodown II (up) & Samurai Shodown 2019 (down)_
+
+***
