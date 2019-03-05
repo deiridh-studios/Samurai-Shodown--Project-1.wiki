@@ -167,6 +167,51 @@
 * [Kamui Mutsube](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Audio/Characters%20Sounds/Nakoruru/Samurai%20Shodown%20-%20Nakoruru%20-%20Kamui%20Mutsube.wav/)
 * [When touches de floor after a Kamui Mutsube](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Audio/Characters%20Sounds/Nakoruru/Samurai%20Shodown%20-%20Nakoruru%20-%20When%20touches%20de%20floor%20after%20a%20Kamui%20Mutsube.wav/)
 
+### Wan Fu
+* [Celebration](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Audio/Characters%20Sounds/Wan%20Fu/Samurai%20Shodown%20-%20Wan%20Fu%20-%20Celebration.wav/)
+* [Confucius Exploding Wave](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Audio/Characters%20Sounds/Wan%20Fu/Samurai%20Shodown%20-%20Wan%20Fu%20-%20Confucius%20Exploding%20Wave.wav/)
+* [Confucius Slicing Gust](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Audio/Characters%20Sounds/Wan%20Fu/Samurai%20Shodown%20-%20Wan%20Fu%20-%20Confucius%20Slicing%20Gust.wav/)
+* [Final Falling](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Audio/Characters%20Sounds/Wan%20Fu/Samurai%20Shodown%20-%20Wan%20Fu%20-%20Final%20Falling.wav/)
+* [Hitted 1](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Audio/Characters%20Sounds/Wan%20Fu/Samurai%20Shodown%20-%20Wan%20Fu%20-%20Hitted.wav/)
+* [Hitted 2](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Audio/Characters%20Sounds/Wan%20Fu/Samurai%20Shodown%20-%20Wan%20Fu%20-%20Hitted%202.wav/)
+
+### Jubei
+* [Celebration](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Audio/Characters%20Sounds/Jubei/Samurai%20Shodown%20-%20Jubei%20-%20Celebration.wav/)
+* [Final Falling](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Audio/Characters%20Sounds/Jubei/Samurai%20Shodown%20-%20Jubei%20-%20Final%20Falling.wav/)
+* [Hasso Happa](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Audio/Characters%20Sounds/Jubei/Samurai%20Shodown%20-%20Jubei%20-%20Hasso%20Happa.wav/)
+* [Hitted 1](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Audio/Characters%20Sounds/Jubei/Samurai%20Shodown%20-%20Jubei%20-%20Hitten%201.wav/)
+* [Hitted 2](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Audio/Characters%20Sounds/Jubei/Samurai%20Shodown%20-%20Jubei%20-%20Hitten%202.wav/)
+* [Nikkaku Ratoh (when touches a player)](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Audio/Characters%20Sounds/Jubei/Samurai%20Shodown%20-%20Jubei%20-%20Nikkaku%20Ratoh%20(when%20touches%20a%20player).wav/)
+* [Nikkaku Ratoh](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Audio/Characters%20Sounds/Jubei/Samurai%20Shodown%20-%20Jubei%20-%20Nikkaku%20Ratoh.wav/)
+* [Shigetsu Toh](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Audio/Characters%20Sounds/Jubei/Samurai%20Shodown%20-%20Jubei%20-%20Shigetsu%20Toh.wav/)
+
+### Hanzo
+* [A (long)](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Audio/Characters%20Sounds/Hanzo/Samurai%20Shodown%20-%20Hanzo%20-%20A%20(long).wav/)
+* [Ahh](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Audio/Characters%20Sounds/Hanzo/Samurai%20Shodown%20-%20Hanzo%20-%20Ahh.wav/)
+* [Bakugen Ryu](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Audio/Characters%20Sounds/Hanzo/Samurai%20Shodown%20-%20Hanzo%20-%20Bakugen%20Ryu.wav/)
+* [Bullhead Blast](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Audio/Characters%20Sounds/Hanzo/Samurai%20Shodown%20-%20Hanzo%20-%20Bullhead%20Blast.wav/)
+* [Celebration 1](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Audio/Characters%20Sounds/Hanzo/Samurai%20Shodown%20-%20Hanzo%20-%20Celebration%201.wav/)
+* [Celebration 2](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Audio/Characters%20Sounds/Hanzo/Samurai%20Shodown%20-%20Hanzo%20-%20Celebration%202.wav/)
+* [Final Falling](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Audio/Characters%20Sounds/Hanzo/Samurai%20Shodown%20-%20Hanzo%20-%20Final%20Falling.wav/)
+* [Hitted](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Audio/Characters%20Sounds/Hanzo/Samurai%20Shodown%20-%20Hanzo%20-%20Hitten%201.wav/)
+* [Ninja Twirl](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Audio/Characters%20Sounds/Hanzo/Samurai%20Shodown%20-%20Hanzo%20-%20Ninja%20Twirl.wav/)
+* [Ninpo Kage Bunshin](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Audio/Characters%20Sounds/Hanzo/Samurai%20Shodown%20-%20Hanzo%20-%20Ninpo%20Kage%20Bunshin.wav/)
+* [Reppu Shuriken](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Audio/Characters%20Sounds/Hanzo/Samurai%20Shodown%20-%20Hanzo%20-%20Reppu%20Shuriken.wav/)
+* [Throw Up](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Audio/Characters%20Sounds/Hanzo/Samurai%20Shodown%20-%20Hanzo%20-%20Throw%20Up.wav/)
+
+### Kyoshiro
+* [Caught](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Audio/Characters%20Sounds/Kyoshiro/Samurai%20Shodown%20-%20Kyoshiro%20-%20Caught.wav/)
+* [Chobi Jishi](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Audio/Characters%20Sounds/Kyoshiro/Samurai%20Shodown%20-%20Kyoshiro%20-%20Chobi%20Jishi.wav/)
+* [Fast Jump](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Audio/Characters%20Sounds/Kyoshiro/Samurai%20Shodown%20-%20Kyoshiro%20-%20Fast%20Jump.wav/)
+* [Final Falling](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Audio/Characters%20Sounds/Kyoshiro/Samurai%20Shodown%20-%20Kyoshiro%20-%20Final%20Falling.wav/)
+* [Fire Fan](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Audio/Characters%20Sounds/Kyoshiro/Samurai%20Shodown%20-%20Kyoshiro%20-%20Fire%20Fan.wav/)
+* [Flame Fandango](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Audio/Characters%20Sounds/Kyoshiro/Samurai%20Shodown%20-%20Kyoshiro%20-%20Flame%20Fandango.wav/)
+* [Going Down Attack](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Audio/Characters%20Sounds/Kyoshiro/Samurai%20Shodown%20-%20Kyoshiro%20-%20Going%20Down%20Attack.wav/)
+* [Hitted](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Audio/Characters%20Sounds/Kyoshiro/Samurai%20Shodown%20-%20Kyoshiro%20-%20Hitted%201.wav/)
+* [Jump](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Audio/Characters%20Sounds/Kyoshiro/Samurai%20Shodown%20-%20Kyoshiro%20-%20Jump.wav/)
+* [Celebration](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Audio/Characters%20Sounds/Kyoshiro/Samurai%20Shodown%20-%20Kyoshiro%20-%20Long%20Celebration.wav/)
+* [Rotating Slash](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Audio/Characters%20Sounds/Kyoshiro/Samurai%20Shodown%20-%20Kyoshiro%20-%20Rotating%20Slash.wav/)
+
 ***
 
 # Others
