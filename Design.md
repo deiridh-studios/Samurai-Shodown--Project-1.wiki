@@ -26,3 +26,7 @@ Finally when she beats Amakusa, she can return to her land knowing that the natu
 
 •	**Wan-Fu:** this character is based on a warrior of the Sanada Ten Braves, a old Japanese group of ninjas. Wan-Fu is a rich character who is from a noble family from China. With his strategies and army he plans to domain all china. When this warrior hears that a group of powerful fighters is going to Japan he decides to go and recruit all of them and for that he fights each one and finally ends up killing Amakusa. Then he decides that no warrior in Japan is powerful enough to be recruited and he ends up going back to his country.
 ![](https://vignette.wikia.nocookie.net/snk/images/b/ba/Wanfu-sen.jpg/revision/latest/scale-to-width-down/230?cb=20170920075046&path-prefix=es)
+
+•	Tam Tam: he is the best warrior of his tribe called  Green Hell, the ancient ones in the tribe figured out that their magic stone “Palenke Stone” is missing and because of that the tribe is in agony to survive due the lack of the magic rock. So this warrior decides to recover the stone. This is the magic stone that Amakusa uses to create more demon power, Tam Tam must beat all the warriors in Japan and finally confront Amakusa. He end up killing Amakusa and getting back the Palenke Stone to his tribe.
+
+![](https://vignette.wikia.nocookie.net/snk/images/2/26/Tamtam-samurai-shodown-6-tenka-artwork.jpg/revision/latest/scale-to-width-down/230?cb=20170920085134&path-prefix=es)
