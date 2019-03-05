@@ -1,7 +1,7 @@
 # Page Content:
 1. [Menu](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/wiki/Audio/MENU/)
 2. [Stages](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/wiki/Audio/Stages/)
-3. [Fighters'](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/wiki/Audio/Fighters/)
+3. [Fighters](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/wiki/Audio/Fighters/)
      * [Fighters' Names](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/wiki/Audio/FightersNames/)
      * [Fighters' Names](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/wiki/Audio/FightersNames/)
 4. [Others](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/wiki/Audio/Others/)
@@ -96,6 +96,53 @@
 * [Strike Heads](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Audio/Characters%20Sounds/Galford/Samurai%20Shodown%20-%20Galford%20-%20Strike%20Heads.wav/)
 * [Swadow Replica](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Audio/Characters%20Sounds/Galford/Samurai%20Shodown%20-%20Galford%20-%20Swadow%20Replica.wav/)
 
+### Haohmaru
+* [A (without contact)](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Audio/Characters%20Sounds/Haohmaru/Samurai%20Shodown%20-%20Haohmaru%20-%20A%20-%20Without%20Touching.wav/)
+* [Caught](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Audio/Characters%20Sounds/Haohmaru/Samurai%20Shodown%20-%20Haohmaru%20-%20Caught.wav/)
+* [Final Falling](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Audio/Characters%20Sounds/Haohmaru/Samurai%20Shodown%20-%20Haohmaru%20-%20Final%20Falling.wav/)
+* [Hitted 1](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Audio/Characters%20Sounds/Haohmaru/Samurai%20Shodown%20-%20Haohmaru%20-%20Hitted%201.wav/)
+* [Hitted 2](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Audio/Characters%20Sounds/Haohmaru/Samurai%20Shodown%20-%20Haohmaru%20-%20Hitted%202.wav/)
+* [Ougi Kogetsu Zan](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Audio/Characters%20Sounds/Haohmaru/Samurai%20Shodown%20-%20Haohmaru%20-%20Ougi%20Kogetsu%20Zan.wav/)
+* [Ougi Senpuu Retsu Zan](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Audio/Characters%20Sounds/Haohmaru/Samurai%20Shodown%20-%20Haohmaru%20-%20Ougi%20Senpuu%20Retsu%20Zan.wav/)
+* [Reverence Celebration](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Audio/Characters%20Sounds/Haohmaru/Samurai%20Shodown%20-%20Haohmaru%20-%20Reverence%20Celebration.wav/)
+* [Sword Celebration](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Audio/Characters%20Sounds/Haohmaru/Samurai%20Shodown%20-%20Haohmaru%20-%20Sword%20Celebration.wav/)
+
+### Ukyo
+* [A & Jump](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Audio/Characters%20Sounds/Ukyo/Samurai%20Shodown%20-%20Ukyo%20-%20A%20Jumping.wav/)
+* [Final Falling](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Audio/Characters%20Sounds/Ukyo/Samurai%20Shodown%20-%20Ukyo%20-%20Final%20Falling.wav/)
+* [Hitted 1](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Audio/Characters%20Sounds/Ukyo/Samurai%20Shodown%20-%20Ukyo%20-%20Hitted%201.wav/)
+* [Hitted 2](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Audio/Characters%20Sounds/Ukyo/Samurai%20Shodown%20-%20Ukyo%20-%20Hitted%202.wav/)
+* [Jump](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Audio/Characters%20Sounds/Ukyo/Samurai%20Shodown%20-%20Ukyo%20-%20Jump.wav/)
+* [Long Celebration (sword)](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Audio/Characters%20Sounds/Ukyo/Samurai%20Shodown%20-%20Ukyo%20-%20Long%20Celebration%20(sword).wav/)
+* [Short Celebration](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Audio/Characters%20Sounds/Ukyo/Samurai%20Shodown%20-%20Ukyo%20-%20Short%20Celebration.wav/)
+* [Sasame Yuki](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Audio/Characters%20Sounds/Ukyo/Samurai%20Shodown%20-%20Ukyo%20-%20Sasame%20Yuki.wav/)
+* [Tsubame Gaeshi](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Audio/Characters%20Sounds/Ukyo/Samurai%20Shodown%20-%20Ukyo%20-%20Tsubame%20Gaeshi.wav/)
+
+### Charlotte
+* [A (fast)](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Audio/Characters%20Sounds/Charlotte/Samurai%20Shodown%20-%20Charlotte%20-%20A%20(fast).wav/)
+* [Attack from Down](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Audio/Characters%20Sounds/Charlotte/Samurai%20Shodown%20-%20Charlotte%20-%20Attack%20from%20Down.wav/)
+* [Celebration](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Audio/Characters%20Sounds/Charlotte/Samurai%20Shodown%20-%20Charlotte%20-%20Celebration.wav/)
+* [Final Falling](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Audio/Characters%20Sounds/Charlotte/Samurai%20Shodown%20-%20Charlotte%20-%20Final%20Falling.wav/)
+* [Hitten 1](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Audio/Characters%20Sounds/Charlotte/Samurai%20Shodown%20-%20Charlotte%20-%20Hitten%201.wav/)
+* [Hitten 2](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Audio/Characters%20Sounds/Charlotte/Samurai%20Shodown%20-%20Charlotte%20-%20Hitten%202.wav/)
+* [Jumping Attack](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Audio/Characters%20Sounds/Charlotte/Samurai%20Shodown%20-%20Charlotte%20-%20Jumping%20Attack.wav/)
+* [Power Gradiation](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Audio/Characters%20Sounds/Charlotte/Samurai%20Shodown%20-%20Charlotte%20-%20Power%20Gradiation.wav/)
+* [Splash Fount](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Audio/Characters%20Sounds/Charlotte/Samurai%20Shodown%20-%20Charlotte%20-%20Splash%20Fount.wav/)
+* [Triangle Attack 1](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Audio/Characters%20Sounds/Charlotte/Samurai%20Shodown%20-%20Charlotte%20-%20Triangle%20Attack%201.wav/)
+* [Triangle Attack 2](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Audio/Characters%20Sounds/Charlotte/Samurai%20Shodown%20-%20Charlotte%20-%20Triangle%20Attack%202.wav/)
+
+### Tam Tam
+* [Ahau Gabara](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Audio/Characters%20Sounds/Tam%20Tam/Samurai%20Shodown%20-%20Tam%20Tam%20-%20Ahau%20Gabara.wav/)
+* [Brawling Attack with Collision](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Audio/Characters%20Sounds/Tam%20Tam/Samurai%20Shodown%20-%20Tam%20Tam%20-%20Brawling%20Attack%20with%20Collision.wav/)
+* [Brawling Attack without Collision](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Audio/Characters%20Sounds/Tam%20Tam/Samurai%20Shodown%20-%20Tam%20Tam%20-%20Brawling%20Attack%20without%20Collision.wav/)
+* [Final Falling](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Audio/Characters%20Sounds/Tam%20Tam/Samurai%20Shodown%20-%20Tam%20Tam%20-%20Final%20Falling.wav/)
+* [Hitten 1](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Audio/Characters%20Sounds/Tam%20Tam/Samurai%20Shodown%20-%20Tam%20Tam%20-%20Hitted.wav/)
+* [Hitten 2](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Audio/Characters%20Sounds/Tam%20Tam/Samurai%20Shodown%20-%20Tam%20Tam%20-%20Hitted%202.wav/)
+* [Jump](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Audio/Characters%20Sounds/Tam%20Tam/Samurai%20Shodown%20-%20Tam%20Tam%20-%20Jump.wav/)
+* [Celebration](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Audio/Characters%20Sounds/Tam%20Tam/Samurai%20Shodown%20-%20Tam%20Tam%20-%20Long%20Celebration.wav/)
+* [Mura Gaburu (when hits)](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Audio/Characters%20Sounds/Tam%20Tam/Samurai%20Shodown%20-%20Tam%20Tam%20-%20Mura%20Gaburu%20(when%20hits).wav/)
+* [Paguna Deos](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Audio/Characters%20Sounds/Tam%20Tam/Samurai%20Shodown%20-%20Tam%20Tam%20-%20Paguna%20Deos.wav/)
+* [Paguna Paguna](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Audio/Characters%20Sounds/Tam%20Tam/Samurai%20Shodown%20-%20Tam%20Tam%20-%20Paguna%20Paguna.wav/)
 
 ***
 
