@@ -100,4 +100,15 @@
 ***
 
 # Others
-* [](/)
+* [Amakusa's Full Fury](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Audio/Others/Samurai%20Shodown%20-%20Amakusa's%20Full%20Fury.ogg/)
+* [Dragon Slayer](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Audio/Others/Samurai%20Shodown%20-%20Demon%20Slayer.ogg/)
+* [Destruction](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Audio/Others/Samurai%20Shodown%20-%20Destruction.ogg/)
+* [Ending Story](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Audio/Others/Samurai%20Shodown%20-%20Ending%20Story.ogg/)
+* [Enter Amakusa](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Audio/Others/Samurai%20Shodown%20-%20Enter%20Amakusa.ogg/)
+* [Heroic Bragging](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Audio/Others/Samurai%20Shodown%20-%20Heroic%20Bragging.ogg/)
+* [Nagasaki Temple](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Audio/Others/Samurai%20Shodown%20-%20Nagasaki%20Temple.ogg/)
+* [Parting Words](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Audio/Others/Samurai%20Shodown%20-%20Parting%20Words.ogg/)
+* [Staff Roll](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Audio/Others/Samurai%20Shodown%20-%20Staff%20Roll.ogg/)
+* [Straw Dummy Slash](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Audio/Others/Samurai%20Shodown%20-%20Straw%20Dummy%20Slash.ogg/)
+* [The Demon Awakens](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Audio/Others/Samurai%20Shodown%20-%20The%20Demon%20Awakens.ogg/)
+* [Transformation](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Audio/Others/Samurai%20Shodown%20-%20Transformation.ogg/)
