@@ -212,6 +212,15 @@
 * [Celebration](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Audio/Characters%20Sounds/Kyoshiro/Samurai%20Shodown%20-%20Kyoshiro%20-%20Long%20Celebration.wav/)
 * [Rotating Slash](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Audio/Characters%20Sounds/Kyoshiro/Samurai%20Shodown%20-%20Kyoshiro%20-%20Rotating%20Slash.wav/)
 
+### BOSS - Amakusa
+* [Celebration](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Audio/Characters%20Sounds/BOSS%20-%20Amakusa/Samurai%20Shodown%20-%20Amakusa%20-%20Celebration.wav/)
+* [Dark Destroyer](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Audio/Characters%20Sounds/BOSS%20-%20Amakusa/Samurai%20Shodown%20-%20Amakusa%20-%20Dark%20Destroyer.wav/)
+* [Evil Hornet Gouger](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Audio/Characters%20Sounds/BOSS%20-%20Amakusa/Samurai%20Shodown%20-%20Amakusa%20-%20Evil%20Hornet%20Gouger.wav/)
+* [Hitted](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Audio/Characters%20Sounds/BOSS%20-%20Amakusa/Samurai%20Shodown%20-%20Amakusa%20-%20Hitted.wav/)
+* [Holy Spirit Slicer](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Audio/Characters%20Sounds/BOSS%20-%20Amakusa/Samurai%20Shodown%20-%20Amakusa%20-%20Holy%20Spirit%20Slicer.wav/)
+* [Judgment Blow](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Audio/Characters%20Sounds/BOSS%20-%20Amakusa/Samurai%20Shodown%20-%20Amakusa%20-%20Judgment%20Blow.wav/)
+* [Miasma Plasma](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Audio/Characters%20Sounds/BOSS%20-%20Amakusa/Samurai%20Shodown%20-%20Amakusa%20-%20Miasma%20Plasma.wav/)
+
 ***
 
 # Others
