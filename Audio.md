@@ -1,8 +1,10 @@
 # Page Content:
-* [Menu](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/wiki/Audio/MENU/)
-* [Stages](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/wiki/Audio/Stages/)
-* [Fighters' Names](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/wiki/Audio/FightersNames/)
-* [Others](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/wiki/Audio/Others/)
+1. [Menu](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/wiki/Audio/MENU/)
+2. [Stages](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/wiki/Audio/Stages/)
+3. [Fighters'](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/wiki/Audio/Fighters/)
+     * [Fighters' Names](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/wiki/Audio/FightersNames/)
+     * [Fighters' Names](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/wiki/Audio/FightersNames/)
+4. [Others](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/wiki/Audio/Others/)
 
 ***
 
@@ -32,8 +34,9 @@
 * [Wan-Fu - China](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Audio/Stages%20Soundtracks/Samurai%20Shodown%20-%20Wan-Fu%20-%20China%20-%20With%20Referee's%20Voice.ogg/)
 
 ***
+# Fighters:
 
-# Fighters' Names:
+## Fighters' Names:
 * [Charlotte](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Audio/Characters%20Names/Samurai%20Shodown%20-%20Charlotte.wav/)
 * [Earthquake](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Audio/Characters%20Names/Samurai%20Shodown%20-%20Earthquake.wav/)
 * [Galford](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Audio/Characters%20Names/Samurai%20Shodown%20-%20Galford.wav/)
