@@ -3,7 +3,17 @@
 2. [Stages](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/wiki/Audio/Stages/)
 3. [Fighters](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/wiki/Audio/Fighters/)
      * [Fighters' Names](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/wiki/Audio/FightersNames/)
-     * [Fighters' Names](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/wiki/Audio/FightersNames/)
+     * [Characters FX](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/wiki/Audio/FightersNames/)
+          * [Common](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/wiki/Audio/FightersNames/)
+          * [Common](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/wiki/Audio/FightersNames/)
+          * [Common](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/wiki/Audio/FightersNames/)
+          * [Common](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/wiki/Audio/FightersNames/)
+          * [Common](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/wiki/Audio/FightersNames/)
+          * [Common](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/wiki/Audio/FightersNames/)
+          * [Common](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/wiki/Audio/FightersNames/)
+          * [Common](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/wiki/Audio/FightersNames/)
+          * [Common](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/wiki/Audio/FightersNames/)
+          * [Common](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/wiki/Audio/FightersNames/)
 4. [Others](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/wiki/Audio/Others/)
 
 ***
