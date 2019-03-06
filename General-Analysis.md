@@ -115,3 +115,15 @@ However, despite all the censorship, Samurai Shodown gained some popularity arou
 _Samurai Shodown II (up) & Samurai Shodown 2019 (down)_
 
 ***
+# Technical profile
+Even though the game Samurai Shodown was originally released as a Neo Geo game, our team is going to develop the [SNES](https://en.wikipedia.org/wiki/Super_Nintendo_Entertainment_System) version of the game, so we are going to talk about the technical profile of the SNES.
+
+**CPU:** 16-Bit Custom 65C816 running at 3.58 MHz (although the running time was changeable into 1.79 or 2.68 MHz).
+
+![](https://snescentral.com/0/8/2/0828/motherboard-small.jpg)![](https://upload.wikimedia.org/wikipedia/commons/thumb/6/68/W65C816S8PG-14_lg.jpg/220px-W65C816S8PG-14_lg.jpg)
+
+_SNES motherboard (left) & microprocessor 65C816 (right)_
+
+**Memory:** 128 Kilobytes (approximately 1Mbit) of RAM with a memory cycle time of 279 ms.
+
+**Display:** 64 Kb of Video RAM for PPU (Picture Processing Unit), a resolution of 256x224 or 512x448 (even though most of the games used the resolution of 256x224 to avoid slowdowns. The sprites had a maximum size of 64x64 pixels and a minimum size of 8x8 pixels, a maximum of 128 sprites could be onscreen, 32 per scanline (a maximum of 256 pixels per scanline). The scrolling could be horizontal, vertical and diagonal.
