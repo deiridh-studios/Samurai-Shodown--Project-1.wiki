@@ -7,7 +7,7 @@
     *  [Shogun Warriors](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/wiki/General-Analysis#shogun-warriors)
     *  [Art of Fighting](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/wiki/General-Analysis#art-of-fighting)
 3. [Market positioning](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/wiki/General-Analysis#market-positioning)
-4. Technical profile
+4. [Technical profile](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/wiki/General-Analysis#technical-profile)
 5. History of the game
 
 ***
@@ -118,7 +118,7 @@ _Samurai Shodown II (up) & Samurai Shodown 2019 (down)_
 # Technical profile
 Even though the game Samurai Shodown was originally released as a Neo Geo game, our team is going to develop the [SNES](https://en.wikipedia.org/wiki/Super_Nintendo_Entertainment_System) version of the game, so we are going to talk about the technical profile of the SNES.
 
-**CPU:** 16-Bit Custom 65C816 running at 3.58 MHz (although the running time was changeable into 1.79 or 2.68 MHz).
+**CPU:** [16-Bit Custom 65C816](https://en.wikipedia.org/wiki/WDC_65816/65802) running at 3.58 MHz (although the running time was changeable into 1.79 or 2.68 MHz).
 
 ![](https://snescentral.com/0/8/2/0828/motherboard-small.jpg)![](https://upload.wikimedia.org/wikipedia/commons/thumb/6/68/W65C816S8PG-14_lg.jpg/220px-W65C816S8PG-14_lg.jpg)
 
@@ -126,4 +126,22 @@ _SNES motherboard (left) & microprocessor 65C816 (right)_
 
 **Memory:** 128 Kilobytes (approximately 1Mbit) of RAM with a memory cycle time of 279 ms.
 
-**Display:** 64 Kb of Video RAM for PPU (Picture Processing Unit), a resolution of 256x224 or 512x448 (even though most of the games used the resolution of 256x224 to avoid slowdowns. The sprites had a maximum size of 64x64 pixels and a minimum size of 8x8 pixels, a maximum of 128 sprites could be onscreen, 32 per scanline (a maximum of 256 pixels per scanline). The scrolling could be horizontal, vertical and diagonal.
+**Display:** 64 Kilobytes of Video RAM for PPU ([Picture Processing Unit](https://en.wikipedia.org/wiki/Picture_Processing_Unit)), a resolution of 256x224 or 512x448 (even though most of the games used the resolution of 256x224 to avoid slowdowns. The sprites had a maximum size of 64x64 pixels and a minimum size of 8x8 pixels, a maximum of 128 sprites could be onscreen, 32 per [scanline](https://en.wikipedia.org/wiki/Scan_line) (a maximum of 256 pixels per scanline). The scrolling could be horizontal, vertical and diagonal.
+
+**Color:** In the SNES there's a total of 32,768 colors available, even though there can be only a maximum number of 256 colors on screen.
+
+**Cartridge size:** The usual size of cartridges were between 2 to 32 Mb, which had two different speeds ("SlowROM" and "FastROM"), however, the SNES could also allow cartridges with a size up to 48 Mb.
+
+![](https://i.ebayimg.com/images/g/czoAAOSw6iZcLmGE/s-l300.jpg)
+
+_Samurai Shodown Cartridge for SNES_
+
+**Sound:** 64 Kilobytes of Sound RAM shared between the sound controller ([8-bit Sony SPC700 CPU](https://es.wikipedia.org/wiki/SPC700)) and the main sound chip (8-channel Sony S-DSP) which uses compressed sound waves.
+
+![](https://upload.wikimedia.org/wikipedia/commons/thumb/7/79/S-SMP_01.jpg/330px-S-SMP_01.jpg)
+
+_8-bit Sony SPC700 CPU_
+
+**Power:** The SNES had a power input of 120V AC (Alterning Current), 60Hz and 17 Watts, and a power output of 10V DC (Direct Current), 850mA and 9V AC.
+
+**Controller:** 2 available controllers with a cross-shaped [D-pad](https://en.wikipedia.org/wiki/D-pad) on the left side, four buttons on the right side (A, B, X & Y), two buttons on the middle (Start & Select) and two shoulder buttons (L & R).
