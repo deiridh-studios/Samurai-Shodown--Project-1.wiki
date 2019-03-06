@@ -144,4 +144,8 @@ _8-bit Sony SPC700 CPU_
 
 **Power:** The SNES had a power input of 120V AC (Alterning Current), 60Hz and 17 Watts, and a power output of 10V DC (Direct Current), 850mA and 9V AC.
 
-**Controller:** 2 available controllers with a cross-shaped [D-pad](https://en.wikipedia.org/wiki/D-pad) on the left side, four buttons on the right side (A, B, X & Y), two buttons on the middle (Start & Select) and two shoulder buttons (L & R).
+**Controller:** 2 available [controllers](https://nintendo.fandom.com/wiki/Super_Nintendo_Entertainment_System_controller ) with a cross-shaped [D-pad](https://en.wikipedia.org/wiki/D-pad) on the left side, four buttons on the right side (A, B, X & Y) forming a diamond shape, two buttons on the middle (Start & Select) and two shoulder buttons (L & R).
+
+![](https://images-na.ssl-images-amazon.com/images/I/71b412mb4yL._SX425_.jpg)
+
+_SNES controller_
