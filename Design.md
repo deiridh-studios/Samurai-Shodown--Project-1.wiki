@@ -34,4 +34,5 @@ Finally when she beats Amakusa, she can return to her land knowing that the natu
 •	**Charlotte Christine Colde:** this character appearance is based in Oscar François de Jarjayes, this is character from the manga Versailles no Bara.
 Charlotte is a French noble who likes to get along with the plebeian. She hears about a number of catastrophes without reason and decides to investigate. She ends up fighting against Amakusa and killing him. Then she gets back to his land to help in the French Revolution.
 
-https://vignette.wikia.nocookie.net/snk/images/a/a5/Charlotte-sen.jpg/revision/latest/scale-to-width-down/230?cb=20170129010228&path-prefix=es
+![](https://vignette.wikia.nocookie.net/snk/images/a/a5/Charlotte-sen.jpg/revision/latest/scale-to-width-down/230?cb=20170129010228&path-prefix=es)
+
