@@ -10,6 +10,10 @@ Amakusa with the help of the demon spreads the death, war and caos through the J
 
 There are twelve playable warriors in the original Samurai Shodown and each of these warriors have a different ending for the game if they reach the final battle with Amakusa the final boss.
 
+
+***
+
+
 •	**Haohmaru:** this is maybe the most known character of the franchise and its protagonist, sharing this place with Nakoruru. This character was based in a Japanese fighter who claimed that never lost a battle. His story is the next:
 At the age of fifteen Haohmaru tries to defeat in combat the samurai Jubei Yagyu but fails because the experience disadvantage and the samurai send him to the house of a trainer named Nicotine Caffeine where meets his friend Genjuro Kibagami. Nicotine sees potential in his pupils and decides to make a tournament to decide who’s better and the winner will receive the exceptional sword Fugudoku. During the tournament the trainer sees how ambitious is Genjuro with the power but in Haohmaru sees the will to learn and be better fighter. Finally Haohmaru wins the sword and that’s the reason why Genjuro leaves the house. Then Haohmaru decides to travel around the world to learn and battle with others warriors and became the best of them.
 That’s why finally gets to fight with the evil man Amakusa and beats him, just after the fight Haohmaru decides to meet new warriors around the world so he continues his travel. 
