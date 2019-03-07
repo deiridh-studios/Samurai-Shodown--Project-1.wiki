@@ -108,4 +108,4 @@ Finally to become a master in the battles of Samurai Shodown you must control "T
 
 Every playable character has his own combos or supermovements, you can see all of them in the following list:
 
-https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Controls/Captura.PNG?raw=true
+![](https://raw.githubusercontent.com/deiridh-studios/Samurai-Shodown--Project-1/master/Controls/Captura.PNG)
