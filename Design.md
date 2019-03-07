@@ -92,13 +92,20 @@ This lyncher was the son of a righteous sheriff who fought the against bandits a
 
 Like every other 2D fighting videogame Samurai Shodown have some basic controls or movements that you would be interested to learn if you want to beat your adversary. We can classify them in two categories: displacement move and fighting move.
 
-To make one of the first we will use the control lever or joystick, you can control the character movement right to left, jump, crouch, etc. With these movements you can also use dash using the "BAKUFU BLITZ" shifting the joystick twice forward quickly or the "FLYING RETREAT" shifting backwards, you can also guard if you move your character back when the enemy is hitting you. 
+To make one of the first we will use the control lever or joystick, you can control the character movement right to left, jump, crouch, etc. With these movements you can also use dash using the "BAKUFU BLITZ" shifting the joystick twice forward quickly or the "FLYING RETREAT" shifting backwards, you can also guard if you move your character back when the enemy is hitting you.
+
+![](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Controls/dash.PNG?raw=true)
 
 Then, when we talk about the fihting movements we have two types of them:
 * Slash(or hit when you are unarmed): you can use a weak attack with your weapon if you push A, a strong attack pushing B or a much powerful attack with your weapon if you press the two buttons at the same time.
 * Kick: the kick attack will not hurt the enemy as much as a weapon attack but maybe you will want to use it if you are unarmed or your adversary is out of range for your weapon. Like the slash attack you can spot differents intensities in your kicka, uing C you make a weak attack, with D you can add a some intensity into your kick and finally if you want to throw a powerful attack you can use twice at the same time.
 
+![](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Controls/basic%20attacks.PNG?raw=true)
+
 Finally to become a master in the battles of Samurai Shodown you must control "THE WAY OF THE SWORD". The worth of these movements will depend in your speed to make it considerig that these movements are a directly competition with your adversary, the fastest will be the winner. The first one you must known is called "LOCKING SWORDS" and it will happen when both of you hit your weapons simultaneously, when that occurs you will want to push that A button repeatedly as if your life depends on it because if you lose the locking you will be disarmed and at the adversary's mercy. If you lose your weapon you will be unarmed until you go and get back your weapon from the ground and you will have to use the fists until this happens. But if you lose your sword don't worry, not everything is lost, you can use the "NO PAIN, NO PAIN" movement rushing an attack directly in the chest of your enemy at the same time he makes a slash to you, that way you will stop the weapon of your enemy and make a strong grip that will send your enemy to the ground. Be careful, if you useyour sword too much in a round it will lose durability and will be less harmful, will be easier to catch by the adversary and use a "NO PAIN, NO PAIN" sprint too.
 
+![](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Controls/locking%20swords.PNG?raw=true)![](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Controls/the%20no%20pain.PNG?raw=true)![](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Controls/no%20pain.PNG?raw=true)
 
 Every playable character has his own combos or supermovements, you can see all of them in the following list:
+
+https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Controls/Captura.PNG?raw=true
