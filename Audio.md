@@ -1,7 +1,8 @@
 # Page Content:
 1. [Menu](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/wiki/Audio#menu)
 2. [Stages](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/wiki/Audio#stages)
-3. [Fighters](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/wiki/Audio#fighters)
+3. [History](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/wiki/Audio#history)
+4. [Fighters](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/wiki/Audio#fighters)
      * [Fighters' Names](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/wiki/Audio#fighters-names)
      * [Characters FX](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/wiki/Audio#characters-fx)
           * [Common](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/wiki/Audio#common)
@@ -18,7 +19,8 @@
           * [Hanzo](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/wiki/Audio#hanzo)
           * [Kyoshiro](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/wiki/Audio#kyoshiro)
           * [BOSS - Amakusa](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/wiki/Audio#boss---amakusa)
-4. [Others](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/wiki/Audio#others)
+          * [Referee](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/wiki/Audio#referee)
+5. [Others](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/wiki/Audio#others)
 
 ***
 
@@ -46,6 +48,18 @@
 * [Tam Tam - Greenvale](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Audio/Stages%20Soundtracks/Samurai%20Shodown%20-%20Tam%20Tam%20-%20Greenvale%20-%20With%20Referee's%20Voice.ogg/)
 * [Ukyo - Japan](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Audio/Stages%20Soundtracks/Samurai%20Shodown%20-%20Ukyo%20-%20Japan%20-%20With%20Referee's%20Voice.ogg/)
 * [Wan-Fu - China](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Audio/Stages%20Soundtracks/Samurai%20Shodown%20-%20Wan-Fu%20-%20China%20-%20With%20Referee's%20Voice.ogg/)
+
+***
+# History:
+* [01](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Audio/History/Samurai%20Shodown%20-%20History%20-%2001.wav/)
+* [02](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Audio/History/Samurai%20Shodown%20-%20History%20-%2002.wav/)
+* [03](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Audio/History/Samurai%20Shodown%20-%20History%20-%2003.wav/)
+* [04](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Audio/History/Samurai%20Shodown%20-%20History%20-%2004.wav/)
+* [05](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Audio/History/Samurai%20Shodown%20-%20History%20-%2005.wav/)
+* [06](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Audio/History/Samurai%20Shodown%20-%20History%20-%2006.wav/)
+* [07](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Audio/History/Samurai%20Shodown%20-%20History%20-%2007.wav/)
+* [08](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Audio/History/Samurai%20Shodown%20-%20History%20-%2008.wav/)
+
 
 ***
 # Fighters:
@@ -299,6 +313,24 @@
 * [Holy Spirit Slicer](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Audio/Characters%20Sounds/BOSS%20-%20Amakusa/Samurai%20Shodown%20-%20Amakusa%20-%20Holy%20Spirit%20Slicer.wav/)
 * [Judgment Blow](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Audio/Characters%20Sounds/BOSS%20-%20Amakusa/Samurai%20Shodown%20-%20Amakusa%20-%20Judgment%20Blow.wav/)
 * [Miasma Plasma](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Audio/Characters%20Sounds/BOSS%20-%20Amakusa/Samurai%20Shodown%20-%20Amakusa%20-%20Miasma%20Plasma.wav/)
+
+### Referee
+* [01](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Audio/Characters%20Sounds/Referee/Samurai%20Shodown%20-%20Referee%20-%2001.wav/)
+* [02](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Audio/Characters%20Sounds/Referee/Samurai%20Shodown%20-%20Referee%20-%2002.wav/)
+* [03](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Audio/Characters%20Sounds/Referee/Samurai%20Shodown%20-%20Referee%20-%2003.wav/)
+* [04](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Audio/Characters%20Sounds/Referee/Samurai%20Shodown%20-%20Referee%20-%2004.wav/)
+* [05](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Audio/Characters%20Sounds/Referee/Samurai%20Shodown%20-%20Referee%20-%2005.wav/)
+* [06](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Audio/Characters%20Sounds/Referee/Samurai%20Shodown%20-%20Referee%20-%2006.wav/)
+* [07](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Audio/Characters%20Sounds/Referee/Samurai%20Shodown%20-%20Referee%20-%2007.wav/)
+* [08](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Audio/Characters%20Sounds/Referee/Samurai%20Shodown%20-%20Referee%20-%2008.wav/)
+* [09](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Audio/Characters%20Sounds/Referee/Samurai%20Shodown%20-%20Referee%20-%2009.wav/)
+* [10](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Audio/Characters%20Sounds/Referee/Samurai%20Shodown%20-%20Referee%20-%2010.wav/)
+* [11](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Audio/Characters%20Sounds/Referee/Samurai%20Shodown%20-%20Referee%20-%2011.wav/)
+* [12](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Audio/Characters%20Sounds/Referee/Samurai%20Shodown%20-%20Referee%20-%2012.wav/)
+* [13](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Audio/Characters%20Sounds/Referee/Samurai%20Shodown%20-%20Referee%20-%2013.wav/)
+* [14](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Audio/Characters%20Sounds/Referee/Samurai%20Shodown%20-%20Referee%20-%2014.wav/)
+* [15](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Audio/Characters%20Sounds/Referee/Samurai%20Shodown%20-%20Referee%20-%2015.wav/)
+
 
 ***
 
