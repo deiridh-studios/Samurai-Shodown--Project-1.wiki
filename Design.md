@@ -1,8 +1,8 @@
-**Narrative structure**
+**### Narrative structure**
 ***
 
 
-**Story background:**
+**## Story background:**
 We can place this story in the XVIII century where a man named Shiro Tokisada Amakusa has been resurrected and taken by the demon Ambrosia, the dark demon from the demon world(called Makai).  This is resurrected after his death in hands of Japanese shogunate and to bring him alive Ambrosia uses the body of Hanzo’s son Shinzo Hattori, being Hanzo a playable character in this game.
 Amakusa with the help of the demon spreads the death, war and caos through the Japanese nation and the world, then a group of fighters decides to send the most powerful warrior to defeat Amakusa and end the reign of his satanic creed. This warrior will be de survivor of the battles between the fighters.
 
