@@ -14,58 +14,58 @@ There are twelve playable warriors in the original Samurai Shodown and each of t
 
  ## Characters:
 
-•	**Haohmaru:** this is maybe the most known character of the franchise and its protagonist, sharing this place with Nakoruru. This character was based in a Japanese fighter who claimed that never lost a battle. His story is the next:
+•	**Haohmaru, the invencible samurai sake expert:** this is maybe the most known character of the franchise and its protagonist, sharing this place with Nakoruru. This character was based in a Japanese fighter who claimed that never lost a battle. His story is the next:
 At the age of fifteen Haohmaru tries to defeat in combat the samurai Jubei Yagyu but fails because the experience disadvantage and the samurai send him to the house of a trainer named Nicotine Caffeine where meets his friend Genjuro Kibagami. Nicotine sees potential in his pupils and decides to make a tournament to decide who’s better and the winner will receive the exceptional sword Fugudoku. During the tournament the trainer sees how ambitious is Genjuro with the power but in Haohmaru sees the will to learn and be better fighter. Finally Haohmaru wins the sword and that’s the reason why Genjuro leaves the house. Then Haohmaru decides to travel around the world to learn and battle with others warriors and became the best of them.
 That’s why finally gets to fight with the evil man Amakusa and beats him, just after the fight Haohmaru decides to meet new warriors around the world so he continues his travel. 
 
 ![](https://vignette.wikia.nocookie.net/snk/images/a/ac/Haohmaru_SS_Sen.jpg/revision/latest/scale-to-width-down/230?cb=20170112212104&path-prefix=es)![](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/85f50e89990ff1617fc7c54f1af9a657b0cdc536/Personajes/haomaru.PNG?raw=true)
 
 
-•	**Nakoruru:** warrior and daughter this girl lives in the nation of Kamui Kotan, in this nation they have an spiritual bond with the earth and nature and to protect it a warrior. When the father of Nakoruru dies when she is fifteen by the hand of a warrior she decides to became the new fighter of Kamui and protector of the nature. She always travels with Mamahaha, her falcon friend who helps her in combat. 
+•	**Nakoruru, the angle-faced eagle handler:** warrior and daughter this girl lives in the nation of Kamui Kotan, in this nation they have an spiritual bond with the earth and nature and to protect it a warrior. When the father of Nakoruru dies when she is fifteen by the hand of a warrior she decides to became the new fighter of Kamui and protector of the nature. She always travels with Mamahaha, her falcon friend who helps her in combat. 
 
 ![](https://vignette.wikia.nocookie.net/snk/images/0/05/Nakoruru-KOF_XIV.jpg/revision/latest/scale-to-width-down/230?cb=20170112222038&path-prefix=es)![](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/85f50e89990ff1617fc7c54f1af9a657b0cdc536/Personajes/nakoruru.PNG?raw=true)
 
 Finally when she beats Amakusa, she can return to her land knowing that the nature and the world is safe once more. 
 
-•	**Ukyo Tachibana:** this character is the representation of the main rival of the swordsman that Haohmaru represents, making the rivalry between the characters based in a real fact. Ukyo is a swordsman who loves Kei Odagiri, a noble, although he has a good impact in women he just loves Kei and fights for his love to prove him. This warrior is ill with tuberculosis and wants to dedicate his life to protect and court his loved one. When he knows that the Suprem Flower is located in Makai he decides to kill Amakusa and achieve the flower, then give it to Kei.
+•	**Ukyo Tachibana, the merciless samurai heart-throe:** this character is the representation of the main rival of the swordsman that Haohmaru represents, making the rivalry between the characters based in a real fact. Ukyo is a swordsman who loves Kei Odagiri, a noble, although he has a good impact in women he just loves Kei and fights for his love to prove him. This warrior is ill with tuberculosis and wants to dedicate his life to protect and court his loved one. When he knows that the Suprem Flower is located in Makai he decides to kill Amakusa and achieve the flower, then give it to Kei.
 
 ![](https://vignette.wikia.nocookie.net/snk/images/c/cc/Ukyo-sen.jpg/revision/latest/scale-to-width-down/230?cb=20170118221640&path-prefix=es)![](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/85f50e89990ff1617fc7c54f1af9a657b0cdc536/Personajes/ukyo.PNG?raw=true)
 
-•	**Wan-Fu:** this character is based on a warrior of the Sanada Ten Braves, a old Japanese group of ninjas. Wan-Fu is a rich character who is from a noble family from China. With his strategies and army he plans to domain all china. When this warrior hears that a group of powerful fighters is going to Japan he decides to go and recruit all of them and for that he fights each one and finally ends up killing Amakusa. Then he decides that no warrior in Japan is powerful enough to be recruited and he ends up going back to his country.
+•	**Wan-Fu, demon king of the continents:** this character is based on a warrior of the Sanada Ten Braves, a old Japanese group of ninjas. Wan-Fu is a rich character who is from a noble family from China. With his strategies and army he plans to domain all china. When this warrior hears that a group of powerful fighters is going to Japan he decides to go and recruit all of them and for that he fights each one and finally ends up killing Amakusa. Then he decides that no warrior in Japan is powerful enough to be recruited and he ends up going back to his country.
 
 ![](https://vignette.wikia.nocookie.net/snk/images/b/ba/Wanfu-sen.jpg/revision/latest/scale-to-width-down/230?cb=20170920075046&path-prefix=es)![](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/85f50e89990ff1617fc7c54f1af9a657b0cdc536/Personajes/wan%20fu.PNG?raw=true)
 
-•	**Tam Tam:** he is the best warrior of his tribe called  Green Hell, the ancient ones in the tribe figured out that their magic stone “Palenke Stone” is missing and because of that the tribe is in agony to survive due the lack of the magic rock. So this warrior decides to recover the stone. This is the magic stone that Amakusa uses to create more demon power, Tam Tam must beat all the warriors in Japan and finally confront Amakusa. He end up killing Amakusa and getting back the Palenke Stone to his tribe.
+•	**Tam Tam, the incan avenger:** he is the best warrior of his tribe called  Green Hell, the ancient ones in the tribe figured out that their magic stone “Palenke Stone” is missing and because of that the tribe is in agony to survive due the lack of the magic rock. So this warrior decides to recover the stone. This is the magic stone that Amakusa uses to create more demon power, Tam Tam must beat all the warriors in Japan and finally confront Amakusa. He end up killing Amakusa and getting back the Palenke Stone to his tribe.
 
 ![](https://vignette.wikia.nocookie.net/snk/images/2/26/Tamtam-samurai-shodown-6-tenka-artwork.jpg/revision/latest/scale-to-width-down/230?cb=20170920085134&path-prefix=es)![](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/85f50e89990ff1617fc7c54f1af9a657b0cdc536/Personajes/tamtam.PNG?raw=true)
 
-•	**Charlotte Christine Colde:** this character appearance is based in Oscar François de Jarjayes, this is character from the manga Versailles no Bara.
+•	**Charlotte Christine Colde, the noble revolutionette:** this character appearance is based in Oscar François de Jarjayes, this is character from the manga Versailles no Bara.
 Charlotte is a French noble who likes to get along with the plebeian. She hears about a number of catastrophes without reason and decides to investigate. She ends up fighting against Amakusa and killing him. Then she gets back to his land to help in the French Revolution.
 
 ![](https://vignette.wikia.nocookie.net/snk/images/a/a5/Charlotte-sen.jpg/revision/latest/scale-to-width-down/230?cb=20170129010228&path-prefix=es)![](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/85f50e89990ff1617fc7c54f1af9a657b0cdc536/Personajes/Captura.PNG?raw=true)
 
-•	**Galford D. Weiler:** this character was inspired by the main character from the manga Doubutsu no Oisha-san who’s mate is a husky that helps in battle if its needed. 
+•	**Galford D. Weiler, the ninja knight without a cause:** this character was inspired by the main character from the manga Doubutsu no Oisha-san who’s mate is a husky that helps in battle if its needed. 
 This lyncher was the son of a righteous sheriff who fought the against bandits all his life. When Galford’s father died to protect him from a bullet, asked the boy to be strong and that’s the reason why Galford became sailor and learned the Japanese ninja style of fighting. From the death of his father he brought with him the bullet that killed the sheriff until one day he decides to build a sword(the Justice Blade) with the metal of the bullet in it. From that moment Galford started fighting bandits and criminals and ended his training with Ayame, Hanzo’s master wife and there was when he met Earthquake. When he finally beats Amakusa in the final battle he decides to destroy the source of the power, the “Palenke Stone”, with that he breaks the spell of the resurrection that used the demon in Amakusa and finally he moves forward to male justice in the world with a new litter of dogs.
 
 ![Samurai Shodown Sen](https://vignette.wikia.nocookie.net/snk/images/0/0f/Galford-sen.jpg/revision/latest/scale-to-width-down/230?cb=20170817230607&path-prefix=es)![](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/85f50e89990ff1617fc7c54f1af9a657b0cdc536/Personajes/galford.PNG?raw=true)
  
-•	**Kyoshiro Senryo:** Kyoshiro is a master of the strange art of fighting named kabuki, he is convinced that his fight is the most beautiful and majestic of all styles of fights. This is the reason why he decides to travel around the world showing and proving what he thinks. Finally when he beats Amakusa he uses the palace where Amakusa resides to teach and show the kabuki art of fighting.
+•	**Kyoshiro Senryo, the kabuki master:** Kyoshiro is a master of the strange art of fighting named kabuki, he is convinced that his fight is the most beautiful and majestic of all styles of fights. This is the reason why he decides to travel around the world showing and proving what he thinks. Finally when he beats Amakusa he uses the palace where Amakusa resides to teach and show the kabuki art of fighting.
 
 ![Samurai Shodown Sen](https://vignette.wikia.nocookie.net/snk/images/f/f0/Kyoshiro-sen.jpg/revision/latest/scale-to-width-down/230?cb=20170527231158&path-prefix=es)![](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/85f50e89990ff1617fc7c54f1af9a657b0cdc536/Personajes/kyoshiro.PNG?raw=true)
 
-•	**Earthquake:** this big boy is a Texan who learns ninjutsu from the same trainer of Galford, but he leaves early because of his bad behaviour and rivalry with Galford. He is an enormous man who knows how to fight and that’s what makes him fast and difficult to defeat. Earthquake uses this in his favour and became a bandit, when he becomes aware about what Amakusa is doing he takes advantage of that to steal big treasures from Japan. In the final battle Earthquake beats Amakusa and command his band to take all the treasures from the palace.
+•	**Earthquake, the texan ninja anachronism:** this big boy is a Texan who learns ninjutsu from the same trainer of Galford, but he leaves early because of his bad behaviour and rivalry with Galford. He is an enormous man who knows how to fight and that’s what makes him fast and difficult to defeat. Earthquake uses this in his favour and became a bandit, when he becomes aware about what Amakusa is doing he takes advantage of that to steal big treasures from Japan. In the final battle Earthquake beats Amakusa and command his band to take all the treasures from the palace.
 
 ![SNK vs Capcom: SVC Chaos](https://vignette.wikia.nocookie.net/snk/images/1/17/Svc-earthquake.jpg/revision/latest/scale-to-width-down/230?cb=20170806231025&path-prefix=es)![](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/85f50e89990ff1617fc7c54f1af9a657b0cdc536/Personajes/earth.PNG?raw=true)
 
-•	**Hanzo Hattori:** the man who wears the mask is based in the historic character with the same name. Hanzo is a leader of the Tokugawa Ninja and is specialized in the assassination. He marries a ninja koga  named Kaege and has some children, one of them named Shinzo. Amakusa and Ambrosia use the body of Shinzo to complete the spell that allows Amakusa obtain all the demon’s power and that’s why Hanzo fights to save his son. When he defeats Amakusa the spell is broken but he does not save the life of his son. In front of that situation he decides to kill himself but the Tokugawa clan stops him and asks him to teach them his techniques, he finally accepts to train them.
+•	**Hanzo Hattori, the ninja master of the shadows:** the man who wears the mask is based in the historic character with the same name. Hanzo is a leader of the Tokugawa Ninja and is specialized in the assassination. He marries a ninja koga  named Kaege and has some children, one of them named Shinzo. Amakusa and Ambrosia use the body of Shinzo to complete the spell that allows Amakusa obtain all the demon’s power and that’s why Hanzo fights to save his son. When he defeats Amakusa the spell is broken but he does not save the life of his son. In front of that situation he decides to kill himself but the Tokugawa clan stops him and asks him to teach them his techniques, he finally accepts to train them.
 
 ![Samurai Shodown Sen](https://vignette.wikia.nocookie.net/snk/images/5/56/Hanzo-sen.jpg/revision/latest/scale-to-width-down/230?cb=20170820114119&path-prefix=es)![](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/85f50e89990ff1617fc7c54f1af9a657b0cdc536/Personajes/hanzo.PNG?raw=true)
   
-•	**Jubei Yagyu:** this ronin or samurai is a different interpretation of Yagyū Jūbei Mitsuyoshi. Like Hanzo, friend of him, he is from the clan of ninjas Tokugawa and teach there tha art of the sword. Then he wants to find a worthy enemy and that’s what he fights with the others warriors and finally Amakusa who ends up not being powerful enough. After the battle Hikyaku appears with a note that tells him that there is another mad warrior terrorizing a castle then he leaves the place looking for the defeat of this enemy.
+•	**Jubei Yagyu, the emperor's secret servant:** this ronin or samurai is a different interpretation of Yagyū Jūbei Mitsuyoshi. Like Hanzo, friend of him, he is from the clan of ninjas Tokugawa and teach there tha art of the sword. Then he wants to find a worthy enemy and that’s what he fights with the others warriors and finally Amakusa who ends up not being powerful enough. After the battle Hikyaku appears with a note that tells him that there is another mad warrior terrorizing a castle then he leaves the place looking for the defeat of this enemy.
 
 ![Samurai Shodown Sen](https://vignette.wikia.nocookie.net/snk/images/9/97/Jubei_SS_Sen.jpg/revision/latest/scale-to-width-down/230?cb=20170114211510&path-prefix=es)![](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/85f50e89990ff1617fc7c54f1af9a657b0cdc536/Personajes/jubei.PNG?raw=true)
 
-•	**Genan Shiranui:** Genan belongs to a ninja clan that follows a dark path. He wants to develop his evil side and become more terrifying. For that he travels around Japan looking for warriors to kill, when he kills Amakusa he refuse to go back with the clan and continues traveling around Japan until is killed in a fight by a ninja warrior.
+•	**Genan Shiranui, the taloned fiend:** Genan belongs to a ninja clan that follows a dark path. He wants to develop his evil side and become more terrifying. For that he travels around Japan looking for warriors to kill, when he kills Amakusa he refuse to go back with the clan and continues traveling around Japan until is killed in a fight by a ninja warrior.
 
 ![Samurai Shodown](https://vignette.wikia.nocookie.net/snk/images/3/3c/Genan-sstenka.png/revision/latest/scale-to-width-down/230?cb=20170815062601&path-prefix=es)![](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/85f50e89990ff1617fc7c54f1af9a657b0cdc536/Personajes/genan.PNG?raw=true)
 
@@ -109,3 +109,16 @@ Finally to become a master in the battles of Samurai Shodown you must control "T
 Every playable character has his own combos or supermovements, you can see all of them in the following list:
 
 ![](https://raw.githubusercontent.com/deiridh-studios/Samurai-Shodown--Project-1/master/Controls/Captura.PNG)
+
+* Haomaru:
+* Nakoruru:
+* Ukyo Tachibana: 
+* Wan-Fu:
+* Tam Tam:
+* Charlotte Christine Colde: 
+* Galford D. Weiler: 
+* Kyoshiro Senryo:
+* Earthquake:
+* Hanzo Hattori:
+* Jubei Yagyu:
+* Genan Shiranui:
