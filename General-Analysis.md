@@ -149,7 +149,7 @@ _Samurai Shodown Cartridge for Neo Geo AES_
 
 _Neo Geo Memory Card_
 
-**Controller:** 2 available controllers of 280 mm x 190 mm x 95 mm (width x depth x height) with a [joystick](https://en.wikipedia.org/wiki/Joystick) on the left side, four buttons on the right side (Pad A, Pad B, Pad C & Pad D), two buttons on the upper side in the middle (Select & Start).
+**Controller:** 2 available controllers of 280 mm x 190 mm x 95 mm (width x depth x height) with a [joystick](https://en.wikipedia.org/wiki/Joystick) on the left side, four buttons on the right side (Pad A, Pad B, Pad C & Pad D) and two buttons on the upper side in the middle (Select & Start).
 
 ![](https://upload.wikimedia.org/wikipedia/commons/thumb/7/73/Neo-Geo-AES-Controller-FL.jpg/1200px-Neo-Geo-AES-Controller-FL.jpg)
 _Neo Geo AES controller_
