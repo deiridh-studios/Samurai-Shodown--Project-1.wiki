@@ -149,3 +149,68 @@ _8-bit Sony SPC700 CPU_
 ![](https://images-na.ssl-images-amazon.com/images/I/71b412mb4yL._SX425_.jpg)
 
 _SNES controller_
+
+***
+# History of the game:
+
+![](https://upload.wikimedia.org/wikipedia/commons/thumb/f/fd/SNK_logo.svg/1280px-SNK_logo.svg.png)
+
+_SNK logo_
+
+Samurai Shodown was a 2D fighting video game created by SNK for the Neo Geo MVS (arcade) and released on the 7th of July of 1993. Even though they aren't given credit enough, some members of the team who developed Samurai Shodown are: Yasushi Adachi (the creator, planner, producer and director), Tomoki Fukui (background designer) and Norio Tate (compositor).
+
+![](https://hg101.kontek.net/samuraishodown/ss1flyerjpa.jpg)
+
+_Flyer of Samurai Shodown for Neo Geo MVS_
+
+![](https://cdn.vox-cdn.com/thumbor/aNC2TQPIhRYrxkxe8ihRV3Xf0B8=/0x0:960x960/1120x0/filters:focal(0x0:960x960):format(webp):no_upscale()/cdn.vox-cdn.com/uploads/chorus_asset/file/8317661/Adachi.JPG)
+
+_Yasushi Adachi_
+
+![](https://cdn.vox-cdn.com/thumbor/IKKX_hsw30X1Yhc84n1aQEtot0k=/0x0:960x960/1120x0/filters:focal(0x0:960x960):format(webp):no_upscale()/cdn.vox-cdn.com/uploads/chorus_asset/file/8317669/Fukui.jpg)
+
+_Tomoku Fukui_
+
+![](https://cdn.vox-cdn.com/thumbor/oudDHfRq6DcXmUKm5W1Y8DaHR-A=/0x0:960x960/1120x0/filters:focal(0x0:960x960):format(webp):no_upscale()/cdn.vox-cdn.com/uploads/chorus_asset/file/8302419/Tate.JPG)
+
+_Norio Tate_
+
+Samurai Shodown originally was planned as an action game which had a lot of monsters, however, after realizing that a fighting game with distinct Japanese characters would sell more, they changed the concept (being [Genan](https://snk.fandom.com/wiki/Genan_Shiranui) the only character who was reused as a character). After that, they also created foreign characters and stages to interest a global and wider audience. The rage gauge (or Pow bar) was integrated after a fight in Street Fighter which Adachi lost, after being so frustrated, the team though of putting that rage of losing into the game.
+
+![](https://cdn.wikimg.net/en/strategywiki/images/9/99/SS_Genan.png)
+
+_Genan from Samurai Shodown_
+
+After a month and four days (11th of August of 1993), Samurai Shodow was released for Neo Geo AES, a home console version of the Neo Geo MVS. Also at that year, Samurai Shodown was available around the world (for both Neo Geo MVS & Neo Geo AES), however, the voice in the introduction was removed in the "world" version.
+
+![](https://hg101.kontek.net/samuraishodown/ss1coverneogeojpa.jpg)
+
+_Cover of Samurai Shodown for Neo Geo AES_
+
+Samurai Shodown was then ported to different consoles in order to sell as much as possible, these ports were done usually by [Takara](https://en.wikipedia.org/wiki/Takara), a Japanese toy company. The ports of Samurai Shodown are very well-known because of its censor, sometimes even ending up losing playable characters. The different consoles for which the ports were made are listed chronologically: 
+
+* [Game Boy](https://en.wikipedia.org/wiki/Game_Boy) on June 30, 1994.
+* [Neo Geo CD](https://en.wikipedia.org/wiki/Neo_Geo_CD) on September 9, 1994. 
+* [SNES](https://en.wikipedia.org/wiki/Super_Nintendo_Entertainment_System) on September 22, 1994.
+* [Sega Genesis](https://en.wikipedia.org/wiki/Sega_Genesis) on November 19, 1994.
+* [Game Gear](https://en.wikipedia.org/wiki/Game_Gear) on December 9, 1994.
+* [Sega CD](https://en.wikipedia.org/wiki/Sega_CD) in 1995.
+* [3DO](https://en.wikipedia.org/wiki/3DO_Interactive_Multiplayer) on February 10, 1995.
+* [FM Towns](https://en.wikipedia.org/wiki/FM_Towns) in September 1995.
+* [PlayStation](https://en.wikipedia.org/wiki/PlayStation) on March 26, 1998.
+* [Neo Geo Pocket Color](https://en.wikipedia.org/wiki/Neo_Geo_Pocket_Color) on December 25, 1998.
+* [PlayStation Network](https://en.wikipedia.org/wiki/PlayStation_Network) on May 30, 2007.
+* [Wii](https://en.wikipedia.org/wiki/Wii) on October 16, 2007.
+* [PlayStation 4](https://en.wikipedia.org/wiki/PlayStation_4) on December 8, 2016.
+* [Xbox One](https://en.wikipedia.org/wiki/Xbox_One) on May 2, 2017.
+* [Nintendo Switch](https://en.wikipedia.org/wiki/Nintendo_Switch) on July 20, 2017.
+
+![](https://hg101.kontek.net/samuraishodown/ss1coversnesjpa.jpg)![](https://hg101.kontek.net/samuraishodown/ss1cover3dojpa.jpg)![](https://hg101.kontek.net/samuraishodown/ss1covergbjpa.jpg)
+
+_Cover of Samurai Shodown for Super Famicon (SNES) (left), cover of Samurai Shodown for 3DO (middle) & cover of Samurai Shodown for Game Boy (right)_
+
+Among the differences between versions (appart from the censor that most versions suffered) are usually changes in graphics and sound (mostly because of the differences of capacities of the consoles). An interesting change that some ports have is the use of two extra buttons for the strong attacks (instead of pressing two buttons at the same time, there's only need of pressing one) or the limitation of using only two buttons instead of the usual four (one button for kicks, one for light slashes and the two of them for strong attakcs) which happened in Game Boy and Game Gear. The most notable of the changes, however, is the inclusion of two extra playable characters (with the boss, [Amakusa](https://snk.fandom.com/wiki/Shiro_Tokisada_Amakusa)) in the Game Boy port after using a secret code, the two extra characters are [Kuroko](https://snk.fandom.com/wiki/Kuroko) (the referee that appears in the game with the two flags) and [Hikyaku](https://snk.fandom.com/wiki/Hikyaku) (the man who throws objects in the middle of the fights).
+
+![](https://2.bp.blogspot.com/-ashExrbTVcw/Ws9-CjelveI/AAAAAAAAGRA/-lQSFgCoMfctzE2XrcwAbKFw7W7n13R2ACLcBGAs/s1600/hikyaku%2Bin%2Bsamurai%2Bspirits%2Bshodown%2Bgame%2Bboy.jpg)
+
+_Hikyaku vs Jubei in Samurai Shodown for Game Boy_
