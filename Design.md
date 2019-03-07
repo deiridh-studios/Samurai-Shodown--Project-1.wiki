@@ -1,8 +1,8 @@
-**### Narrative structure**
+#  Narrative structure
 ***
 
 
-**## Story background:**
+ ## Story background:
 We can place this story in the XVIII century where a man named Shiro Tokisada Amakusa has been resurrected and taken by the demon Ambrosia, the dark demon from the demon world(called Makai).  This is resurrected after his death in hands of Japanese shogunate and to bring him alive Ambrosia uses the body of Hanzo’s son Shinzo Hattori, being Hanzo a playable character in this game.
 Amakusa with the help of the demon spreads the death, war and caos through the Japanese nation and the world, then a group of fighters decides to send the most powerful warrior to defeat Amakusa and end the reign of his satanic creed. This warrior will be de survivor of the battles between the fighters.
 
@@ -11,8 +11,8 @@ Amakusa with the help of the demon spreads the death, war and caos through the J
 There are twelve playable warriors in the original Samurai Shodown and each of these warriors have a different ending for the game if they reach the final battle with Amakusa the final boss.
 
 
-***
 
+ ## Characters:
 
 •	**Haohmaru:** this is maybe the most known character of the franchise and its protagonist, sharing this place with Nakoruru. This character was based in a Japanese fighter who claimed that never lost a battle. His story is the next:
 At the age of fifteen Haohmaru tries to defeat in combat the samurai Jubei Yagyu but fails because the experience disadvantage and the samurai send him to the house of a trainer named Nicotine Caffeine where meets his friend Genjuro Kibagami. Nicotine sees potential in his pupils and decides to make a tournament to decide who’s better and the winner will receive the exceptional sword Fugudoku. During the tournament the trainer sees how ambitious is Genjuro with the power but in Haohmaru sees the will to learn and be better fighter. Finally Haohmaru wins the sword and that’s the reason why Genjuro leaves the house. Then Haohmaru decides to travel around the world to learn and battle with others warriors and became the best of them.
@@ -80,3 +80,20 @@ This lyncher was the son of a righteous sheriff who fought the against bandits a
 •	**Hikyaku:** this character is based in a archaic Japanese messenger. Hikyaku is a servant of the Tokugawa clan that often is ordered to bring messages to the allies. When he was working Amakusa kidnapped his sister Yuki and make him work throwing food, money and bombs in the field of a battle without making any favours to the warriors. When Jubei defeats Amakusa and saves Yuki, Hikyaku is free again and decides to help Jubei in every mission.
 
 ![Samurai Shodown Game Boy Version](https://vignette.wikia.nocookie.net/snk/images/1/11/Hikyaku.jpg/revision/latest?cb=20170819002920&path-prefix=es)
+
+
+
+
+***
+
+# Controls
+
+![](https://upload.wikimedia.org/wikipedia/commons/c/ca/Neo-Geo-CD-Controller-FL.jpg)
+
+Like every other 2D fighting videogame Samurai Shodown have some basic controls or movements that you would be interested to learn if you want to beat your adversary. We can classify them in two categories: displacement move and fighting move.
+
+To make one of the first we will use the control lever or joystick, you can control the character movement right to left, jump, crouch, etc. With these movements you can also use dash using the "BAKUFU BLITZ" shifting the joystick twice forward quickly or the "FLYING RETREAT" shifting backwards, you can also guard if you move your character back when the enemy is hitting you. 
+
+Then, when we talk about the fihting movements whe have two type of them:
+* Slash(or hit when you are unarmed): you can use a weak attack with your weapon if you push A, a strong attack pushing B or a much powerful attack with your weapon if you press the two buttons at the same time.
+* Kick: the kick attack will not hurt the enemy as much as a weapon attack but maybe you will want to use it if you are unarmed or your adversary is out of range for your weapon. Like the slash attack you can spot differents intensities in your kicka, uing C you make a weak attack, with D you can add a some intensity into your kick and finally if you want to throw a powerful attack you can use twice at the same time.
