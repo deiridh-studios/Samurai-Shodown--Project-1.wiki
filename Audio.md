@@ -25,29 +25,28 @@
 ***
 
 # Menu:
-* [Continue](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Audio/Menu%20and%20Start/Samurai%20Shodown%20-%20CONTINUE.wav/)
-* [Enter Menu](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Audio/Menu%20and%20Start/Samurai%20Shodown%20-%20ENTER%20MENU.wav/)
-* [Game Over](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Audio/Menu%20and%20Start/Samurai%20Shodown%20-%20GAME%20OVER.wav/)
-* [Losed Match](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Audio/Menu%20and%20Start/Samurai%20Shodown%20-%20LOSED%20MATCH.wav/)
-* [Menu Soundtrack](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Audio/Menu%20and%20Start/Samurai%20Shodown%20-%20MENU%20SOUNDTRACK.ogg/)
-* [Selecting in Menu](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Audio/Menu%20and%20Start/Samurai%20Shodown%20-%20SELECTING%20IN%20MENU.wav/)
-* [Selecting Stage](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Audio/Menu%20and%20Start/Samurai%20Shodown%20-%20SELECTING%20STAGE.wav/)
-* [Start](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Audio/Menu%20and%20Start/Samurai%20Shodown%20-%20START.ogg/)
+* [Enter Menu](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Audio/Title%2C%20Menu%20and%20Map/Samurai%20Shodown%20-%20ENTER%20MENU.wav/)
+* [Losed Match](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Audio/Title%2C%20Menu%20and%20Map/Samurai%20Shodown%20-%20LOSED%20MATCH.wav/)
+* [Menu Soundtrack](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Audio/Title%2C%20Menu%20and%20Map/Samurai%20Shodown%20-%20Menu.ogg/)
+* [Selecting in Menu](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Audio/Title%2C%20Menu%20and%20Map/Samurai%20Shodown%20-%20SELECTING%20IN%20MENU.wav/)
+* [Selecting Stage](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Audio/Title%2C%20Menu%20and%20Map/Samurai%20Shodown%20-%20Selecting%20Stage.ogg/)
+* [Start](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Audio/Title%2C%20Menu%20and%20Map/Samurai%20Shodown%20-%20Start.ogg/)
+* [Start (title)](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Audio/Title%2C%20Menu%20and%20Map/Samurai%20Shodown%20-%20Start%20(title).ogg/)
 
 ***
 # Stages:
-* [Charlotte - F.R.A](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Audio/Stages%20Soundtracks/Samurai%20Shodown%20-%20Charlotte%20-%20F.R.A%20-%20With%20Referee's%20Voice.ogg/)
-* [Earthquake - Texas](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Audio/Stages%20Soundtracks/Samurai%20Shodown%20-%20Earthquake%20-%20Texas%20-%20Without%20Referee's%20Voice.ogg/)
-* [Galford - San Francisco](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Audio/Stages%20Soundtracks/Samurai%20Shodown%20-%20Galford%20-%20San%20Francisco%20-%20With%20Referee's%20Voice.ogg/)
-* [Gen-An - Onigami Isle](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Audio/Stages%20Soundtracks/Samurai%20Shodown%20-%20Gen-An%20-%20Onigami%20Isle%20-%20With%20Referee's%20Voice.mp3/)
-* [Hanzo - Japan](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Audio/Stages%20Soundtracks/Samurai%20Shodown%20-%20Hanzo%20-%20Japan%20-%20With%20Referee's%20Voice.ogg/)
-* [Haohmaru - Japan](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Audio/Stages%20Soundtracks/Samurai%20Shodown%20-%20Haohmaru%20-%20Japan%20-%20With%20Referee's%20Voice.ogg/)
-* [Jubei - Japan](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Audio/Stages%20Soundtracks/Samurai%20Shodown%20-%20Jubei%20-%20Japan%20-%20With%20Referee's%20Voice.ogg/)
-* [Kyoshiro - Tokio](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Audio/Stages%20Soundtracks/Samurai%20Shodown%20-%20Kyoshiro%20-%20Tokio%20-%20With%20Referee's%20Voice.ogg/)
-* [Nakoruru - Hokaiddo](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Audio/Stages%20Soundtracks/Samurai%20Shodown%20-%20Nakoruru%20-%20Hokaiddo%20-%20With%20Referee's%20Voice.ogg/)
-* [Tam Tam - Greenvale](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Audio/Stages%20Soundtracks/Samurai%20Shodown%20-%20Tam%20Tam%20-%20Greenvale%20-%20With%20Referee's%20Voice.ogg/)
-* [Ukyo - Japan](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Audio/Stages%20Soundtracks/Samurai%20Shodown%20-%20Ukyo%20-%20Japan%20-%20With%20Referee's%20Voice.ogg/)
-* [Wan-Fu - China](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Audio/Stages%20Soundtracks/Samurai%20Shodown%20-%20Wan-Fu%20-%20China%20-%20With%20Referee's%20Voice.ogg/)
+* [Charlotte - F.R.A](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Audio/Characters%20Stages/Foreign%20Lady%20(Charlotte).ogg/)
+* [Earthquake - Texas](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Audio/Characters%20Stages/Earth%20(Earthquake).ogg/)
+* [Galford - San Francisco](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Audio/Characters%20Stages/Tunny%20(Galford).ogg/)
+* [Gen-An - Onigami Isle](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Audio/Characters%20Stages/Ogre%20(Gen-an%20Shiranui).ogg/)
+* [Hanzo - Japan](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Audio/Characters%20Stages/Shadow%20(Hanzo%20Hattori).ogg/)
+* [Haohmaru - Japan](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Audio/Characters%20Stages/Masculine%20Song%20-Sun-%20(Haohmaru).ogg/)
+* [Jubei - Japan](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Audio/Characters%20Stages/Bamboo%20Thicket%20(Jubei%20Yagyu).ogg/)
+* [Kyoshiro - Tokio](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Audio/Characters%20Stages/Comma-Shaped%20Bead%20(Kyoshiro%20Senryo).ogg/)
+* [Nakoruru - Hokaiddo](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Audio/Characters%20Stages/Banquet%20of%20Nature%20(Nakoruru).ogg/)
+* [Tam Tam - Greenvale](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Audio/Characters%20Stages/Barbarian%20(Tam%20Tam).ogg/)
+* [Ukyo - Japan](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Audio/Characters%20Stages/Masculine%20Song%20-Moon-%20(Ukyo%20Tachibana).ogg/)
+* [Wan-Fu - China](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Audio/Characters%20Stages/Wan-Fu%20(Wan-Fu).ogg/)
 
 ***
 # History:
@@ -59,7 +58,9 @@
 * [06](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Audio/History/Samurai%20Shodown%20-%20History%20-%2006.wav/)
 * [07](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Audio/History/Samurai%20Shodown%20-%20History%20-%2007.wav/)
 * [08](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Audio/History/Samurai%20Shodown%20-%20History%20-%2008.wav/)
-
+* [ENDING 1 - Shout](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Audio/History/Endings/Shout%20(Ending%201).ogg/)
+* [ENDING 2 - Peace](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Audio/History/Endings/Peace%20(Ending%202).ogg/)
+* [CHARLOTTE ENDING - Revolutionary Lady](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Audio/History/Endings/Revolutionary%20Lady%20(Charlotte%20Ending).ogg/)
 
 ***
 # Fighters:
@@ -335,15 +336,15 @@
 ***
 
 # Others
-* [Amakusa's Full Fury](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Audio/Others/Samurai%20Shodown%20-%20Amakusa's%20Full%20Fury.ogg/)
-* [Dragon Slayer](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Audio/Others/Samurai%20Shodown%20-%20Demon%20Slayer.ogg/)
-* [Destruction](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Audio/Others/Samurai%20Shodown%20-%20Destruction.ogg/)
-* [Ending Story](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Audio/Others/Samurai%20Shodown%20-%20Ending%20Story.ogg/)
-* [Enter Amakusa](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Audio/Others/Samurai%20Shodown%20-%20Enter%20Amakusa.ogg/)
-* [Heroic Bragging](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Audio/Others/Samurai%20Shodown%20-%20Heroic%20Bragging.ogg/)
-* [Nagasaki Temple](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Audio/Others/Samurai%20Shodown%20-%20Nagasaki%20Temple.ogg/)
-* [Parting Words](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Audio/Others/Samurai%20Shodown%20-%20Parting%20Words.ogg/)
-* [Staff Roll](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Audio/Others/Samurai%20Shodown%20-%20Staff%20Roll.ogg/)
-* [Straw Dummy Slash](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Audio/Others/Samurai%20Shodown%20-%20Straw%20Dummy%20Slash.ogg/)
-* [The Demon Awakens](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Audio/Others/Samurai%20Shodown%20-%20The%20Demon%20Awakens.ogg/)
-* [Transformation](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Audio/Others/Samurai%20Shodown%20-%20Transformation.ogg/)
+* [Blaze (Transformation)](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Audio/Others/Blaze%20(Transformation).ogg/)
+* [Conclusion (Winning Demo)](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Audio/Others/Conclusion%20(Winning%20Demo).ogg/)
+* [Curtain Fall (Game Over)](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Audio/Others/Curtain%20Fall%20(Game%20Over).ogg/)
+* [Darkness (Amakusa Shiro Tokisada 2)](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Audio/Others/Darkness%20(Amakusa%20Shiro%20Tokisada%202).ogg/)
+* [Drum Roll 1 (Amakusa Demo)](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Audio/Others/Drum%20Roll%201%20(Amakusa%20Demo).ogg/)
+* [Drum Roll 2 (Final Demo)](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Audio/Others/Drum%20Roll%202%20(Final%20Demo).ogg/)
+* [Encore (Continue)](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Audio/Others/Encore%20(Continue).ogg/)
+* [Festival Music (Credits Roll)](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Audio/Others/Festival%20Music%20(Credits%20Roll).ogg/)
+* [Hard Work (Bonus Stage)](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Audio/Others/Hard%20Work%20(Bonus%20Stage).ogg/)
+* [Heartbeat (Amakusa Shiro Tokisada 1)](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Audio/Others/Heartbeat%20(Amakusa%20Shiro%20Tokisada%201).ogg/)
+* [Neo Geo Logo](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Audio/Others/Neo%20Geo%20Logo.ogg/)
+* [Ominous Feeling (Four Wins Demo)](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Audio/Others/Ominous%20Feeling%20(Four%20Wins%20Demo).ogg/)
