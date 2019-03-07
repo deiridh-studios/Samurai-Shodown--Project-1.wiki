@@ -115,39 +115,44 @@ _Samurai Shodown II (up) & Samurai Shodown 2019 (down)_
 
 ***
 # Technical profile
-Even though the game Samurai Shodown was originally released as a Neo Geo game, our team is going to develop the [SNES](https://en.wikipedia.org/wiki/Super_Nintendo_Entertainment_System) version of the game, so we are going to talk about the technical profile of the SNES.
+Our group is going to do the game Samurai Shodown for the Neo Geo because it is the original device for which it was thought to play with. However, there are two types of Neo Geo, the Neo Geo MVS (the arcade version) and the Neo Geo AES (the home console), we are going to use the Neo Geo AES which has dimensions of 325 mm x 237 mm x 60 mm (width x depth x height).
 
-**CPU:** [16-Bit Custom 65C816](https://en.wikipedia.org/wiki/WDC_65816/65802) running at 3.58 MHz (although the running time was changeable into 1.79 or 2.68 MHz).
+**CPU:** [16-bit Motorolla 68000](https://en.wikipedia.org/wiki/Motorola_68000) running at 12 MHz [8-bit Zilog Z80](https://en.wikipedia.org/wiki/Zilog_Z80) running at 4MHz.
 
-![](https://snescentral.com/0/8/2/0828/motherboard-small.jpg)![](https://upload.wikimedia.org/wikipedia/commons/thumb/6/68/W65C816S8PG-14_lg.jpg/220px-W65C816S8PG-14_lg.jpg)
+![](https://farm9.staticflickr.com/8213/8284910438_32b21dbd52_b.jpg)![](https://upload.wikimedia.org/wikipedia/commons/thumb/2/2e/KL_Motorola_MC68000_CLCC.jpg/330px-KL_Motorola_MC68000_CLCC.jpg)![](https://upload.wikimedia.org/wikipedia/commons/thumb/1/19/Zilog_Z80.jpg/330px-Zilog_Z80.jpg)
 
-_SNES motherboard (left) & microprocessor 65C816 (right)_
+_Neo Geo AES motherboard (up), microprocessor Motorolla 68000 (left) & microprocessor Zilog Z80 (right)_
 
-**Memory:** 128 Kilobytes (approximately 1Mbit) of RAM with a memory cycle time of 279 ms.
+**Memory:** 214 Kilobytes of RAM divided into 64 KBytes for the main CPU (Motorolla 68000), 84Kbytes for [Video RAM](https://en.wikipedia.org/wiki/Video_RAM_(dual-ported_DRAM)), 2 Kbytes for the Sound RAM (Zilog Z80) and 64 Kbytes for battery-backup save [NVRAM](https://en.wikipedia.org/wiki/Non-volatile_random-access_memory).
 
-**Display:** 64 Kilobytes of Video RAM for PPU ([Picture Processing Unit](https://en.wikipedia.org/wiki/Picture_Processing_Unit)), a resolution of 256x224 or 512x448 (even though most of the games used the resolution of 256x224 to avoid slowdowns. The sprites had a maximum size of 64x64 pixels and a minimum size of 8x8 pixels, a maximum of 128 sprites could be onscreen, 32 per [scanline](https://en.wikipedia.org/wiki/Scan_line) (a maximum of 256 pixels per scanline). The scrolling could be horizontal, vertical and diagonal.
+**Display:** A resolution of 320x224 (even though some games use a resolution of 304x224). The [sprites](https://en.wikipedia.org/wiki/Sprite_(computer_graphics)) had a maximum size of 16x512 pixels and a minimum size of 16x16 pixels, a maximum of 380 sprites could be onscreen, 96 per [scanline](https://en.wikipedia.org/wiki/Scan_line) (a maximum of 256 [sprite pixels](https://en.wikipedia.org/wiki/Texel_(graphics)) per scanline). Neo Geo AES has a non-scrolling [tilemap](https://en.wikipedia.org/wiki/Texel_(graphics)) (called fix layer), and has to use layers of sprites to generate scrolling backgrounds.
 
-**Color:** In the SNES there's a total of 32,768 colors available, even though there can be only a maximum number of 256 colors on screen.
+**Color:** In the SNES there's a total of 65,536 colors available, even though there can be only a maximum number of 4096-3840 colors on screen ``(there's a discrepancy of the number of colors between pages)``.
 
-**Cartridge size:** The usual size of cartridges were between 2 to 32 Mb, which had two different speeds ("SlowROM" and "FastROM"), however, the SNES could also allow cartridges with a size up to 48 Mb.
+**Sound:** [Yamaha YM2610](https://en.wikipedia.org/wiki/Yamaha_YM2610) [sound chip](https://en.wikipedia.org/wiki/Sound_chip) which is able to work with 15 different sound channels while working with the microprocessor Zilog Z80.
 
-![](https://i.ebayimg.com/images/g/czoAAOSw6iZcLmGE/s-l300.jpg)
+![](https://upload.wikimedia.org/wikipedia/commons/6/63/YM2610.jpg)
 
-_Samurai Shodown Cartridge for SNES_
+_Sound chip Yamaha YM2610_
 
-**Sound:** 64 Kilobytes of Sound RAM shared between the sound controller ([8-bit Sony SPC700 CPU](https://es.wikipedia.org/wiki/SPC700)) and the main sound chip (8-channel Sony S-DSP) which uses compressed sound waves.
+**Power:** In order to properly work, the Neo Geo AES has tow be connected to a current of 2A and a voltage of 5V. Having a voltage higher or lower than 5V by 0.2V could generate some problems (more voltage could kill the components quickly while less voltage could be the cause of resets or glitches). If the voltage reaches 9V, the console will be cooked.
 
-![](https://upload.wikimedia.org/wikipedia/commons/thumb/7/79/S-SMP_01.jpg/330px-S-SMP_01.jpg)
+**Game cartridge:** The Neo Geo AES uses [ROM cartridges](https://en.wikipedia.org/wiki/ROM_cartridge) of 19 cm by 13.6 cm and 330 megabits, however, it was later modified in order to make the cartridges with a size of 716 megabits. 
 
-_8-bit Sony SPC700 CPU_
+![](https://i.ebayimg.com/images/g/9t4AAOSwoYFboVU4/s-l300.jpg)
 
-**Power:** The SNES had a power input of 120V AC (Alterning Current), 60Hz and 17 Watts, and a power output of 10V DC (Direct Current), 850mA and 9V AC.
+_Samurai Shodown Cartridge for Neo Geo AES_
 
-**Controller:** 2 available [controllers](https://nintendo.fandom.com/wiki/Super_Nintendo_Entertainment_System_controller ) with a cross-shaped [D-pad](https://en.wikipedia.org/wiki/D-pad) on the left side, four buttons on the right side (A, B, X & Y) forming a diamond shape, two buttons on the middle (Start & Select) and two shoulder buttons (L & R).
+**Memory Card:** Neo Geo was the first console device to use [memory cards](https://en.wikipedia.org/wiki/Memory_card) in order to save games, also, the memory cards were compatible with the Neo Geo MVS, so the players could take their saved games in home to the arcade or save their games in the arcade and take it home. The memory cards had sizes between 2KiB to 16 KiB (all the sizes were multiples of 2 KiB).
 
-![](https://images-na.ssl-images-amazon.com/images/I/71b412mb4yL._SX425_.jpg)
+![](https://www.neostore.com/v/vspfiles/photos/378-2.jpg)
 
-_SNES controller_
+_Neo Geo Memory Card_
+
+**Controller:** 2 available controllers of 280 mm x 190 mm x 95 mm (width x depth x height) with a [joystick](https://en.wikipedia.org/wiki/Joystick) on the left side, four buttons on the right side (Pad A, Pad B, Pad C & Pad D), two buttons on the upper side in the middle (Select & Start).
+
+![](https://upload.wikimedia.org/wikipedia/commons/thumb/7/73/Neo-Geo-AES-Controller-FL.jpg/1200px-Neo-Geo-AES-Controller-FL.jpg)
+_Neo Geo AES controller_
 
 ***
 # History of the game:
@@ -213,3 +218,5 @@ Among the differences between versions (appart from the censor that most version
 ![](https://2.bp.blogspot.com/-ashExrbTVcw/Ws9-CjelveI/AAAAAAAAGRA/-lQSFgCoMfctzE2XrcwAbKFw7W7n13R2ACLcBGAs/s1600/hikyaku%2Bin%2Bsamurai%2Bspirits%2Bshodown%2Bgame%2Bboy.jpg)
 
 _Hikyaku vs Jubei in Samurai Shodown for Game Boy_
+
+***
