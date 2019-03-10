@@ -41,6 +41,10 @@ _Cut with black screen_
 
 _Tree and lanterns cut_
 
+![](https://raw.githubusercontent.com/deiridh-studios/Samurai-Shodown--Project-1/master/Wiki%20files/UI/Workflow%20of%20menus/intro.jpg)
+
+_Main start game screen_
+
 ![](https://raw.githubusercontent.com/deiridh-studios/Samurai-Shodown--Project-1/master/Wiki%20files/UI/Workflow%20of%20menus/duel.PNG)
 
 _Haohmaru vs. Ukyo (attract player mode)_
