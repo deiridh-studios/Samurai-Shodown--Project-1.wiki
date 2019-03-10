@@ -1,8 +1,8 @@
 # Page content
 
 1. [Workflow of menus](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/wiki/UI#workflow-of-menus)
-   * Start game & attract player mode
-   * Character and enemy selection
+   * [Start game & attract player mode](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/wiki/UI#start-game--attract-player-mode)
+   * [Character and enemy selection](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/wiki/UI#character-and-enemy-selection)
    * End of round
    * End of battle (lose)
    * Ending
