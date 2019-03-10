@@ -1,8 +1,99 @@
 # Page content
 
 1. [Workflow of menus](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/wiki/UI#workflow-of-menus)
+   * Start game & attract player mode
+   * Character and enemy selection
+   * End of round
+   * End of battle (lose)
+   * Ending
 2. HUD Analysis
 3. Spritesheet of all the UI elements
 ***
 
 # Workflow of menus
+## Start game & attract player mode
+When starting the game Samurai Shodown, a black screen with the logo Neo Geo and SNK appears. The next screen (starting with the [attract player mode](https://tvtropes.org/pmwiki/pmwiki.php/Main/AttractMode)) is a black one with the logo of SNK while some leaves of cherry trees fall, the logo then disappears (the leaves are still falling) and a text starts scrolling up and while a man (the character Haohmaru) sitting under a tree between two lanterns starts appearing. Next, there's a close-up of the man's eyes while appears a final sentence under it. After that, the man gets up and grabs his sword, the screen goes black and a two cuts are seen, and when the screen returns to have color, the character is with grabbing his sword with his right hand elevated and the superior part of the tree and the two lanterns start falling (showing a diagonal cut in all three objects). Finally, the screen changes with one that has two [Japanese symbols](https://en.wikipedia.org/wiki/Kanji) and the letters of Samurai Shodown start appearing, then a sword that crosses the word "Samurai", the SNK logo and a message that incites the player to push the button.
+If the player doesn't push any button, the screen will change into a demo of a fight between Haohmaru and [Ukyo](https://snk.fandom.com/es/wiki/Ukyo_Tachibana) in which the outcome of the fight is never seen (the fight stops before finishing) but the level of life of both characters before the fight stops is random. Then the sceen changes into a leaderboard of the top 5 scores (the title is "Samurai Top 5") while cherry trees' leaves start falling. After that, the screen changes into the black screen with the logo of SNK and the leaves falling and the attract player mode is repeated again.
+
+`The text in the intro is the following (the sentence after the colon is the one that appears with the close-up of the eyes): A samurai fears not death. Struggles to triumph over evil. And lives for one purpose: To destroy all enemies.`
+
+[![](https://raw.githubusercontent.com/deiridh-studios/Samurai-Shodown--Project-1/master/Wiki%20files/UI/Workflow%20of%20menus/screen1.PNG)](https://www.youtube.com/watch?v=E1LKtdwk7DU&list=PLTEEa2-9mZ7ZQCS1zQVlScdKfNfGQfUlc&index=6)
+
+_Click the image to see the full video of the intro of Samurai Shodown (the part in which the player doesn't push any button)_
+
+![](https://raw.githubusercontent.com/deiridh-studios/Samurai-Shodown--Project-1/master/Wiki%20files/UI/Workflow%20of%20menus/screen2.PNG)
+
+_SNK logo and leaves of cherry trees falling_
+
+![](https://raw.githubusercontent.com/deiridh-studios/Samurai-Shodown--Project-1/master/Wiki%20files/UI/Workflow%20of%20menus/screen3.PNG)
+
+_The text and Haohmaru appears_
+
+![](https://raw.githubusercontent.com/deiridh-studios/Samurai-Shodown--Project-1/master/Wiki%20files/UI/Workflow%20of%20menus/closeup.PNG)
+
+_Haohmaru's eyes and final sentence_
+
+![](https://raw.githubusercontent.com/deiridh-studios/Samurai-Shodown--Project-1/master/Wiki%20files/UI/Workflow%20of%20menus/cut.PNG)
+
+_Cut with black screen_
+
+![](https://raw.githubusercontent.com/deiridh-studios/Samurai-Shodown--Project-1/master/Wiki%20files/UI/Workflow%20of%20menus/endcut.PNG)
+
+_Tree and lanterns cut_
+
+![](https://raw.githubusercontent.com/deiridh-studios/Samurai-Shodown--Project-1/master/Wiki%20files/UI/Workflow%20of%20menus/duel.PNG)
+
+_Haohmaru vs. Ukyo (attract player mode)_
+
+![](https://raw.githubusercontent.com/deiridh-studios/Samurai-Shodown--Project-1/master/Wiki%20files/UI/Workflow%20of%20menus/top5.PNG)
+
+_Top 5 scores_
+
+When the player pushes any button, a screen appears with four options of difficulty (the title is "Level select"): easy, medium, hard and MVS (the arcade difficulty). Then, appears a tutorial that explains the main controls to the player (in a "fight" between Haohmaru and Ukyo in which the four buttons appear below the characters). The light attack with weapon (using the button A) is the first move the tutorial shows, the second one is the medium attack with weapon (which is done by pushing the button B). The next move is a combination of the buttons A & B, the strong attack with weapon, and after that, Ukyo manages to send the sword of Haohmaru away. The tutorial proceeds with the button A (light punch without a weapon), next the button B (medium punch without a weapon) and then the button A & B (strong punch without a weapon). Finally, the tutorial shows how to do the last moves, the kicks: button A to do a light kick, button B to do a medium kick and the buttons A & B to do a strong kick.
+
+![](https://raw.githubusercontent.com/deiridh-studios/Samurai-Shodown--Project-1/master/Wiki%20files/UI/Workflow%20of%20menus/levelselect.PNG)
+
+_Level select_
+
+![](https://raw.githubusercontent.com/deiridh-studios/Samurai-Shodown--Project-1/master/Wiki%20files/UI/Workflow%20of%20menus/attack1.PNG)
+
+_Light attack with weapon in the tutorial_
+
+![](https://raw.githubusercontent.com/deiridh-studios/Samurai-Shodown--Project-1/master/Wiki%20files/UI/Workflow%20of%20menus/attack1.PNG)
+
+_Medium attack with weapon in the tutorial_
+
+![](https://raw.githubusercontent.com/deiridh-studios/Samurai-Shodown--Project-1/master/Wiki%20files/UI/Workflow%20of%20menus/attack3.PNG)
+
+_Strong attack with weapon in the tutorial_
+
+![](https://raw.githubusercontent.com/deiridh-studios/Samurai-Shodown--Project-1/master/Wiki%20files/UI/Workflow%20of%20menus/tutorialfight.PNG)
+
+_Ukyo trying to send away the sword of Haohmaru in the tutorial_
+
+![](https://raw.githubusercontent.com/deiridh-studios/Samurai-Shodown--Project-1/master/Wiki%20files/UI/Workflow%20of%20menus/attack4.PNG)
+
+_Light attack without weapon in the tutorial_
+
+![](https://raw.githubusercontent.com/deiridh-studios/Samurai-Shodown--Project-1/master/Wiki%20files/UI/Workflow%20of%20menus/attack5.PNG)
+
+_Medium attack without weapon in the tutorial_
+
+![](https://raw.githubusercontent.com/deiridh-studios/Samurai-Shodown--Project-1/master/Wiki%20files/UI/Workflow%20of%20menus/attack6.PNG)
+
+__Strong attack without weapon in the tutorial__
+
+![](https://raw.githubusercontent.com/deiridh-studios/Samurai-Shodown--Project-1/master/Wiki%20files/UI/Workflow%20of%20menus/attack7.PNG)
+
+_Light kick in the tutorial_
+
+![](https://raw.githubusercontent.com/deiridh-studios/Samurai-Shodown--Project-1/master/Wiki%20files/UI/Workflow%20of%20menus/attack8.PNG)
+
+_Medium kick in the tutorial_
+
+![](https://raw.githubusercontent.com/deiridh-studios/Samurai-Shodown--Project-1/master/Wiki%20files/UI/Workflow%20of%20menus/attack9.PNG)
+
+_Strong kick in the tutorial_
+
+## Character and enemy selection
+After
