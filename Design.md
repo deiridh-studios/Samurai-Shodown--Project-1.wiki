@@ -21,6 +21,8 @@ That’s why finally gets to fight with the evil man Amakusa and beats him, just
 ![](https://vignette.wikia.nocookie.net/snk/images/a/ac/Haohmaru_SS_Sen.jpg/revision/latest/scale-to-width-down/230?cb=20170112212104&path-prefix=es)![](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/85f50e89990ff1617fc7c54f1af9a657b0cdc536/Personajes/haomaru.PNG?raw=true)
 _Samurai Shodown Sen._
 
+Haomaru enjoys the adrenaline of battle, he trust his abilities with the sword and he rathers to fight with a powerful enemy before a weak one. He is rude but kind, his principal worries are sake and food.
+
 ### **Ingame dialog:**
 **(CPU) Before Battle**
 * Lucky you. About to be killed by a legend.
@@ -56,6 +58,8 @@ _SNK Heroines: Tag Team Frenzy._
 
 Finally when she beats Amakusa, she can return to her land knowing that the nature and the world is safe once more. 
 
+Nakoruru is gentle and peaceful and most of times she seems shy. She is also calm and maternal, cause she used to take car of her sister. She use to protect the weak and innocent, but sometimes she desire to be a normal girl showing selfish feelings that take away friends and family.
+
 ### **Ingame dialog:**
 **(CPU) Before Battle**
 * By the mountain gods, victory will be mine.
@@ -89,6 +93,8 @@ Da* ring to strike a lady. Think it over in traction.
 ![](https://vignette.wikia.nocookie.net/snk/images/c/cc/Ukyo-sen.jpg/revision/latest/scale-to-width-down/230?cb=20170118221640&path-prefix=es)![](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/85f50e89990ff1617fc7c54f1af9a657b0cdc536/Personajes/ukyo.PNG?raw=true)
 _Samurai Shodown Sen._
 
+He is a full representation of a romantic knight, sometimes he writes haiku before and after a battle to avoid the the chaos of it.
+
 ### **Ingame dialog:**
 **(CPU) Before Battle**
 * Stop shaking! One slash and it's all over!
@@ -116,11 +122,12 @@ _Samurai Shodown Sen._
 
 
 
-
 •	** Wan-Fu, demon king of the continents:** this character is based on a warrior of the Sanada Ten Braves, a old Japanese group of ninjas. Wan-Fu is a rich character who is from a noble family from China. With his strategies and army he plans to domain all china. When this warrior hears that a group of powerful fighters is going to Japan he decides to go and recruit all of them and for that he fights each one and finally ends up killing Amakusa. Then he decides that no warrior in Japan is powerful enough to be recruited and he ends up going back to his country.
 
 ![](https://vignette.wikia.nocookie.net/snk/images/b/ba/Wanfu-sen.jpg/revision/latest/scale-to-width-down/230?cb=20170920075046&path-prefix=es)![](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/85f50e89990ff1617fc7c54f1af9a657b0cdc536/Personajes/wan%20fu.PNG?raw=true)
 _Samurai Shodown Sen._
+
+Wan-Fu is a man that follows tha action and wrath, he is impacient and reckless but in the end he is a good man. He is an ancient warrio who only sees respect in the courage of the battle.
 
 ### **Ingame dialog:**
 **(CPU) Before Battle**
@@ -154,6 +161,8 @@ Thi* nk of the glory. Cut me down and live forever in legend.
 
 ![](https://vignette.wikia.nocookie.net/snk/images/2/26/Tamtam-samurai-shodown-6-tenka-artwork.jpg/revision/latest/scale-to-width-down/230?cb=20170920085134&path-prefix=es)![](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/85f50e89990ff1617fc7c54f1af9a657b0cdc536/Personajes/tamtam.PNG?raw=true)
 _Samurai Shodown VI._
+
+Tam Tam is the best and most brave warrior of his tribe and he truly loves his people and home. He follows his father's steps to make him proud. He enjoys peacee and tries to be alwas with his sister. He believes in his gods and try to make them happy.
 
 ### **Ingame dialog:**
 **(CPU) Before Battle**
@@ -189,6 +198,8 @@ Charlotte is a French noble who likes to get along with the plebeian. She hears 
 ![](https://vignette.wikia.nocookie.net/snk/images/a/a5/Charlotte-sen.jpg/revision/latest/scale-to-width-down/230?cb=20170129010228&path-prefix=es)![](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/85f50e89990ff1617fc7c54f1af9a657b0cdc536/Personajes/Captura.PNG?raw=true)
 _Samurai Shodown Sen._
 
+Proud woman who seems to be a little masculine for her people, cause she talks like a soldier. Charlotte is gentle and kind with her mates and friends but is rude and rough in battle.
+
 ### **Ingame dialog:**
 **(CPU) Before Battle**
 * Don't ever talk about my breastplate again!
@@ -223,6 +234,8 @@ This lyncher was the son of a righteous sheriff who fought the against bandits a
 ![Samurai Shodown Sen](https://vignette.wikia.nocookie.net/snk/images/0/0f/Galford-sen.jpg/revision/latest/scale-to-width-down/230?cb=20170817230607&path-prefix=es)![](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/85f50e89990ff1617fc7c54f1af9a657b0cdc536/Personajes/galford.PNG?raw=true)
 _Samurai Shodown Sen._
 
+Unlike his srious face in battle Galford is a happy an optimistic person. The most cheerful ninja in the game. He follows a lot of american stereotypes in appearance, talk and personality. He has feelings for Nakoruru, but she seems to not like him that way.
+
 ### **Ingame dialog:**
 **(CPU) Before Battle**
 * I have long desired to fight with you. Come now!!!
@@ -255,6 +268,8 @@ _Samurai Shodown Sen._
 
 ![Samurai Shodown Sen](https://vignette.wikia.nocookie.net/snk/images/f/f0/Kyoshiro-sen.jpg/revision/latest/scale-to-width-down/230?cb=20170527231158&path-prefix=es)![](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/85f50e89990ff1617fc7c54f1af9a657b0cdc536/Personajes/kyoshiro.PNG?raw=true)
 _Samurai Shodown Sen._
+
+Kyoshiro is an historical example of the rebel artist of his age. He looks for new ways of dance and is bored abut the usual structure and looks forwards for the change and accepting the occidental ideals much more before that the people of his age. Kyoshiro is known by his daring charism.
 
 ### **Ingame dialog:**
 **(CPU) Before Battle**
@@ -610,7 +625,7 @@ Every playable character has his own combos or supermovements, you can see all o
 * **Poison Cloud Puff:** down, down+forwards, forwards+A/B/A+B
 * **Slaughterhouse Tumble:** forwards, down, down+forwards+A/B/A+B
 
-## Legend:
+## Key:
 * **',';** the player must push the buttons one after the other.
 * **'/';** it does not matter which button push the player, you can make the movement with both options.
 * **'+';** the player will have the buttons at the same time.
