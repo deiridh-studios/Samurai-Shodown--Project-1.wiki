@@ -304,6 +304,8 @@ Kyoshiro is an historical example of the rebel artist of his age. He looks for n
 ![SNK vs Capcom: SVC Chaos](https://vignette.wikia.nocookie.net/snk/images/1/17/Svc-earthquake.jpg/revision/latest/scale-to-width-down/230?cb=20170806231025&path-prefix=es)![](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/85f50e89990ff1617fc7c54f1af9a657b0cdc536/Personajes/earth.PNG?raw=true)
 _SNK vs Capcom: SVC Chaos._
 
+Earthquake does not respect anybody but himself and some of his supporters. He follows his greed and love for the material things and luxuries. He is not known to be a clever fighter and usually uses insults versus his adversaries.
+
 ### **Ingame dialog:**
 **(CPU) Before Battle**
 * Wherever you hide, my spear will find you.
@@ -336,6 +338,8 @@ _SNK vs Capcom: SVC Chaos._
 
 ![Samurai Shodown Sen](https://vignette.wikia.nocookie.net/snk/images/5/56/Hanzo-sen.jpg/revision/latest/scale-to-width-down/230?cb=20170820114119&path-prefix=es)![](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/85f50e89990ff1617fc7c54f1af9a657b0cdc536/Personajes/hanzo.PNG?raw=true)
 _Samurai Shodown Sen._
+
+Hano is a serious and 
 
 ### **Ingame dialog:**
 **(CPU) Before Battle**
