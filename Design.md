@@ -524,88 +524,88 @@ Every playable character has his own combos or supermovements, you can see all o
 * Summon Mamahaha B: 360º joysttick movement/full direction push+A/B/A+B(Without weapon)	
 
 ### Wan-Fu: 
-* Heavy Slash: backwards/forwards+B
-* Swordplay Blade: backwards/forwards+A+B
-* Crushing Tail Smack: backwards/forwards+C
-* Tail Crusher: backwards/forwards+C+D
-* Wall Crusher Toss: backwards/forwards+B(Without weapon)
-* Skull Crusher Slam: backwards/forwards+A+B(Without weapon)
-* Rolling Spirit Blast:	down, down+backwards, backwards+A/B/A+B(Weapon needed, will be unarmed at finishing the movement)
-* Spirit Blast Whirlwind Wham: forwards, down, down+forwards+A/B/A+B(Weapon needed)
+* **Heavy Slash:** backwards/forwards+B
+* **Swordplay Blade:** backwards/forwards+A+B
+* **Crushing Tail Smack:** backwards/forwards+C
+* **Tail Crusher:** backwards/forwards+C+D
+* **Wall Crusher Toss:** backwards/forwards+B _(Without weapon)_
+* **Skull Crusher Slam:** backwards/forwards+A+B _(Without weapon)_
+* **Rolling Spirit Blast:**	down, down+backwards, backwards+A/B/A+B _(Weapon needed, will be unarmed at finishing the movement)_
+* **Spirit Blast Whirlwind Wham:** forwards, down, down+forwards+A/B/A+B _(Weapon needed)_
 
 ### Tam Tam:
-* Multa Kaput Inclusio: backwards/forwards+B/D
-* Multa Gradius Inclusio: backwards/forwards+A/B	
-* Multa Gradius Inclusio: backwards/forwards+A/B(Without weapon)
-* Mula Gaboora: down, down+forwards, forwards+A/B/A+B
-* Paguna Paguna: charge forwards/backwards+A/B/A+B(Weapon needed)
-* Ahaooh Gabora: 360º joysttick movement/full direction push+A/B/A+B
-* Pagona Dios: down, down+backwards, backwards+C/D/C+D
+* **Multa Kaput Inclusio:** backwards/forwards+B/D
+* **Multa Gradius Inclusio:** backwards/forwards+A/B	
+* **Multa Gradius Inclusio:** backwards/forwards+A/B _(Without weapon)_
+* **Mula Gaboora:** down, down+forwards, forwards+A/B/A+B
+* **Paguna Paguna:** charge forwards/backwards+A/B/A+B _(Weapon needed)_
+* **Ahaooh Gabora:** 360º joysttick movement/full direction push+A/B/A+B
+* **Pagona Dios:** down, down+backwards, backwards+C/D/C+D
 
 ### Charlotte Christine Colde:
-* Lance de Lion: backwards/forwards+B//A+B/C/C+D
-* Splash Fount: A/B/A+B(Weapon needed, fast pushing)
-* Power Gradation: down+backwards, down, down+forwards+A/B/A+B(Weapon needed)
+* **Lance de Lion:** backwards/forwards+B//A+B/C/C+D
+* **Splash Fount:** A/B/A+B _(Weapon needed, fast pushing)_
+* **Power Gradation:** down+backwards, down, down+forwards+A/B/A+B _(Weapon needed)_
 
 ### Galford D. Weiler: 
-* Rolling Drop: backwards/forwards+A/B/A+B
-* Executioner Slash: backwards/forwards+C/C+D
-* Stardust Drop: backwards/forwards+C/C+D(Without weapon)
-* Leg Throw: down+A/A+B/C/C+D(Jumping)
-* Wall Jump: up+forwards/forwards/down+forwards(against map limits)
-* Plasma Blade: down, down+forwards, forwards+A/B/A+B
-* Strike Heads: forwards, down, down+forwards+C/D/C+D
-* Shadow Copy: forwards, backwards, down+backwards, down, down+forwards+A/B/C/D(teleport: A first left shadow, B second left shadow, C third left shadow, D fourth left shadow)
-* Rear Replica Attack: 360º joysttick movement/full direction push+B+C+D(Must be standing)
-* Head Replica Attack: B+C+D(Must be standing and must have been hurt)
-* Rush Dog: down, down+backwards, backwards+A/B/A+B
-* Machine Gun Dog: down, down+backwards, backwards+C
-* Diving Dog: down, down+backwards, backwards+D
+* **Rolling Drop:** backwards/forwards+A/B/A+B
+* **Executioner Slash:** backwards/forwards+C/C+D
+* **Stardust Drop:** backwards/forwards+C/C+D _(Without weapon)_
+* **Leg Throw:** down+A/A+B/C/C+D _(Jumping)_
+* **Wall Jump:** up+forwards/forwards/down+forwards _(against map limits)_
+* **Plasma Blade:** down, down+forwards, forwards+A/B/A+B
+* **Strike Heads:** forwards, down, down+forwards+C/D/C+D
+* **Shadow Copy:** forwards, backwards, down+backwards, down, down+forwards+A/B/C/D _(teleport: A first left shadow, B second left shadow, C third left shadow, D fourth left shadow)_
+* **Rear Replica Attack:** 360º joysttick movement/full direction push+B+C+D _(Must be standing)_
+* **Head Replica Attack:** B+C+D _(Must be standing and must have been hurt)_
+* **Rush Dog:** down, down+backwards, backwards+A/B/A+B
+* **Machine Gun Dog:++ down, down+backwards, backwards+C
+* **Diving Dog:** down, down+backwards, backwards+D
 
 ### Kyoshiro Senryo:
 * **Lance Throw Fandango:** backwards/forwards+A/B/A+B
 * **Whiling Throw:** backwards/forwards+C
 * **Hair Strangle Fandango:** backwards/forwards+C+D
-* **Whiling Throw:** forwards+B_(Without weapon)_
-* **Hair Strangle Fandango:** forwards+A+B_(Without weapon)_
-* **Crawling:** down+backwards/down+forwards_(Keep it pushed)_
-* **Lion's Tail Blast:** down, down+backwards, backwards+C/D/C+D_(Weapon needed)_
-* **Twisting Heavens:** forwards, down+backwards, down, down+forwards+A/B/A+B_(Weapon needed)_
+* **Whiling Throw:** forwards+B _(Without weapon)_
+* **Hair Strangle Fandango:** forwards+A+B _(Without weapon)_
+* **Crawling:** down+backwards/down+forwards _(Keep it pushed)_
+* **Lion's Tail Blast:** down, down+backwards, backwards+C/D/C+D _(Weapon needed)_
+* **Twisting Heavens:** forwards, down+backwards, down, down+forwards+A/B/A+B _(Weapon needed)_
 * **Dance of Fire:** down+backwards, down, down+forwards, forwards+A/B/A+B
 * **Cut Wind Fan:** down, down+backwards, backwards+A/B/A+B
-* **Smoldering Blood Pounce:** down+A+B_(Jumping, weapon needed)_
+* **Smoldering Blood Pounce:** down+A+B _(Jumping, weapon needed)_
 
 ### Earthquake:
 * **Death Throw:** backwards/forwards+B/D
 * **Skunk Burst:** backwards/forwards+A+B
-* **Wall Jump:** up+forwards/forwards/down+forwards_(against map limits)_
-* **Fat Chainsaw:** A/B/A+B_(push it fast)_
-* **Bounding Fat:** down+C+D_(Jumping)_
+* **Wall Jump:** up+forwards/forwards/down+forwards _(against map limits)_
+* **Fat Chainsaw:** A/B/A+B _(push it fast)_
+* **Bounding Fat:** down+C+D _(Jumping)_
 
 ### Hanzo Hattori:
 * **Sky Willing Throw:** backwards/forwards+A/B/A+B
 * **Head Throw Slash:** backwards/forwards+C/C+D
-* **Head Throw:** backwards/forwards+C/C+D_(Without weapon)_
-* **Rolling Aerial Attack:** down+A/A+B/C/C+D(Jumping)
-* **Wall Jump: up+forwards/forwards/down+forwards_(against map limits)_
+* **Head Throw:** backwards/forwards+C/C+D _(Without weapon)_
+* **Rolling Aerial Attack:** down+A/A+B/C/C+D _(Jumping)_
+* **Wall Jump: up+forwards/forwards/down+forwards _(against map limits)_
 * **Ninja Windsplitter:** down, down+forwards, forwards+A/B/A+B
 * **Ninja Shrike Dash:** forwards, down, down+forwards+C/D/C+D
 * **Ninja Exploding Rage Blast:** charge backwards/forwards +A/B/A+B
-* **Ninja Shadow Split:** forwards, backwards, down+backwards, down, down+forwards+A/B/C/D_(teleport: A first left shadow, B second left shadow, C third left shadow, D fourth left shadow)_
-* **Gashing Ninja Cicada Larva:** 360º joysttick movement/full direction push+B+C+D_(Must be standing)_
-* **Falling Ninja Cicada Larva:** B+C+D_(Must be standing and must have been hurt)_
+* **Ninja Shadow Split:** forwards, backwards, down+backwards, down, down+forwards+A/B/C/D _(teleport: A first left shadow, B second left shadow, C third left shadow, D fourth left shadow)_
+* **Gashing Ninja Cicada Larva:** 360º joysttick movement/full direction push+B+C+D _(Must be standing)_
+* **Falling Ninja Cicada Larva:** B+C+D _(Must be standing and must have been hurt)_
 
 ### Jubei Yagyu:
 * **Shoulder Throw:** backwards/forwards+B/A+B
 * **Pinwheel Throw:** backwards/forwards+D/C+D
-* **Sabre Trash:** A/B/A+B_(Weapon needed, fast pushing)_
-* **Geyser Thrust:** down, down+forwards, forwards+A/B/A+B_(Weapon needed)_
-* **Tsunami Sabre:** forwards, down, down+forwards+A/B/A+B_(Weapon needed)_
+* **Sabre Trash:** A/B/A+B _(Weapon needed, fast pushing)_
+* **Geyser Thrust:** down, down+forwards, forwards+A/B/A+B _(Weapon needed)_
+* **Tsunami Sabre:** forwards, down, down+forwards+A/B/A+B _(Weapon needed)_
 
 ### Genan Shiranui:
 * **Gen-An Deadly Claw:** backwards/forwards+A/B/A+B
 * **Knee Kick:** backwards/forwards+C/C+D
-* **Knee Kick:** backwards/forwards+C/C+D_(Without weapon)_
-* **Crawling:** down+backwards/down+forwards_(Keep it pushed)_
+* **Knee Kick:** backwards/forwards+C/C+D _(Without weapon)_
+* **Crawling:** down+backwards/down+forwards _(Keep it pushed)_
 * **Poison Cloud Puff:** down, down+forwards, forwards+A/B/A+B
 * **Slaughterhouse Tumble:** forwards, down, down+forwards+A/B/A+B
