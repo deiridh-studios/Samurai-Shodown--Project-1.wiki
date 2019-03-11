@@ -60,6 +60,7 @@ In the rest of the room we can see two statues placed ona black and white shiny 
 Lights como from both sides of the scene so it's a very enlightened scene.
 At the back of the stage we could see two guardians of the palace under a big painting of a noble knight defeating his enemy. 
 
+Check the [stage](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Art/Stages/Charlotte%20stage(Versailles%20palace).png) 
 ### Earthquake stage. Southern Texas canyon)
 In this stage we are located in southern texas canyon, homeland of earthquake.
 It’s a very enlightened scene, where the light comes from behind the canyon and doesn’t disturb the scene, the main colors are a light brown and the blue of the sky, represents perfectly the landscape of the canyon. This stage is a very big and empty space, so it has no detail.
