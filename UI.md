@@ -3,8 +3,8 @@
 1. [Workflow of menus](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/wiki/UI#workflow-of-menus)
    * [Start game & attract player mode](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/wiki/UI#start-game--attract-player-mode)
    * [Character and enemy selection](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/wiki/UI#character-and-enemy-selection)
-   * End of round
-   * Losing a battle
+   * [End of round](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/wiki/UI#end-of-round)
+   * [Losing a battle](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/wiki/UI#losing-a-battle)
    * Ending
 2. HUD Analysis
 3. Spritesheet of all the UI elements
