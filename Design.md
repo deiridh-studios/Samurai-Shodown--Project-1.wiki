@@ -339,7 +339,7 @@ Earthquake does not respect anybody but himself and some of his supporters. He f
 ![Samurai Shodown Sen](https://vignette.wikia.nocookie.net/snk/images/5/56/Hanzo-sen.jpg/revision/latest/scale-to-width-down/230?cb=20170820114119&path-prefix=es)![](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/85f50e89990ff1617fc7c54f1af9a657b0cdc536/Personajes/hanzo.PNG?raw=true)
 _Samurai Shodown Sen._
 
-Hano is a serious and 
+Hanzo is a serious and amenable man. Usually is seen laughing at his enemys and looking for the best warrior to challenge him.
 
 ### **Ingame dialog:**
 **(CPU) Before Battle**
@@ -374,6 +374,8 @@ Hano is a serious and
 ![Samurai Shodown Sen](https://vignette.wikia.nocookie.net/snk/images/9/97/Jubei_SS_Sen.jpg/revision/latest/scale-to-width-down/230?cb=20170114211510&path-prefix=es)![](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/85f50e89990ff1617fc7c54f1af9a657b0cdc536/Personajes/jubei.PNG?raw=true)
 _Samurai Shodown Sen._
 
+Rude and experimented warrior who's loyal to his shogunato from Tokugawa as a ronin. He enjoys seeing the potential of younger warriors and encourage them to be better than him some day. Unlike his friend Hanzo, Jubei is more happy and unworried out of the battle, he also enjoys peace and a good guffaw.
+
 ### **Ingame dialog:**
 **(CPU) Before Battle**
 * No,I'm not related to that guy in Fatal Fury!
@@ -407,6 +409,8 @@ _Samurai Shodown Sen._
 ![Samurai Shodown](https://vignette.wikia.nocookie.net/snk/images/3/3c/Genan-sstenka.png/revision/latest/scale-to-width-down/230?cb=20170815062601&path-prefix=es)![](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/85f50e89990ff1617fc7c54f1af9a657b0cdc536/Personajes/genan.PNG?raw=true)
 _Samurai Shodown VI._
 
+Genan is the typical confident but clumsy character in a saga, he declares himself as a king but really is from the bottom of the society. He's so violent and stupid to be feared and dangerous for the humanity but a strong hit or a powerful enemy will make him hide.  
+
 ### **Ingame dialog:**
 **(CPU) Before Battle**
 * Will I get some of your estate?
@@ -439,6 +443,8 @@ _Samurai Shodown VI._
 
 ![Samurai Shodown VI](https://vignette.wikia.nocookie.net/snk/images/2/28/Amakusa-btenka.png/revision/latest/scale-to-width-down/230?cb=20170813182058&path-prefix=es)
 _Samurai Shodown VI._
+
+Amakusa is a crazy and vengeful spirit. With Ambrosia's power is a weapon of destruction. When is free from Ambrosia's spell he returns to a kind and merciful soul. Amakusa is a narcisist and thats the reason that he traded with Ambrosia.
 
 ### **Ingame dialog:**
 **(CPU) Before Battle**
