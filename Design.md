@@ -609,3 +609,8 @@ Every playable character has his own combos or supermovements, you can see all o
 * **Crawling:** down+backwards/down+forwards _(Keep it pushed)_
 * **Poison Cloud Puff:** down, down+forwards, forwards+A/B/A+B
 * **Slaughterhouse Tumble:** forwards, down, down+forwards+A/B/A+B
+
+## Legend:
+* ','; the player must push the buttons one after the other.
+* '/'; it does not matter which button push the player, you can make the movement with both options.
+* '+'; the player will have the buttons at the same time.
