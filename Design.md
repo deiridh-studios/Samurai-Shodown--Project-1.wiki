@@ -543,9 +543,16 @@ Every playable character has his own combos or supermovements, you can see all o
 * Pagona Dios: down, down+backwards, backwards+C/D/C+D
 
 ### Charlotte Christine Colde:
+
 ### Galford D. Weiler: 
 ### Kyoshiro Senryo:
 ### Earthquake:
 ### Hanzo Hattori:
 ### Jubei Yagyu:
+* Shoulder Throw: backwards/forwards+B/A+B
+* Pinwheel Throw: backwards/forwards+D/C+D
+* Sabre Trash: A/B/A+B(Weapon needed, fast pushing)
+* Geyser Thrust: down, down+forwards, forwards+A/B/A+B(Weapon needed)
+* Tsunami Sabre: forwards, down, down+forwards+A/B/A+B(Weapon needed)
+
 ### Genan Shiranui:
