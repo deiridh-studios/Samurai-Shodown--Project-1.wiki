@@ -65,7 +65,7 @@ Check the [stage](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/
 In this stage we are located in southern texas canyon, homeland of earthquake.
 It’s a very enlightened scene, where the light comes from behind the canyon and doesn’t disturb the scene, the main colors are a light brown and the blue of the sky, represents perfectly the landscape of the canyon. This stage is a very big and empty space, so it has no detail.
 
-Check the[stage](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Art/Stages/TexasEarthquake.png)
+Check the [stage](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Art/Stages/TexasEarthquake.png)
 
 ### Galford stage. San Francisco.
 Galford is a character from America, from the United States, so his stage is located in a port in San Francisco during the sunset. San Francisco is the city where this character was born.
