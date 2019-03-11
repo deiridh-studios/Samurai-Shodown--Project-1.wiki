@@ -563,9 +563,25 @@ Every playable character has his own combos or supermovements, you can see all o
 * Diving Dog: down, down+backwards, backwards+D
 
 ### Kyoshiro Senryo:
-
+* Lance Throw Fandango: backwards/forwards+A/B/A+B
+* Whiling Throw: backwards/forwards+C
+* Hair Strangle Fandango: backwards/forwards+C+D
+* Whiling Throw: forwards+B(Without weapon)
+* Hair Strangle Fandango: forwards+A+B(Without weapon)
+* Crawling: down+backwards/down+forwards(Keep it pushed)
+* Lion's Tail Blast: down, down+backwards, backwards+C/D/C+D(Weapon needed)
+* Twisting Heavens: forwards, down+backwards, down, down+forwards+A/B/A+B(Weapon needed)
+* Dance of Fire: down+backwards, down, down+forwards, forwards+A/B/A+B
+* Cut Wind Fan: down, down+backwards, backwards+A/B/A+B
+* Smoldering Blood Pounce:down+A+B(Jumping, weapon needed)
 
 ### Earthquake:
+* Death Throw: backwards/forwards+B/D
+* Skunk Burst: backwards/forwards+A+B
+* Wall Jump: up+forwards/forwards/down+forwards(against map limits)
+* Fat Chainsaw: A/B/A+B(push it fast)
+* Bounding Fat: down+C+D(Jumping)
+
 ### Hanzo Hattori:
 * Sky Willing Throw: backwards/forwards+A/B/A+B
 * Head Throw Slash: backwards/forwards+C/C+D
@@ -587,3 +603,9 @@ Every playable character has his own combos or supermovements, you can see all o
 * Tsunami Sabre: forwards, down, down+forwards+A/B/A+B(Weapon needed)
 
 ### Genan Shiranui:
+* Gen-An Deadly Claw: backwards/forwards+A/B/A+B
+* Knee Kick: backwards/forwards+C/C+D
+* Knee Kick: backwards/forwards+C/C+D(Without weapon)
+* Crawling: down+backwards/down+forwards(Keep it pushed)
+* Poison Cloud Puff: down, down+forwards, forwards+A/B/A+B
+* Slaughterhouse Tumble: forwards, down, down+forwards+A/B/A+B
