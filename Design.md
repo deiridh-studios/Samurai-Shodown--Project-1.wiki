@@ -493,15 +493,20 @@ Every playable character has his own combos or supermovements, you can see all o
 
 ![](https://raw.githubusercontent.com/deiridh-studios/Samurai-Shodown--Project-1/master/Controls/Captura.PNG)
 
-* Haomaru:
-* Nakoruru:
-* Ukyo Tachibana: 
-* Wan-Fu:
-* Tam Tam:
-* Charlotte Christine Colde: 
-* Galford D. Weiler: 
-* Kyoshiro Senryo:
-* Earthquake:
-* Hanzo Hattori:
-* Jubei Yagyu:
-* Genan Shiranui: 
+## Combos and characters advanced controls:
+**Haomaru: ** 
+* Side Throw: back/forwards+B, A+B
+* Vacuum Overhead Throw:back/forwards+C, C+D
+* Cyclone Slash: down,down+forwards, forwards+A, B, A+B
+* Crescent Moon Slash: forwards, down+back, down, down+forwards+A, B, A+B
+**Nakoruru:**
+**Ukyo Tachibana:** 
+**Wan-Fu:**
+**Tam Tam:**
+**Charlotte Christine Colde: **
+**Galford D. Weiler:** 
+**Kyoshiro Senryo:**
+**Earthquake:**
+**Hanzo Hattori:**
+**Jubei Yagyu:**
+**Genan Shiranui: **
