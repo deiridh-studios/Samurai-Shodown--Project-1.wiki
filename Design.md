@@ -20,7 +20,30 @@ That’s why finally gets to fight with the evil man Amakusa and beats him, just
 
 ![](https://vignette.wikia.nocookie.net/snk/images/a/ac/Haohmaru_SS_Sen.jpg/revision/latest/scale-to-width-down/230?cb=20170112212104&path-prefix=es)![](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/85f50e89990ff1617fc7c54f1af9a657b0cdc536/Personajes/haomaru.PNG?raw=true)
 
-**Ingame dialog:**
+### **Ingame dialog:**
+**(CPU) Before Battle**
+* Lucky you. About to be killed by a legend.
+
+**(CPU) Before Battle**
+* To fight. To die. Enjoy the afterlife.
+
+**(CPU) Before Mirror Match**
+* Oooh,goody!A challenger. Who is stronger?Hint.Me!
+
+**Final Quote**
+* Whew, what a fight. I'm speachless. Not!
+
+**Win Quote**
+* Hmm.Not bad. I have met the second strongest in the world.
+
+**Win Quote (Fatal Finish)**
+* To call me "awesome" is an understatement.
+
+**Win Quote (Special Finish)**
+* For wimps like you, using my full strength is unnecessary.
+
+**Win Quote vs. Haohmaru**
+* Was all my work for naught? Or am I too damn good?
 
 •	**Nakoruru, the angle-faced eagle handler:** warrior and daughter this girl lives in the nation of Kamui Kotan, in this nation they have an spiritual bond with the earth and nature and to protect it a warrior. When the father of Nakoruru dies when she is fifteen by the hand of a warrior she decides to became the new fighter of Kamui and protector of the nature. She always travels with Mamahaha, her falcon friend who helps her in combat. 
 
@@ -28,87 +51,370 @@ That’s why finally gets to fight with the evil man Amakusa and beats him, just
 
 Finally when she beats Amakusa, she can return to her land knowing that the nature and the world is safe once more. 
 
-**Ingame dialog:**
+### **Ingame dialog:**
+**(CPU) Before Battle**
+By the mountain gods, victory will be mine.
+
+**(CPU) Before Battle**
+Scourge to the Ainu, prepare to die.
+
+**(CPU) Before Mirror Match**
+If you're going to copy me,be prettier about it.
+
+**Final Quote**
+Who ever defiless the body, nature shall feel my wrath.
+
+**Win Quote**
+Against my Hokkaido Hurricane attack,you didn't have a chance.
+
+**Win Quote (Fatal Finish)**
+Daring to strike a lady. Think it over in traction.
+
+**Win Quote (Special Finish)**
+With the mountain gods. Protecting me, I can't lose.
+
+**Win Quote vs. Nakoruru**
+Strength. Beauty. I am without equal in god's kingdom.
 
 •	**Ukyo Tachibana, the merciless samurai heart-throe:** this character is the representation of the main rival of the swordsman that Haohmaru represents, making the rivalry between the characters based in a real fact. Ukyo is a swordsman who loves Kei Odagiri, a noble, although he has a good impact in women he just loves Kei and fights for his love to prove him. This warrior is ill with tuberculosis and wants to dedicate his life to protect and court his loved one. When he knows that the Suprem Flower is located in Makai he decides to kill Amakusa and achieve the flower, then give it to Kei.
 
 ![](https://vignette.wikia.nocookie.net/snk/images/c/cc/Ukyo-sen.jpg/revision/latest/scale-to-width-down/230?cb=20170118221640&path-prefix=es)![](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/85f50e89990ff1617fc7c54f1af9a657b0cdc536/Personajes/ukyo.PNG?raw=true)
 
-**Ingame dialog:**
+### **Ingame dialog:**
+**(CPU) Before Battle**
+Stop shaking! One slash and it's all over!
+
+**(CPU) Before Battle**
+Clear your thoughts and maybe you will win. Not!
+
+**(CPU) Before Mirror Match**
+Hey! That's my face. You're meat, beanhead.
+
+**Final Quote**
+Life is a stewed peach in a lot of syrup... Ukyo.
+
+**Win Quote**
+You almost scratched my perfect face. Oooh, to think of it!
+
+**Win Quote (Fatal Finish)**
+The moment I drew my sword, the fight was over. Ho-hum.
+
+**Win Quote (Special Finish)**
+A perfect attack and deadly handsome. I am too much!
+
+**Win Quote vs. Ukyo**
+Even if you imitate me, you still can't get a date!
 
 •	**Wan-Fu, demon king of the continents:** this character is based on a warrior of the Sanada Ten Braves, a old Japanese group of ninjas. Wan-Fu is a rich character who is from a noble family from China. With his strategies and army he plans to domain all china. When this warrior hears that a group of powerful fighters is going to Japan he decides to go and recruit all of them and for that he fights each one and finally ends up killing Amakusa. Then he decides that no warrior in Japan is powerful enough to be recruited and he ends up going back to his country.
 
 ![](https://vignette.wikia.nocookie.net/snk/images/b/ba/Wanfu-sen.jpg/revision/latest/scale-to-width-down/230?cb=20170920075046&path-prefix=es)![](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/85f50e89990ff1617fc7c54f1af9a657b0cdc536/Personajes/wan%20fu.PNG?raw=true)
 
-**Ingame dialog:**
+### **Ingame dialog:**
+**(CPU) Before Battle**
+Life is a dream, and it's morning for you.
+
+**(CPU) Before Battle**
+The name is Wan-Fu. King Wan-Fu.
+
+**(CPU) Before Mirror Match**
+Long time, no see, bro! Let's dance our way to heaven.
+
+**Final Quote**
+I'm more than you expect. Pal! And it's not just the weight.
+
+**Win Quote**
+Think of the glory. Cut me down and live forever in legend.
+
+**Win Quote (Fatal Finish)**
+I thought I was dead. But I think I'm Cleopatra, too.
+
+**Win Quote (Special Finish)**
+For everyone to remember: I am Wan-Fu. Hear me roar.
+
+**Win Quote vs. Wan Fu**
+Goodbye, brothers. Forget me not in that eternal sleep.
 
 •	**Tam Tam, the incan avenger:** he is the best warrior of his tribe called  Green Hell, the ancient ones in the tribe figured out that their magic stone “Palenke Stone” is missing and because of that the tribe is in agony to survive due the lack of the magic rock. So this warrior decides to recover the stone. This is the magic stone that Amakusa uses to create more demon power, Tam Tam must beat all the warriors in Japan and finally confront Amakusa. He end up killing Amakusa and getting back the Palenke Stone to his tribe.
 
 ![](https://vignette.wikia.nocookie.net/snk/images/2/26/Tamtam-samurai-shodown-6-tenka-artwork.jpg/revision/latest/scale-to-width-down/230?cb=20170920085134&path-prefix=es)![](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/85f50e89990ff1617fc7c54f1af9a657b0cdc536/Personajes/tamtam.PNG?raw=true)
 
-**Ingame dialog:**
+### **Ingame dialog:**
+**(CPU) Before Battle**
+I'm strong. You're weak. You'll lose. Questions?
+
+**(CPU) Before Battle**
+Wherever you hide, my spear will find you.
+
+**(CPU) Before Mirror Match**
+Your eyes are a warrior's. Your clothes...well.
+
+**Final Quote**
+Oh! Great Quexiquatil! I am yours for eternity.
+
+**Win Quote**
+My spirit burns like the sun and I shall dry you like a prune.
+
+**Win Quote (Fatal Finish)**
+My boiling blood bubbles for battle.
+
+**Win Quote (Special Finish)**
+Feel the samba rhythm. Chika cha, chika cha. Babaloooh.
+
+**Win Quote vs. Tam Tam**
+I salute your noble death. Wook ah wook ah woo woo.
 
 •	**Charlotte Christine Colde, the noble revolutionette:** this character appearance is based in Oscar François de Jarjayes, this is character from the manga Versailles no Bara.
 Charlotte is a French noble who likes to get along with the plebeian. She hears about a number of catastrophes without reason and decides to investigate. She ends up fighting against Amakusa and killing him. Then she gets back to his land to help in the French Revolution.
 
 ![](https://vignette.wikia.nocookie.net/snk/images/a/a5/Charlotte-sen.jpg/revision/latest/scale-to-width-down/230?cb=20170129010228&path-prefix=es)![](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/85f50e89990ff1617fc7c54f1af9a657b0cdc536/Personajes/Captura.PNG?raw=true)
 
-**Ingame dialog:**
+### **Ingame dialog:**
+**(CPU) Before Battle**
+Don't ever talk about my breastplate again!
+
+**(CPU) Before Battle**
+All warriors are not called "sir." Twit!
+
+**(CPU) Before Mirror Match**
+You dare confront me? Plucky. You are, but, sadly, dead.
+
+**Final Quote**
+A fabulous babe with unbeatable moves. I am magunifique.
+
+**Win Quote**
+Au revoir,petit chou. For I will seize victory from vous.
+
+**Win Quote (Fatal Finish)**
+A woman of my breeding cannot lose.
+
+**Win Quote (Special Finish)**
+I live to break the grip of tyrants and enslave my enemies.
+
+**Win Quote vs. Charlotte**
+Protecting the honor of my family is my bread and brie..
 
 •	**Galford D. Weiler, the ninja knight without a cause:** this character was inspired by the main character from the manga Doubutsu no Oisha-san who’s mate is a husky that helps in battle if its needed. 
 This lyncher was the son of a righteous sheriff who fought the against bandits all his life. When Galford’s father died to protect him from a bullet, asked the boy to be strong and that’s the reason why Galford became sailor and learned the Japanese ninja style of fighting. From the death of his father he brought with him the bullet that killed the sheriff until one day he decides to build a sword(the Justice Blade) with the metal of the bullet in it. From that moment Galford started fighting bandits and criminals and ended his training with Ayame, Hanzo’s master wife and there was when he met Earthquake. When he finally beats Amakusa in the final battle he decides to destroy the source of the power, the “Palenke Stone”, with that he breaks the spell of the resurrection that used the demon in Amakusa and finally he moves forward to male justice in the world with a new litter of dogs.
 
 ![Samurai Shodown Sen](https://vignette.wikia.nocookie.net/snk/images/0/0f/Galford-sen.jpg/revision/latest/scale-to-width-down/230?cb=20170817230607&path-prefix=es)![](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/85f50e89990ff1617fc7c54f1af9a657b0cdc536/Personajes/galford.PNG?raw=true)
  
-**Ingame dialog:**
+### **Ingame dialog:**
+**(CPU) Before Battle**
+I have long desired to fight with you. Come now!!!
+
+**(CPU) Before Battle**
+My eyes are blue, but I know samurai's spirits!
+
+**(CPU) Before Mirror Match**
+Hit me with your best shot.
+
+**Final Quote**
+Another legend is born. Right, Poppy? "Wof, woof"
+
+**Win Quote**
+Forgive me. I possess power you can only dream of.
+
+**Win Quote (Fatal Finish)**
+Whew. That was a close one. Eh, Poppy. "Woof."
+
+**Win Quote (Special Finish)**
+Maybe I should get back to basics and stop the flash..naah.
+
+**Win Quote vs. Galford**
+Boy! Meet me when you can lift your sword, wimp!
 
 •	**Kyoshiro Senryo, the kabuki master:** Kyoshiro is a master of the strange art of fighting named kabuki, he is convinced that his fight is the most beautiful and majestic of all styles of fights. This is the reason why he decides to travel around the world showing and proving what he thinks. Finally when he beats Amakusa he uses the palace where Amakusa resides to teach and show the kabuki art of fighting.
 
 ![Samurai Shodown Sen](https://vignette.wikia.nocookie.net/snk/images/f/f0/Kyoshiro-sen.jpg/revision/latest/scale-to-width-down/230?cb=20170527231158&path-prefix=es)![](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/85f50e89990ff1617fc7c54f1af9a657b0cdc536/Personajes/kyoshiro.PNG?raw=true)
 
-**Ingame dialog:**
+### **Ingame dialog:**
+**(CPU) Before Battle**
+Whoops! So much for an encore. I killed him.
+
+**(CPU) Before Battle**
+Now in this scene, I rip open your belly.
+
+**(CPU) Before Mirror Match**
+To face me is to face perfection. Act well.
+
+**Final Quote**
+This is how a real kabuki dances! Woogie woogie wee!
+
+**Win Quote**
+The curtain draws near. And now, the bloody finale!
+
+**Win Quote (Fatal Finish)**
+Chasing away my audience!! Idiot!! Face your punishment.
+
+**Win Quote (Special Finish)**
+You fool! You...you critic! To the pits of hell, slime!
+
+**Win Quote vs. Kyoshiro**
+To the fires of hell with you, ham!
 
 •	**Earthquake, the texan ninja anachronism:** this big boy is a Texan who learns ninjutsu from the same trainer of Galford, but he leaves early because of his bad behaviour and rivalry with Galford. He is an enormous man who knows how to fight and that’s what makes him fast and difficult to defeat. Earthquake uses this in his favour and became a bandit, when he becomes aware about what Amakusa is doing he takes advantage of that to steal big treasures from Japan. In the final battle Earthquake beats Amakusa and command his band to take all the treasures from the palace.
 
 ![SNK vs Capcom: SVC Chaos](https://vignette.wikia.nocookie.net/snk/images/1/17/Svc-earthquake.jpg/revision/latest/scale-to-width-down/230?cb=20170806231025&path-prefix=es)![](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/85f50e89990ff1617fc7c54f1af9a657b0cdc536/Personajes/earth.PNG?raw=true)
 
-**Ingame dialog:**
+### **Ingame dialog:**
+**(CPU) Before Battle**
+Wherever you hide, my spear will find you.
+
+**(CPU) Before Battle**
+I'll clean my teeth with you.
+
+**(CPU) Before Mirror Match**
+Oooh. You have a lot of meat on you.Bon appetite
+
+**Final Quote**
+What? Over so soon? Hmmph! Not even a full serving.
+
+**Win Quote**
+Oh, like that hurt. My for a mosquito, you're tough.
+
+**Win Quote (Fatal Finish)**
+Quick draw. But not quick. Enough.
+
+**Win Quote (Special Finish)**
+Whoops! Turned him into pulp. Not enough here for hamburger.
+
+**Win Quote vs. Earthquake**
+With your weight, heaven is an unlikely destination..
 
 •	**Hanzo Hattori, the ninja master of the shadows:** the man who wears the mask is based in the historic character with the same name. Hanzo is a leader of the Tokugawa Ninja and is specialized in the assassination. He marries a ninja koga  named Kaege and has some children, one of them named Shinzo. Amakusa and Ambrosia use the body of Shinzo to complete the spell that allows Amakusa obtain all the demon’s power and that’s why Hanzo fights to save his son. When he defeats Amakusa the spell is broken but he does not save the life of his son. In front of that situation he decides to kill himself but the Tokugawa clan stops him and asks him to teach them his techniques, he finally accepts to train them.
 
 ![Samurai Shodown Sen](https://vignette.wikia.nocookie.net/snk/images/5/56/Hanzo-sen.jpg/revision/latest/scale-to-width-down/230?cb=20170820114119&path-prefix=es)![](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/85f50e89990ff1617fc7c54f1af9a657b0cdc536/Personajes/hanzo.PNG?raw=true)
 
-**Ingame dialog:**
+### **Ingame dialog:**
+**(CPU) Before Battle**
+To die is not shameful, but better you than me.
+
+**(CPU) Before Battle**
+When you die, is it cremation or burial?
+
+**(CPU) Before Mirror Match**
+You poseur! You fake! Show me the true you.
+
+**Final Quote**
+My life is a desert, my sole, a void. Happy thought. Huh?
+
+**Win Quote**
+I know that fate is on my side. But that was too close.
+
+**Win Quote (Fatal Finish)**
+Burning with revenge, no one can stop me.
+
+**Win Quote (Special Finish)**
+Poor fool. You don't yet realize...you're dead.
+
+**Win Quote vs. Hanzo**
+It's your pick! Heaven.Hell. But Bermuda is impossible!!
   
 •	**Jubei Yagyu, the emperor's secret servant:** this ronin or samurai is a different interpretation of Yagyū Jūbei Mitsuyoshi. Like Hanzo, friend of him, he is from the clan of ninjas Tokugawa and teach there tha art of the sword. Then he wants to find a worthy enemy and that’s what he fights with the others warriors and finally Amakusa who ends up not being powerful enough. After the battle Hikyaku appears with a note that tells him that there is another mad warrior terrorizing a castle then he leaves the place looking for the defeat of this enemy.
 
 ![Samurai Shodown Sen](https://vignette.wikia.nocookie.net/snk/images/9/97/Jubei_SS_Sen.jpg/revision/latest/scale-to-width-down/230?cb=20170114211510&path-prefix=es)![](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/85f50e89990ff1617fc7c54f1af9a657b0cdc536/Personajes/jubei.PNG?raw=true)
 
-**Ingame dialog:**
+### **Ingame dialog:**
+**(CPU) Before Battle**
+No,I'm not related to that guy in Fatal Fury!
+
+**(CPU) Before Battle**
+Don't be afraid of what I hold in my hands
+
+**(CPU) Before Mirror Match**
+Wouldn't you like to be a Yagyu too?
+
+**Final Quote**
+No one can equal to me. Wah hah hah haaah!
+
+**Win Quote**
+Hey, you're not that bad. You're not very good, either.
+
+**Win Quote (Fatal Finish)**
+I'm too fast, right? No? Then. Why's your leg on the ground?
+
+**Win Quote (Special Finish)**
+Come,come,my friend. All lives must come to an end.
+
+**Win Quote vs. Jubei**
+How sad. I bet you even thought you could win.
 
 •	**Genan Shiranui, the taloned fiend:** Genan belongs to a ninja clan that follows a dark path. He wants to develop his evil side and become more terrifying. For that he travels around Japan looking for warriors to kill, when he kills Amakusa he refuse to go back with the clan and continues traveling around Japan until is killed in a fight by a ninja warrior.
 
 ![Samurai Shodown](https://vignette.wikia.nocookie.net/snk/images/3/3c/Genan-sstenka.png/revision/latest/scale-to-width-down/230?cb=20170815062601&path-prefix=es)![](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/85f50e89990ff1617fc7c54f1af9a657b0cdc536/Personajes/genan.PNG?raw=true)
 
-**Ingame dialog:**
+### **Ingame dialog:**
+**(CPU) Before Battle**
+Will I get some of your estate?
+
+**(CPU) Before Battle**
+If ya think I'm ugly, look at you after this!
+
+**(CPU) Before Mirror Match**
+If I die, you can go. If you die, I can go. Simple.
+
+**Final Quote**
+Heh, heh, heh. Come black magic walk with me.
+
+**Win Quote**
+My face may look bad, but your breath smells horrible.
+
+**Win Quote (Fatal Finish**)
+No one calls me freak and lives! No one but my wife, that is.
+
+**Win Quote (Special Finish)**
+Don't look so sad. You will become used to the afterlife.
+
+**Win Quote vs. Gen-an**
+Your clothes and talons, toad! Ooh, a perfect fit.
+
 
 •	**Shiro Tokisada Amakusa:** this character represents the historical man with the same name. In the game Ambrosia uses the body of Shinzo, son of Hanzo, to resuscitate Amakusa. The will of Amakusa is to steal the Palenke Stone and bring with it Ambrosia to the world. The characters avoid that when they defeat him.
 
 ![Samurai Shodown VI](https://vignette.wikia.nocookie.net/snk/images/2/28/Amakusa-btenka.png/revision/latest/scale-to-width-down/230?cb=20170813182058&path-prefix=es)
 
-**Ingame dialog:**
+### **Ingame dialog:**
+**(CPU) Before Battle**
+* My powar will bring you to your god. Abayo.
+
+**Cinema 1**
+* I awake from 100 years of sleep to kick some butt!
+
+**Cinema 2**
+* Tokugawa, you filth! I stab at thee.
+
+**Cinema 3**
+* Know my vengeance you murderer of my ancestors.
+
+**Cinema 4**
+* You fight well. But, my ambition will be realized!
+
+**Cinema 5**
+* You seek me? I am touched. Come, my friend...and die!
+
+**Cinema 6**
+* Come on, come on! I promise to kill you quickly.
+
+**Win Quote**
+* Why not accept your end? This battle bores me.
+
+**Win Quote (Fatal Finish)**
+* Come, gentle one. I will cure you of the disease called life.
+
+**Win Quote (Special Finish)**
+* Kneel before me and be saved. Not! Die, fool. Whah, hah, hah!
 
 •	**Kuroko:** this character is a mystery compared with all the others. We don’t know where is he from. He was forced to judge the battles between the warriors as a servant of Amakusa because his brothers where captured by the villain. When Amakusa is defeated he finally reunites with his family.
 
 ![Samurai Shodown VI](https://vignette.wikia.nocookie.net/snk/images/8/86/Kuroko-samurai-shodown-6-tenka-artwork.jpg/revision/latest/scale-to-width-down/230?cb=20170518201340&path-prefix=es)
 
-**Ingame dialog:**
+### **Ingame dialog:**
 
 •	**Hikyaku:** this character is based in a archaic Japanese messenger. Hikyaku is a servant of the Tokugawa clan that often is ordered to bring messages to the allies. When he was working Amakusa kidnapped his sister Yuki and make him work throwing food, money and bombs in the field of a battle without making any favours to the warriors. When Jubei defeats Amakusa and saves Yuki, Hikyaku is free again and decides to help Jubei in every mission.
 
 ![Samurai Shodown Game Boy Version](https://vignette.wikia.nocookie.net/snk/images/1/11/Hikyaku.jpg/revision/latest?cb=20170819002920&path-prefix=es)
 
-**Ingame dialog:**
+### **Ingame dialog:**
 
 
 ***
