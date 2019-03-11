@@ -543,11 +543,42 @@ Every playable character has his own combos or supermovements, you can see all o
 * Pagona Dios: down, down+backwards, backwards+C/D/C+D
 
 ### Charlotte Christine Colde:
+* Lance de Lion: backwards/forwards+B//A+B/C/C+D
+* Splash Fount: A/B/A+B(Weapon needed, fast pushing)
+* Power Gradation: down+backwards, down, down+forwards+A/B/A+B(Weapon needed)
 
 ### Galford D. Weiler: 
+* Rolling Drop: backwards/forwards+A/B/A+B
+* Executioner Slash: backwards/forwards+C/C+D
+* Stardust Drop: backwards/forwards+C/C+D(Without weapon)
+* Leg Throw: down+A/A+B/C/C+D(Jumping)
+* Wall Jump: up+forwards/forwards/down+forwards(against map limits)
+* Plasma Blade: down, down+forwards, forwards+A/B/A+B
+* Strike Heads: forwards, down, down+forwards+C/D/C+D
+* Shadow Copy: forwards, backwards, down+backwards, down, down+forwards+A/B/C/D(teleport: A first left shadow, B second left shadow, C third left shadow, D fourth left shadow)
+* Rear Replica Attack: 360º joysttick movement/full direction push+B+C+D(Must be standing)
+* Head Replica Attack: B+C+D(Must be standing and must have been hurt)
+* Rush Dog: down, down+backwards, backwards+A/B/A+B
+* Machine Gun Dog: down, down+backwards, backwards+C
+* Diving Dog: down, down+backwards, backwards+D
+
 ### Kyoshiro Senryo:
+
+
 ### Earthquake:
 ### Hanzo Hattori:
+* Sky Willing Throw: backwards/forwards+A/B/A+B
+* Head Throw Slash: backwards/forwards+C/C+D
+* Head Throw: backwards/forwards+C/C+D(Without weapon)
+* Rolling Aerial Attack: down+A/A+B/C/C+D(Jumping)
+* Wall Jump: up+forwards/forwards/down+forwards(against map limits)
+* Ninja Windsplitter: down, down+forwards, forwards+A/B/A+B
+* Ninja Shrike Dash: forwards, down, down+forwards+C/D/C+D
+* Ninja Exploding Rage Blast: charge backwards/forwards +A/B/A+B
+* Ninja Shadow Split: forwards, backwards, down+backwards, down, down+forwards+A/B/C/D(teleport: A first left shadow, B second left shadow, C third left shadow, D fourth left shadow)
+* Gashing Ninja Cicada Larva: 360º joysttick movement/full direction push+B+C+D(Must be standing)
+* Falling Ninja Cicada Larva: B+C+D(Must be standing and must have been hurt)
+
 ### Jubei Yagyu:
 * Shoulder Throw: backwards/forwards+B/A+B
 * Pinwheel Throw: backwards/forwards+D/C+D
