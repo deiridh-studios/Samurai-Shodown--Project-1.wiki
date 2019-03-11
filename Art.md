@@ -38,7 +38,6 @@ The artist responsible for the characters designs and illustrations is Shiroi Ei
 ![](https://www.arcade-museum.com/images/118/1181242157309.jpg)
 ## Promotional posters and covers
 ![](https://http2.mlstatic.com/poster-exclusivo-game-samurai-shodown-neo-geo-30x42cm-D_NQ_NP_21246-MLB20207271220_122014-F.jpg)
-https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSynXwyY9i_QJRCEh4OzaKfSTuHP4eT7-rW0jUHHN_oX-nboM4M
 ![](https://upload.wikimedia.org/wikipedia/en/thumb/7/70/Samurai_Shodown_cover.jpg/220px-Samurai_Shodown_cover.jpg)
 ## Samurai Shodown graphic novel
 Samurai shodown has also mangas of its own, published in 1997.
@@ -46,5 +45,6 @@ Samurai shodown has also mangas of its own, published in 1997.
 ![](https://geekforcenetwork.files.wordpress.com/2013/11/samuraishodown3.jpg)
 ## Samurai shodown movie
 Samurai Shodown movie was released in 1994, based on the videogame story of the series, with all the fighters appearing on it.
+
 ![](https://images-na.ssl-images-amazon.com/images/I/61EWAF2G11L._SY445_.jpg)
 ![](http://www.hardcoregaming101.net/wp-content/uploads/2018/12/animess1-05.jpg)
