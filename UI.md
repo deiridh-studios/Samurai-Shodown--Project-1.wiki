@@ -4,7 +4,7 @@
    * [Start game & attract player mode](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/wiki/UI#start-game--attract-player-mode)
    * [Character and enemy selection](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/wiki/UI#character-and-enemy-selection)
    * End of round
-   * End of battle (lose)
+   * Losing a battle
    * Ending
 2. HUD Analysis
 3. Spritesheet of all the UI elements
@@ -53,7 +53,7 @@ _Haohmaru vs. Ukyo (attract player mode)_
 
 _Top 5 scores_
 
-When the player pushes any button, a screen appears with four options of difficulty (the title is "Level select"): easy, medium, hard and MVS (the arcade difficulty). Then, appears a tutorial that explains the main controls to the player (in a "fight" between Haohmaru and Ukyo in which the four buttons appear below the characters). The light attack with weapon (using the button A) is the first move the tutorial shows, the second one is the medium attack with weapon (which is done by pushing the button B). The next move is a combination of the buttons A & B, the strong attack with weapon, and after that, Ukyo manages to send the sword of Haohmaru away. The tutorial proceeds with the button A (light punch without a weapon), next the button B (medium punch without a weapon) and then the button A & B (strong punch without a weapon). Finally, the tutorial shows how to do the last moves, the kicks: button A to do a light kick, button B to do a medium kick and the buttons A & B to do a strong kick.
+When the player pushes any button, a screen appears with four options of difficulty (the title is "Level select"): easy, medium, hard and MVS (the arcade difficulty). Then, appears a [tutorial](https://en.wikipedia.org/wiki/Tutorial) that explains the main controls to the player (in a "fight" between Haohmaru and Ukyo in which the four buttons appear below the characters). The light attack with weapon (using the button A) is the first move the tutorial shows, the second one is the medium attack with weapon (which is done by pushing the button B). The next move is a combination of the buttons A & B, the strong attack with weapon, and after that, Ukyo manages to send the sword of Haohmaru away. The tutorial proceeds with the button A (light punch without a weapon), next the button B (medium punch without a weapon) and then the button A & B (strong punch without a weapon). Finally, the tutorial shows how to do the last moves, the kicks: button A to do a light kick, button B to do a medium kick and the buttons A & B to do a strong kick.
 
 ![](https://raw.githubusercontent.com/deiridh-studios/Samurai-Shodown--Project-1/master/Wiki%20files/UI/Workflow%20of%20menus/levelselect.PNG)
 
@@ -100,4 +100,26 @@ _Medium kick in the tutorial_
 _Strong kick in the tutorial_
 
 ## Character and enemy selection
-After
+Aftter either the tutorial or pressing continue after a defeat, there will appear a screen with 12 different squares in the upper side, in which every square there is a portrait of a playable character. In the lower side there will appear the sprite, the name and the origin place of the character the player is selecting in the upper side. When the player chooses a character (or after winning a battle, in which all the squares with defeated characters will be colored with red), the CPU (or a 2nd player if there is one) will choose in the same screen a character (if the character chosen is the same as the one that the 1st player has chosen, the colors of the sprite will change) that will appear from the left side and attack the first character, who will block the attack.
+
+![](https://raw.githubusercontent.com/deiridh-studios/Samurai-Shodown--Project-1/master/Wiki%20files/UI/Workflow%20of%20menus/characterselection.PNG)
+
+_Character selection_
+
+![](https://raw.githubusercontent.com/deiridh-studios/Samurai-Shodown--Project-1/master/Wiki%20files/UI/Workflow%20of%20menus/enemychose.PNG)
+
+_Enemy selection (yellow square)_
+
+![](https://raw.githubusercontent.com/deiridh-studios/Samurai-Shodown--Project-1/master/Wiki%20files/UI/Workflow%20of%20menus/enemysdefeated.PNG)
+
+_Enemies defeated while enemy selection_
+
+![](https://raw.githubusercontent.com/deiridh-studios/Samurai-Shodown--Project-1/master/Wiki%20files/UI/Workflow%20of%20menus/enemyattack.PNG)
+
+_Enemy attacks after being selected_
+
+![](https://raw.githubusercontent.com/deiridh-studios/Samurai-Shodown--Project-1/master/Wiki%20files/UI/Workflow%20of%20menus/samechar.PNG)
+
+_When same character is chosen, the colors of the sprite changes_
+
+Then, there will be a message said by the character controlled by the CPU (see) and the screen will change into a map. The location of the map is the location of the player's character, however it will change location into the rival's location and will appear a scroll with the name of the place (in both Japanese and English) while both characters attack and their names appear below their sprites. The characters will "jump" to the respective stage (the enemie's one) and the battle will begin.
