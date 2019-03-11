@@ -469,7 +469,7 @@ _Samurai Shodown Gameboy port._
 
 ***
 
-# Controls
+# Controls and Gameplay
 
 ![](https://upload.wikimedia.org/wikipedia/commons/c/ca/Neo-Geo-CD-Controller-FL.jpg)
 
@@ -494,13 +494,13 @@ Every playable character has his own combos or supermovements, you can see all o
 ![](https://raw.githubusercontent.com/deiridh-studios/Samurai-Shodown--Project-1/master/Controls/Captura.PNG)
 
 ## Combos and characters advanced controls:
-**Haomaru: ** 
+### Haomaru:
 * Side Throw: back/forwards+B/ A+B
-* Vacuum Overhead Throw:backwards/forwards+C/ C+D
+* Vacuum Overhead Throw: backwards/forwards+C/ C+D
 * Cyclone Slash: down,down+forwards, forwards+A/ B/ A+B(Weapon needed)
 * Crescent Moon Slash: forwards, down+backwards, down, down+forwards/forwards, down, down+forwards+A/ B/ A+B(Weapon needed)
 
-**Nakoruru:**
+### Nakoruru:
 * Destroy Slash: backwards/forward+B
 * Sky Drop Throw Slash: backwards/forward+A+B
 * Fall Reprobacy: backwards/forward+C/C+D
@@ -508,7 +508,7 @@ Every playable character has his own combos or supermovements, you can see all o
 * Concealed Sabre Snowfall Slash: down, down+backwards, backwards+A/B/A+B(Weapon needed)
 * Concealed Sabre Swallow Swipe: down+backwards, down, down+forwards, forwards+A/B/A+B(Weapon needed, jumping)
 
-**Ukyo Tachibana:** 
+### Ukyo Tachibana: 
 * Cut Sky Throw: backwards/forwards+B
 * Whiling Breast Blade: backwards/forwards+A+B	
 * Deadly Cut Claw: backwards/forwards+A+B(Without weapon)
@@ -523,12 +523,29 @@ Every playable character has his own combos or supermovements, you can see all o
 * Summon Mamahaha A: down, down+backwards, backwards+C(Without weapon) 	
 * Summon Mamahaha B: 360º joysttick movement/full direction push+A/B/A+B(Without weapon)	
 
-**Wan-Fu:**
-**Tam Tam:**
-**Charlotte Christine Colde:**
-**Galford D. Weiler:** 
-**Kyoshiro Senryo:**
-**Earthquake:**
-**Hanzo Hattori:**
-**Jubei Yagyu:**
-**Genan Shiranui:**
+### Wan-Fu: 
+* Heavy Slash: backwards/forwards+B
+* Swordplay Blade: backwards/forwards+A+B
+* Crushing Tail Smack: backwards/forwards+C
+* Tail Crusher: backwards/forwards+C+D
+* Wall Crusher Toss: backwards/forwards+B(Without weapon)
+* Skull Crusher Slam: backwards/forwards+A+B(Without weapon)
+* Rolling Spirit Blast:	down, down+backwards, backwards+A/B/A+B(Weapon needed, will be unarmed at finishing the movement)
+* Spirit Blast Whirlwind Wham: forwards, down, down+forwards+A/B/A+B(Weapon needed)
+
+### Tam Tam:
+* Multa Kaput Inclusio: backwards/forwards+B/D
+* Multa Gradius Inclusio: backwards/forwards+A/B	
+* Multa Gradius Inclusio: backwards/forwards+A/B(Without weapon)
+* Mula Gaboora: down, down+forwards, forwards+A/B/A+B
+* Paguna Paguna: charge forwards/backwards+A/B/A+B(Weapon needed)
+* Ahaooh Gabora: 360º joysttick movement/full direction push+A/B/A+B
+* Pagona Dios: down, down+backwards, backwards+C/D/C+D
+
+### Charlotte Christine Colde:
+### Galford D. Weiler: 
+### Kyoshiro Senryo:
+### Earthquake:
+### Hanzo Hattori:
+### Jubei Yagyu:
+### Genan Shiranui:
