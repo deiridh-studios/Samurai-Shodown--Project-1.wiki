@@ -494,13 +494,13 @@ Every playable character has his own combos or supermovements, you can see all o
 ![](https://raw.githubusercontent.com/deiridh-studios/Samurai-Shodown--Project-1/master/Controls/Captura.PNG)
 
 ## Combos and characters advanced controls:
-### Haomaru:
+### Haomaru: ![](http://www.arcade-fighter.com/images/samurai-shodown-gifs/ss-haohmaru.gif)
 * **Side Throw:** back/forwards+B/ A+B
 * **Vacuum Overhead Throw:** backwards/forwards+C/ C+D
 * **Cyclone Slash:** down,down+forwards, forwards+A/ B/ A+B _(Weapon needed)_
 * **Crescent Moon Slash:** forwards, down+backwards, down, down+forwards/forwards, down, down+forwards+A/ B/ A+B _(Weapon needed)_
 
-### Nakoruru:
+### Nakoruru: ![](http://www.arcade-fighter.com/images/samurai-shodown-gifs/ss-nakoruru.gif)
 * **Destroy Slash:** backwards/forward+B
 * **Sky Drop Throw Slash:** backwards/forward+A+B
 * **Fall Reprobacy:** backwards/forward+C/C+D
@@ -508,7 +508,7 @@ Every playable character has his own combos or supermovements, you can see all o
 * **Concealed Sabre Snowfall Slash:** down, down+backwards, backwards+A/B/A+B _(Weapon needed)_
 * **Concealed Sabre Swallow Swipe:** down+backwards, down, down+forwards, forwards+A/B/A+B _(Weapon needed, jumping)_
 
-### Ukyo Tachibana: 
+### Ukyo Tachibana: ![](http://www.arcade-fighter.com/images/samurai-shodown-gifs/ss-ukyo.gif)
 * **Cut Sky Throw:** backwards/forwards+B
 * **Whiling Breast Blade:** backwards/forwards+A+B	
 * **Deadly Cut Claw:** backwards/forwards+A+B _(Without weapon)_
@@ -523,7 +523,7 @@ Every playable character has his own combos or supermovements, you can see all o
 * **Summon Mamahaha A:** down, down+backwards, backwards+C _(Without weapon)_ 	
 * **Summon Mamahaha B:** 360º joysttick movement/full direction push+A/B/A+B _(Without weapon)_	
 
-### Wan-Fu: 
+### Wan-Fu: ![](http://www.arcade-fighter.com/images/samurai-shodown-gifs/ss-wan-fu.gif)
 * **Heavy Slash:** backwards/forwards+B
 * **Swordplay Blade:** backwards/forwards+A+B
 * **Crushing Tail Smack:** backwards/forwards+C
@@ -533,7 +533,7 @@ Every playable character has his own combos or supermovements, you can see all o
 * **Rolling Spirit Blast:**	down, down+backwards, backwards+A/B/A+B _(Weapon needed, will be unarmed at finishing the movement)_
 * **Spirit Blast Whirlwind Wham:** forwards, down, down+forwards+A/B/A+B _(Weapon needed)_
 
-### Tam Tam:
+### Tam Tam: ![](http://www.arcade-fighter.com/images/samurai-shodown-gifs/ss-tam-tam.gif)
 * **Multa Kaput Inclusio:** backwards/forwards+B/D
 * **Multa Gradius Inclusio:** backwards/forwards+A/B	
 * **Multa Gradius Inclusio:** backwards/forwards+A/B _(Without weapon)_
@@ -542,12 +542,12 @@ Every playable character has his own combos or supermovements, you can see all o
 * **Ahaooh Gabora:** 360º joysttick movement/full direction push+A/B/A+B
 * **Pagona Dios:** down, down+backwards, backwards+C/D/C+D
 
-### Charlotte Christine Colde:
+### Charlotte Christine Colde: ![](http://www.arcade-fighter.com/images/samurai-shodown-gifs/ss-charlotte.gif)
 * **Lance de Lion:** backwards/forwards+B//A+B/C/C+D
 * **Splash Fount:** A/B/A+B _(Weapon needed, fast pushing)_
 * **Power Gradation:** down+backwards, down, down+forwards+A/B/A+B _(Weapon needed)_
 
-### Galford D. Weiler: 
+### Galford D. Weiler: ![](http://www.arcade-fighter.com/images/samurai-shodown-gifs/ss-galford.gif)
 * **Rolling Drop:** backwards/forwards+A/B/A+B
 * **Executioner Slash:** backwards/forwards+C/C+D
 * **Stardust Drop:** backwards/forwards+C/C+D _(Without weapon)_
@@ -562,7 +562,7 @@ Every playable character has his own combos or supermovements, you can see all o
 * **Machine Gun Dog:++ down, down+backwards, backwards+C
 * **Diving Dog:** down, down+backwards, backwards+D
 
-### Kyoshiro Senryo:
+### Kyoshiro Senryo: ![](http://www.arcade-fighter.com/images/samurai-shodown-gifs/ss-kyoshiro.gif)
 * **Lance Throw Fandango:** backwards/forwards+A/B/A+B
 * **Whiling Throw:** backwards/forwards+C
 * **Hair Strangle Fandango:** backwards/forwards+C+D
@@ -575,14 +575,14 @@ Every playable character has his own combos or supermovements, you can see all o
 * **Cut Wind Fan:** down, down+backwards, backwards+A/B/A+B
 * **Smoldering Blood Pounce:** down+A+B _(Jumping, weapon needed)_
 
-### Earthquake:
+### Earthquake: ![](http://www.arcade-fighter.com/images/samurai-shodown-gifs/ss-earthquake.gif)
 * **Death Throw:** backwards/forwards+B/D
 * **Skunk Burst:** backwards/forwards+A+B
 * **Wall Jump:** up+forwards/forwards/down+forwards _(against map limits)_
 * **Fat Chainsaw:** A/B/A+B _(push it fast)_
 * **Bounding Fat:** down+C+D _(Jumping)_
 
-### Hanzo Hattori:
+### Hanzo Hattori: ![](http://www.arcade-fighter.com/images/samurai-shodown-gifs/ss-hanzo.gif)
 * **Sky Willing Throw:** backwards/forwards+A/B/A+B
 * **Head Throw Slash:** backwards/forwards+C/C+D
 * **Head Throw:** backwards/forwards+C/C+D _(Without weapon)_
@@ -595,14 +595,14 @@ Every playable character has his own combos or supermovements, you can see all o
 * **Gashing Ninja Cicada Larva:** 360º joysttick movement/full direction push+B+C+D _(Must be standing)_
 * **Falling Ninja Cicada Larva:** B+C+D _(Must be standing and must have been hurt)_
 
-### Jubei Yagyu:
+### Jubei Yagyu: ![](http://www.arcade-fighter.com/images/samurai-shodown-gifs/ss-jubei.gif)
 * **Shoulder Throw:** backwards/forwards+B/A+B
 * **Pinwheel Throw:** backwards/forwards+D/C+D
 * **Sabre Trash:** A/B/A+B _(Weapon needed, fast pushing)_
 * **Geyser Thrust:** down, down+forwards, forwards+A/B/A+B _(Weapon needed)_
 * **Tsunami Sabre:** forwards, down, down+forwards+A/B/A+B _(Weapon needed)_
 
-### Genan Shiranui:
+### Genan Shiranui: ![](http://www.arcade-fighter.com/images/samurai-shodown-gifs/ss-genan.gif)
 * **Gen-An Deadly Claw:** backwards/forwards+A/B/A+B
 * **Knee Kick:** backwards/forwards+C/C+D
 * **Knee Kick:** backwards/forwards+C/C+D _(Without weapon)_
