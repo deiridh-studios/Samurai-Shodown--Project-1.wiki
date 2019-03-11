@@ -85,7 +85,7 @@ _Medium attack without weapon in the tutorial_
 
 ![](https://raw.githubusercontent.com/deiridh-studios/Samurai-Shodown--Project-1/master/Wiki%20files/UI/Workflow%20of%20menus/attack6.PNG)
 
-__Strong attack without weapon in the tutorial__
+_Strong attack without weapon in the tutorial_
 
 ![](https://raw.githubusercontent.com/deiridh-studios/Samurai-Shodown--Project-1/master/Wiki%20files/UI/Workflow%20of%20menus/attack7.PNG)
 
@@ -123,3 +123,33 @@ _Enemy attacks after being selected_
 _When same character is chosen, the colors of the sprite changes_
 
 Then, there will be a message said by the character controlled by the CPU (see) and the screen will change into a map. The location of the map is the location of the player's character, however it will change location into the rival's location and will appear a scroll with the name of the place (in both Japanese and English) while both characters attack and their names appear below their sprites. The characters will "jump" to the respective stage (the enemie's one) and the battle will begin.
+
+![](https://raw.githubusercontent.com/deiridh-studios/Samurai-Shodown--Project-1/master/Wiki%20files/UI/Workflow%20of%20menus/maporigin.PNG)
+
+_At first, the map shows the location of the character chosen by the player while enemy's talks_
+
+![](https://raw.githubusercontent.com/deiridh-studios/Samurai-Shodown--Project-1/master/Wiki%20files/UI/Workflow%20of%20menus/enemyorigin.PNG)
+
+_Characters attacking and reveal of their names in enemy's location in map_
+
+![](https://raw.githubusercontent.com/deiridh-studios/Samurai-Shodown--Project-1/master/Wiki%20files/UI/Workflow%20of%20menus/preparefight.PNG)
+
+_Characters "jump" to the enemy's stage_
+
+## End of round
+If the player wins his/her first round it will appear in the screen the puntuation of the round divided into four rows: the first one is the bonus of life (the more life you have when ending the round, the more points you get), the second one is the time (the less the time to win the round, the more points you get), the third one is the hitting percentage (a percentage that will be higher if the player lands more attacks) and the final one the total (a sum of the bonus points).
+If the player wins the fight, the bonus scores will show and the a screen with the player's character and a sentence will appear, then the screen will change into the enemy selection. If the player loses a round, it will begin the next round without any scores or sentence said by any character.
+
+![](https://raw.githubusercontent.com/deiridh-studios/Samurai-Shodown--Project-1/master/Wiki%20files/UI/Workflow%20of%20menus/roundscore.PNG)
+
+_The score of the round after winning it_
+
+![](https://raw.githubusercontent.com/deiridh-studios/Samurai-Shodown--Project-1/master/Wiki%20files/UI/Workflow%20of%20menus/finalpuntuation.PNG)
+
+_The total is a sum of the points_
+
+![](https://raw.githubusercontent.com/deiridh-studios/Samurai-Shodown--Project-1/master/Wiki%20files/UI/Workflow%20of%20menus/commentvictory.PNG)
+
+_The characters says a sentence after winning_
+
+## Losing a battle
