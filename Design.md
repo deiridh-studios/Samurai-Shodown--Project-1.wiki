@@ -495,18 +495,40 @@ Every playable character has his own combos or supermovements, you can see all o
 
 ## Combos and characters advanced controls:
 **Haomaru: ** 
-* Side Throw: back/forwards+B, A+B
-* Vacuum Overhead Throw:back/forwards+C, C+D
-* Cyclone Slash: down,down+forwards, forwards+A, B, A+B
-* Crescent Moon Slash: forwards, down+back, down, down+forwards+A, B, A+B
+* Side Throw: back/forwards+B/ A+B
+* Vacuum Overhead Throw:backwards/forwards+C/ C+D
+* Cyclone Slash: down,down+forwards, forwards+A/ B/ A+B(Weapon needed)
+* Crescent Moon Slash: forwards, down+backwards, down, down+forwards/forwards, down, down+forwards+A/ B/ A+B(Weapon needed)
+
 **Nakoruru:**
+* Destroy Slash: backwards/forward+B
+* Sky Drop Throw Slash: backwards/forward+A+B
+* Fall Reprobacy: backwards/forward+C/C+D
+* Catch Throw: backwards/forward+B/A+B/C/C+D(the oponent must be unarmed)
+* Concealed Sabre Snowfall Slash: down, down+backwards, backwards+A/B/A+B(Weapon needed)
+* Concealed Sabre Swallow Swipe: down+backwards, down, down+forwards, forwards+A/B/A+B(Weapon needed, jumping)
+
 **Ukyo Tachibana:** 
+* Cut Sky Throw: backwards/forwards+B
+* Whiling Breast Blade: backwards/forwards+A+B	
+* Deadly Cut Claw: backwards/forwards+A+B(Without weapon)
+* Triple Kick: backwards/forwards+C/C+D
+* Wall Jump: up+forwards/forwards/down+forwards(against map limits)
+* Annu Mutsube: backwards, down+backwards, down+A/B/A+B(Weapon needed)	
+* Lela Mutsube: backwards, down+forwards, forwards+A/B/A+B(Weapon needed)	
+* Annube Yatoro: 360º joysttick movement/full direction push+A/B/A+B
+* Mamahaha Flight 1: down, down+backwards, backwards+C	
+* Kamui Mutsube 2: backwards/up+backwards/up/up+forwards/forwards+A/B/A+B/C/D/C+D(during Mamahaha flight)
+* Yatoru Pokku 2: down+backwards/down/down+forward+A/B/A+B/C/D/C+D(during Mamahaha flight, you must be standing)
+* Summon Mamahaha A: down, down+backwards, backwards+C(Without weapon) 	
+* Summon Mamahaha B: 360º joysttick movement/full direction push+A/B/A+B(Without weapon)	
+
 **Wan-Fu:**
 **Tam Tam:**
-**Charlotte Christine Colde: **
+**Charlotte Christine Colde:**
 **Galford D. Weiler:** 
 **Kyoshiro Senryo:**
 **Earthquake:**
 **Hanzo Hattori:**
 **Jubei Yagyu:**
-**Genan Shiranui: **
+**Genan Shiranui:**
