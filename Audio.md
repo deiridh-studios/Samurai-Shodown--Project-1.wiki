@@ -25,8 +25,11 @@
 ***
 
 # Menu:
-* [Enter Menu](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Audio/Title%2C%20Menu%20and%20Map/Samurai%20Shodown%20-%20ENTER%20MENU.wav/)
+* [End Combat Points](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Audio/Title%2C%20Menu%20and%20Map/Samurai%20Shodown%20-%20End%20Combat%20Points.wav/)
+* [End of Time](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Audio/Title%2C%20Menu%20and%20Map/Samurai%20Shodown%20-%20End%20of%20Time.wav/)
+* [Enter Menu](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Audio/Title%2C%20Menu%20and%20Map/Samurai%20Shodown%20-%20Enter%20in%20Menu.wav/)
 * [Losed Match](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Audio/Title%2C%20Menu%20and%20Map/Samurai%20Shodown%20-%20LOSED%20MATCH.wav/)
+* [Life Drop](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Audio/Title%2C%20Menu%20and%20Map/Samurai%20Shodown%20-%20Life%20Drop.wav/)
 * [Menu Soundtrack](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Audio/Title%2C%20Menu%20and%20Map/Samurai%20Shodown%20-%20Menu.ogg/)
 * [Selecting in Menu](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Audio/Title%2C%20Menu%20and%20Map/Samurai%20Shodown%20-%20SELECTING%20IN%20MENU.wav/)
 * [Selecting Stage](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Audio/Title%2C%20Menu%20and%20Map/Samurai%20Shodown%20-%20Selecting%20Stage.ogg/)
@@ -82,7 +85,7 @@
 ## Characters FX:
 ### Common
 * [A (fast) - 01](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Audio/Characters%20Sounds/Common/Samurai%20Shodown%20-%20A%20(FAST)-%2001.wav/)
-* [A (fast) - 02]https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Audio/Characters%20Sounds/Common/Samurai%20Shodown%20-%20A%20(FAST)-%2002.wav/)
+* [A (fast) - 02](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Audio/Characters%20Sounds/Common/Samurai%20Shodown%20-%20A%20(FAST)-%2002.wav/)
 * [A (fast) - 03](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Audio/Characters%20Sounds/Common/Samurai%20Shodown%20-%20A%20(FAST)-%2003.wav/)
 * [A (long) - 01](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Audio/Characters%20Sounds/Common/Samurai%20Shodown%20-%20A%20(LONG)-%2001.wav/)
 * [A (long) - 02](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Audio/Characters%20Sounds/Common/Samurai%20Shodown%20-%20A%20(LONG)-%2002.wav/)
@@ -202,7 +205,7 @@
 * [Hitted 5](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Audio/Characters%20Sounds/Charlotte/Samurai%20Shodown%20-%20Charlotte%20-%20Hitten%205.wav/)
 * [Hitted 6](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Audio/Characters%20Sounds/Charlotte/Samurai%20Shodown%20-%20Charlotte%20-%20Hitten%206.wav/)
 * [Jumping Attack](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Audio/Characters%20Sounds/Charlotte/Samurai%20Shodown%20-%20Charlotte%20-%20Jumping%20Attack.wav/)
-* [Power Gradiation](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Audio/Characters%20Sounds/Charlotte/Samurai%20Shodown%20-%20Charlotte%20-%20Jumping%20Attack.wav/)
+* [Power Gradiation](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Audio/Characters%20Sounds/Charlotte/Samurai%20Shodown%20-%20Charlotte%20-%20Power%20Gradiation.wav/)
 * [Splash Fount](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Audio/Characters%20Sounds/Charlotte/Samurai%20Shodown%20-%20Charlotte%20-%20Splash%20Fount.wav/)
 
 ### Tam Tam
@@ -288,7 +291,7 @@
 * [Celebration 2](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Audio/Characters%20Sounds/Hanzo/Samurai%20Shodown%20-%20Hanzo%20-%20Celebration%202.wav/)
 * [Final Falling](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Audio/Characters%20Sounds/Hanzo/Samurai%20Shodown%20-%20Hanzo%20-%20Final%20Falling.wav/)
 * [Hitted 1](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Audio/Characters%20Sounds/Hanzo/Samurai%20Shodown%20-%20Hanzo%20-%20Hitted%201.wav/)
-* [Hitted 2](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Audio/Characters%20Sounds/Hanzo/Samurai%20Shodown%20-%20Hanzo%20-%20Hitted%201.wav/)
+* [Hitted 2](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Audio/Characters%20Sounds/Hanzo/Samurai%20Shodown%20-%20Hanzo%20-%20Hitted%202.wav/)
 * [Hitted 3](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Audio/Characters%20Sounds/Hanzo/Samurai%20Shodown%20-%20Hanzo%20-%20Hitted%203.wav/)
 * [Hitted 4](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Audio/Characters%20Sounds/Hanzo/Samurai%20Shodown%20-%20Hanzo%20-%20Hitted%204.wav/)
 * [Hitted 5](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Audio/Characters%20Sounds/Hanzo/Samurai%20Shodown%20-%20Hanzo%20-%20Hitted%205.wav/)
