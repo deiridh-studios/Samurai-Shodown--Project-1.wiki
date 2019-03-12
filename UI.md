@@ -5,6 +5,7 @@
    * [Character and enemy selection](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/wiki/UI#character-and-enemy-selection)
    * [End of round](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/wiki/UI#end-of-round)
    * [Losing a battle](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/wiki/UI#losing-a-battle)
+   * In game screens from boss
    * Ending
 2. HUD Analysis
 3. Spritesheet of all the UI elements
@@ -137,8 +138,7 @@ _Characters attacking and reveal of their names in enemy's location in map_
 _Characters "jump" to the enemy's stage_
 
 ## End of round
-If the player wins his/her first round it will appear in the screen the puntuation of the round divided into four rows: the first one is the bonus of life (the more life you have when ending the round, the more points you get), the second one is the time (the less the time to win the round, the more points you get), the third one is the hitting percentage (a percentage that will be higher if the player lands more attacks) and the final one the total (a sum of the bonus points).
-If the player wins the fight, the bonus scores will show and the a screen with the player's character and a sentence will appear, then the screen will change into the enemy selection. If the player loses a round, it will begin the next round without any scores or sentence said by any character.
+If the player wins his/her first round it will appear in the screen the puntuation of the round divided into four rows: the first one is the bonus of life (the more life you have when ending the round, the more points you get), the second one is the time (the less the time to win the round, the more points you get), the third one is the hitting percentage (a percentage that will be higher if the player lands more attacks than his opponent) and the final one the total (a sum of the bonus points). The end of the bonus rounds (if the player achieves to finish them) has a puntuation with only three rows: the first one the time, the second one (which doesn't have any text to explain what it is) the score for finishing the bonus round and the last one the total. If the player wins the fight, the bonus scores will show and the a screen with the player's character and a sentence will appear, then the screen will change into the enemy selection. If the player loses a round, it will begin the next round without any scores or sentence said by any character.
 
 ![](https://raw.githubusercontent.com/deiridh-studios/Samurai-Shodown--Project-1/master/Wiki%20files/UI/Workflow%20of%20menus/roundscore.PNG)
 
@@ -148,8 +148,72 @@ _The score of the round after winning it_
 
 _The total is a sum of the points_
 
+![](https://raw.githubusercontent.com/deiridh-studios/Samurai-Shodown--Project-1/master/Wiki%20files/UI/Workflow%20of%20menus/bonus.PNG)
+
+_The score of a bonus round_
+
 ![](https://raw.githubusercontent.com/deiridh-studios/Samurai-Shodown--Project-1/master/Wiki%20files/UI/Workflow%20of%20menus/commentvictory.PNG)
 
 _The characters says a sentence after winning_
 
 ## Losing a battle
+If the player loses a battle, the character who won will say a sentence (similar as how the character's player says a sentence after every victory), then the screen will change into the player's character being down his/her knees while the referee is at the background, a message is shown with the combination of a combo and in the upper left section of the screen will be the possibility to save your score with three letters. After that, the three letters will disappear and it will appear a message asking wheter to continue or not and a countdown (starting with the number nine) below. If the player chooses to continue (however, he will be able to do that only three times), the screen will change into the character selection (from where the player will be able to change his/her character if he desires to battle the same enemy); however, if the player doesn't push any button, the screen will become black and a message of "Game Over" will appear while a single leaf from a cherry tree falls, then the screen will be the one with the logo of the game and the possibility to play another time.
+
+![](https://raw.githubusercontent.com/deiridh-studios/Samurai-Shodown--Project-1/master/Wiki%20files/UI/Workflow%20of%20menus/lose.PNG)
+
+_After losing, the character who defeated the player says a sentence_
+
+![](https://raw.githubusercontent.com/deiridh-studios/Samurai-Shodown--Project-1/master/Wiki%20files/UI/Workflow%20of%20menus/tutorial.PNG)
+
+_A combo appears explained and in the upper left section there is the possibility to save the score with three letters_
+
+![](https://raw.githubusercontent.com/deiridh-studios/Samurai-Shodown--Project-1/master/Wiki%20files/UI/Workflow%20of%20menus/continue.PNG)
+
+_After saving the score, a message appears asking whether to continue_
+
+![](https://raw.githubusercontent.com/deiridh-studios/Samurai-Shodown--Project-1/master/Wiki%20files/UI/Workflow%20of%20menus/gameover.PNG)
+
+_The message "Game Over" and a falling leaf_
+
+## In game screens from boss
+
+## Ending
+After defeating the boss, a screen of him with the ball of energy and a sentence from him below will appear, giving in that time the possibility to save your score with three letters (in the upper left section of the screen). Then, the screen will change the player's character ready to battle while the boss starts fading and disappears (while the energy that was in the center of the broken stone ball in the background also disappears) and afterward, the ending of the player's character is seen. When the ending finishes, a screen with five referees will be shown while appearing the message of "Game clear", the total score, the word continue and the rank (which will be given in kanjis). Then, the character's player will say a sentence (the same screen as if he/she has won a fight except for the background) and a message saying "The end" (both in english and in Japanese) will appear. The screen will become enitrely black (except the referee in the middle who will continue to be seen) and the message "Congraturation!!" will come into view (while some fireworks explode in the background) followed by the credits. Finally, a message saying "Many thanks for your playing" will become visible and the screen with the words "Game Over" (the same as when you lose) will appear, by then changing another time to the screen with the logo of Samurai Shodown (where the player will be able to play another time if he/she desires).
+
+![](https://raw.githubusercontent.com/deiridh-studios/Samurai-Shodown--Project-1/master/Wiki%20files/UI/Workflow%20of%20menus/finalword.PNG)
+
+_The last words of the boss_
+
+![](https://raw.githubusercontent.com/deiridh-studios/Samurai-Shodown--Project-1/master/Wiki%20files/UI/Workflow%20of%20menus/defeated.PNG)
+
+_The boss and the energy in the background disappear_
+
+![](https://raw.githubusercontent.com/deiridh-studios/Samurai-Shodown--Project-1/master/Wiki%20files/UI/Workflow%20of%20menus/ending.PNG)
+
+_Then, the ending of the player's character is shown_
+
+![](https://raw.githubusercontent.com/deiridh-studios/Samurai-Shodown--Project-1/master/Wiki%20files/UI/Workflow%20of%20menus/gameclear.PNG)
+
+_The score and the rank (plus the message "Game clear")_
+
+![](https://raw.githubusercontent.com/deiridh-studios/Samurai-Shodown--Project-1/master/Wiki%20files/UI/Workflow%20of%20menus/victoryword.PNG)
+
+_The last words of the player's character_
+
+![](https://raw.githubusercontent.com/deiridh-studios/Samurai-Shodown--Project-1/master/Wiki%20files/UI/Workflow%20of%20menus/end.PNG)
+
+_The End_
+
+![](https://raw.githubusercontent.com/deiridh-studios/Samurai-Shodown--Project-1/master/Wiki%20files/UI/Workflow%20of%20menus/congrats.PNG)
+
+_"Congraturation" appears_
+
+[![](https://raw.githubusercontent.com/deiridh-studios/Samurai-Shodown--Project-1/master/Wiki%20files/UI/Workflow%20of%20menus/credits.PNG)](https://www.youtube.com/watch?v=mHeTnz58Nao)
+
+_The credits, click the image to see a video of the ending full ending with the character Haohmaru_
+
+![](https://raw.githubusercontent.com/deiridh-studios/Samurai-Shodown--Project-1/master/Wiki%20files/UI/Workflow%20of%20menus/thanks.PNG)
+
+_A message thanking the player_
+
+***
