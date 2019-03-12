@@ -658,7 +658,13 @@ To become a master in the battles of Samurai Shodown you must control "THE WAY O
 ### Resurrection-Continue Play:
 ![](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Level%20design/continue.PNG?raw=true)
 ## Items:
-### Power Items:
+During the battle, an archaic Japanese courier called Hikyaku will appear. Sometimes he will fail in his job and will drop some of his parcels in the middle of the battle. Some of this items will help you in battle if you pick them or they will hurt you if you don't avoid them. 
+
+### Power Items: 
+Meat and more meat, these items will fall in different sizes and they will provide you with extra life that will be added in your power meter or health bar. 
 ### Bonus Items:
+Cash boxes, gold coins and small change. This type of item will add bonus points at the end of the match.
 ### Ouch Items:
+Careful! The explosives and bombs will hurt you if they catch you, try to escape them and if you can't, use the GUARD to protect yourself.
+
 ![](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Level%20design/items.PNG?raw=true)
