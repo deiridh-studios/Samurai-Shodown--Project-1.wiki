@@ -639,3 +639,21 @@ Every playable character has his own combos or supermovements, you can see all o
 * **',';** the player must push the buttons one after the other.
 * **'/';** it does not matter which button push the player, you can make the movement with both options.
 * **'+';** the player will have the buttons at the same time.
+
+
+***
+
+# Level design:
+## Difficulty:
+**Game level setting:**
+## Mechhanics and rules:
+### Duelling:
+**The Rage Gauge:**
+### Bonus Stages:
+### Round Bonuses:
+### 2-Player Competition:
+### Resurrection-Continue Play:
+## Items:
+### Power Items:
+### Bonus Items:
+### Ouch Items:
