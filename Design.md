@@ -663,10 +663,17 @@ When you recieve a blow the POW bar will increment, this bar will indicate the l
 ### Bonus Stages:
 After some battles its possible that a Bonus Stage appears, in them various straw dummies will be appearing and you will have to cut and destroy them with your weapon. They will be indicated with the arrow cursor. You'll have to be in a careful position to plan your slices to the closest fraction of a second to cut these dummies and rank up the game points.
 ### Round Bonuses:
+At the end of the match you will see all points made in that battle. There are some bonus points depending on the amount of: time, life and attack power of your character remaining after each battle.
+* POWER: the more power remaining, the more points you will receive.
+* TIME: bonus pints are determinated by the remaining time multiplied by 100.
+* ATTACK POWER: number of times attacked/number of attacks.
+
+All money dropped by the enemy after being defeated in a duel or dropped by Hikyaku will be added too as a bonus if you pick it.
 ![](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Level%20design/bonus.PNG?raw=true)
 ### 2-Player Competition:
+You can also play against a friend if you press start on the unused control. A second player may also enter the game and will be allowed to pick character.
 ### Resurrection-Continue Play:
-
+After being defeated a "continue" count will start, if you want to try again and continue playing press the button start before the count reach zero. If you are playing with a friend and you don't push the button before the count ends it will revert to computer play for the victor.
 ![](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Level%20design/continue.PNG?raw=true)
 ## Items:
 During the battle, an archaic Japanese courier called Hikyaku will appear. Sometimes he will fail in his job and will drop some of his parcels in the middle of the battle. Some of this items will help you in battle if you pick them or they will hurt you if you don't avoid them. 
