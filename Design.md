@@ -644,18 +644,29 @@ Every playable character has his own combos or supermovements called "METHODS OF
 **Game level setting:**
 ## Mechanics and rules:
 ### Duelling:
+Each match consists of two duels. The first player to win the two duels will proceed to fight with the next fighter. If nobody dies or is defeated Kuroko, the judge will decide the victor. There are some rules to be respected:
+* Lose all of your power or life, and you die. You also lose the duel.
+* If the battle doesn't end with some of the warriors losing their life or power, the one with more power left will be decided as victor by the judge.
+* If any of the above conditions are met the match will result as a tie. And the warriors will fight a third round.
+* If a victor is still unchosen after three rounds, a fourth round will be conducted. The result of this battle will determine the winner.
+
 **The Way of the Sword:**
 To become a master in the battles of Samurai Shodown you must control "THE WAY OF THE SWORD". The worth of these movements will depend in your speed to make it considerig that these movements are a directly competition with your adversary, the fastest will be the winner. The first one you must known is called "LOCKING SWORDS" and it will happen when both of you hit your weapons simultaneously, when that occurs you will want to push that A button repeatedly as if your life depends on it because if you lose the locking you will be disarmed and at the adversary's mercy. If you lose your weapon you will be unarmed until you go and get back your weapon from the ground using any attack with A, B or twice at the same time and you will have to use the fists until this happens. But if you lose your sword don't worry, not everything is lost, you can use the "NO PAIN, NO PAIN" movement rushing an attack directly in the chest of your enemy at the same time he makes a slash to you, that way you will stop the weapon of your enemy and make a strong grip that will send your enemy to the ground. Be careful, if you useyour sword too much in a round it will lose durability and will be less harmful, will be easier to catch by the adversary and use a "NO PAIN, NO PAIN" sprint too.
 
 ![](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Controls/locking%20swords.PNG?raw=true)![](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Controls/the%20no%20pain.PNG?raw=true)![](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Controls/no%20pain.PNG?raw=true)
 
 **The Rage Gauge:**
+When you recieve a blow the POW bar will increment, this bar will indicate the level of your Rage gauge, when it begin to flash your character will anger reaching the full power. At this moments your attacks and "METHODS OF MAYHEM" will be their deadliest. On the other hand, during this time you will be so vulnerable so if your character is attacked, the damage he recieves will be proportionally larger too.
+* The Rage gauge wille rise differently in each character and this will continue for a limited time in the subsequent round.
+
 ![](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Level%20design/rage%20cause.PNG?raw=true)
 ### Bonus Stages:
+After some battles its possible that a Bonus Stage appears, in them various straw dummies will be appearing and you will have to cut and destroy them with your weapon. They will be indicated with the arrow cursor. You'll have to be in a careful position to plan your slices to the closest fraction of a second to cut these dummies and rank up the game points.
 ### Round Bonuses:
 ![](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Level%20design/bonus.PNG?raw=true)
 ### 2-Player Competition:
 ### Resurrection-Continue Play:
+
 ![](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Level%20design/continue.PNG?raw=true)
 ## Items:
 During the battle, an archaic Japanese courier called Hikyaku will appear. Sometimes he will fail in his job and will drop some of his parcels in the middle of the battle. Some of this items will help you in battle if you pick them or they will hurt you if you don't avoid them. 
