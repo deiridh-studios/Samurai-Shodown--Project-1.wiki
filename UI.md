@@ -5,8 +5,8 @@
    * [Character and enemy selection](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/wiki/UI#character-and-enemy-selection)
    * [End of round](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/wiki/UI#end-of-round)
    * [Losing a battle](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/wiki/UI#losing-a-battle)
-   * In game screens from boss
-   * Ending
+   * [In game screens from boss](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/wiki/UI#in-game-screens-from-boss)
+   * [Ending](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/wiki/UI#ending)
 2. HUD Analysis
 3. Spritesheet of all the UI elements
 ***
