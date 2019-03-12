@@ -642,6 +642,11 @@ Every playable character has his own combos or supermovements called "METHODS OF
 # Level design:
 ## Difficulty:
 **Game level setting:**
+Before you start your gore adventure you will have to set the strenght of the computer player. You can pick one of four levels:
+* Easy mode: this level will help you master the fundamental movements. It is the simplest level.
+* Normal level: Average difficulty. Good to see your abilities in real battle.
+* Hard level: the most difficult level. You will have to give the best of you and your experience will be necessary. It's time for the big leagues.
+* Arcade level: this level is an intermediate between HARD and NORMAL level. The difficulty will change between the adversaries.
 ## Mechanics and rules:
 ### Duelling:
 Each match consists of two duels. The first player to win the two duels will proceed to fight with the next fighter. If nobody dies or is defeated Kuroko, the judge will decide the victor. There are some rules to be respected:
