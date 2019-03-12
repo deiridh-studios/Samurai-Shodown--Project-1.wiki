@@ -176,9 +176,42 @@ _After saving the score, a message appears asking whether to continue_
 _The message "Game Over" and a falling leaf_
 
 ## In game screens from boss
+While playing the game, there are some times in which a screen will come into view in order to let the player see who is the [boss](https://en.wikipedia.org/wiki/Boss_(video_gaming)). The first time this happens is after the third fight (before the first bonus round), in which a shadow of Amakusa is shown while saying that he has awaken after 100 years of sleep. When finishing the bonus round, Amakusa's sprite is shown with an energy ball (with blue and green colors) while he says a sentence. After the fourth fight, Amakusa appears for the first time in front of the player's character (even though Amakusa's form is more like a green fire) and they talk for a while before Amakusa disappears (after threatening the player's character). Before the second bonus round (after the sixth fight) Amakusa is looking at a castle (which ends up destroyed) while holding the energy ball and insulting the owner of the castle. Following the second bonus round, Amakusa appears in the same position as the first time his sprite was seen (however, the energy ball have red, orange and yellow colors) while saying that his ambition will be realized. After the twelfth fight (and before the third and last bonus round) Amakusa comes into sight while saying that the player's character is gonna die and when the player finishes the last round, Amakusa with the energy ball (the colors being another time green and blue) promises the character's player to kill him/her quickly. Finally, after winning the first round of the final battle (with Amakusa), the sprite begins to be covered in a green layer (while the energy ball becomes reddish) and then some columns of fire appear in the background, cracking the stone ball that was in the background and starting the second round of the boss battle.
+
+![](https://raw.githubusercontent.com/deiridh-studios/Samurai-Shodown--Project-1/master/Wiki%20files/UI/Workflow%20of%20menus/boss1.PNG)
+
+_Shadow of Amakusa_
+
+![](https://raw.githubusercontent.com/deiridh-studios/Samurai-Shodown--Project-1/master/Wiki%20files/UI/Workflow%20of%20menus/boss2.PNG)
+
+_First appearance of Amakusa_
+
+![](https://raw.githubusercontent.com/deiridh-studios/Samurai-Shodown--Project-1/master/Wiki%20files/UI/Workflow%20of%20menus/boss3.PNG)
+
+_Amakusa talking with the player's character_
+
+![](https://raw.githubusercontent.com/deiridh-studios/Samurai-Shodown--Project-1/master/Wiki%20files/UI/Workflow%20of%20menus/boss4.PNG)
+
+_Amakusa destroying a castle_
+
+![](https://raw.githubusercontent.com/deiridh-studios/Samurai-Shodown--Project-1/master/Wiki%20files/UI/Workflow%20of%20menus/boss5.PNG)
+
+_Amakusa sure of his victory_
+
+![](https://raw.githubusercontent.com/deiridh-studios/Samurai-Shodown--Project-1/master/Wiki%20files/UI/Workflow%20of%20menus/boss6.PNG)
+
+_Amakusa saying the player's character is gonna die_
+
+![](https://raw.githubusercontent.com/deiridh-studios/Samurai-Shodown--Project-1/master/Wiki%20files/UI/Workflow%20of%20menus/boss7.PNG)
+
+_Amakusa ready for the final battle_
+
+![](https://raw.githubusercontent.com/deiridh-studios/Samurai-Shodown--Project-1/master/Wiki%20files/UI/Workflow%20of%20menus/boss8.PNG)
+
+_Amakusa cracking the stone ball in the background_
 
 ## Ending
-After defeating the boss, a screen of him with the ball of energy and a sentence from him below will appear, giving in that time the possibility to save your score with three letters (in the upper left section of the screen). Then, the screen will change the player's character ready to battle while the boss starts fading and disappears (while the energy that was in the center of the broken stone ball in the background also disappears) and afterward, the ending of the player's character is seen. When the ending finishes, a screen with five referees will be shown while appearing the message of "Game clear", the total score, the word continue and the rank (which will be given in kanjis). Then, the character's player will say a sentence (the same screen as if he/she has won a fight except for the background) and a message saying "The end" (both in english and in Japanese) will appear. The screen will become enitrely black (except the referee in the middle who will continue to be seen) and the message "Congraturation!!" will come into view (while some fireworks explode in the background) followed by the credits. Finally, a message saying "Many thanks for your playing" will become visible and the screen with the words "Game Over" (the same as when you lose) will appear, by then changing another time to the screen with the logo of Samurai Shodown (where the player will be able to play another time if he/she desires).
+After defeating the boss, a screen of him with the ball of energy (colored green and blue) and a sentence from him below will appear, giving in that time the possibility to save your score with three letters (in the upper left section of the screen). Then, the screen will change the player's character ready to battle while the boss starts fading and disappears (while the energy that was in the center of the broken stone ball in the background also disappears) and afterward, the ending of the player's character is seen. When the ending finishes, a screen with five referees will be shown while appearing the message of "Game clear", the total score, the word continue and the rank (which will be given in kanjis). Then, the character's player will say a sentence (the same screen as if he/she has won a fight except for the background) and a message saying "The end" (both in english and in Japanese) will appear. The screen will become enitrely black (except the referee in the middle who will continue to be seen) and the message "Congraturation!!" will come into view (while some fireworks explode in the background) followed by the credits. Finally, a message saying "Many thanks for your playing" will become visible and the screen with the words "Game Over" (the same as when you lose) will appear, by then changing another time to the screen with the logo of Samurai Shodown (where the player will be able to play another time if he/she desires).
 
 ![](https://raw.githubusercontent.com/deiridh-studios/Samurai-Shodown--Project-1/master/Wiki%20files/UI/Workflow%20of%20menus/finalword.PNG)
 
