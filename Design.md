@@ -650,11 +650,15 @@ To become a master in the battles of Samurai Shodown you must control "THE WAY O
 ![](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Controls/locking%20swords.PNG?raw=true)![](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Controls/the%20no%20pain.PNG?raw=true)![](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Controls/no%20pain.PNG?raw=true)
 
 **The Rage Gauge:**
+![](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Level%20design/rage%20cause.PNG?raw=true)
 ### Bonus Stages:
 ### Round Bonuses:
+![](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Level%20design/bonus.PNG?raw=true)
 ### 2-Player Competition:
 ### Resurrection-Continue Play:
+![](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Level%20design/continue.PNG?raw=true)
 ## Items:
 ### Power Items:
 ### Bonus Items:
 ### Ouch Items:
+![](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Level%20design/items.PNG?raw=true)
