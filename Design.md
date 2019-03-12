@@ -510,10 +510,6 @@ Then, when we talk about the fihting movements we have two types of them:
 
 ![](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Controls/basic%20attacks.PNG?raw=true)
 
-Finally to become a master in the battles of Samurai Shodown you must control "THE WAY OF THE SWORD". The worth of these movements will depend in your speed to make it considerig that these movements are a directly competition with your adversary, the fastest will be the winner. The first one you must known is called "LOCKING SWORDS" and it will happen when both of you hit your weapons simultaneously, when that occurs you will want to push that A button repeatedly as if your life depends on it because if you lose the locking you will be disarmed and at the adversary's mercy. If you lose your weapon you will be unarmed until you go and get back your weapon from the ground using any attack with A, B or twice at the same time and you will have to use the fists until this happens. But if you lose your sword don't worry, not everything is lost, you can use the "NO PAIN, NO PAIN" movement rushing an attack directly in the chest of your enemy at the same time he makes a slash to you, that way you will stop the weapon of your enemy and make a strong grip that will send your enemy to the ground. Be careful, if you useyour sword too much in a round it will lose durability and will be less harmful, will be easier to catch by the adversary and use a "NO PAIN, NO PAIN" sprint too.
-
-![](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Controls/locking%20swords.PNG?raw=true)![](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Controls/the%20no%20pain.PNG?raw=true)![](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Controls/no%20pain.PNG?raw=true)
-
 Every playable character has his own combos or supermovements, you can see all of them in the following list:
 
 ![](https://raw.githubusercontent.com/deiridh-studios/Samurai-Shodown--Project-1/master/Controls/Captura.PNG)
@@ -648,6 +644,11 @@ Every playable character has his own combos or supermovements, you can see all o
 **Game level setting:**
 ## Mechhanics and rules:
 ### Duelling:
+**The Way of the Sword:**
+To become a master in the battles of Samurai Shodown you must control "THE WAY OF THE SWORD". The worth of these movements will depend in your speed to make it considerig that these movements are a directly competition with your adversary, the fastest will be the winner. The first one you must known is called "LOCKING SWORDS" and it will happen when both of you hit your weapons simultaneously, when that occurs you will want to push that A button repeatedly as if your life depends on it because if you lose the locking you will be disarmed and at the adversary's mercy. If you lose your weapon you will be unarmed until you go and get back your weapon from the ground using any attack with A, B or twice at the same time and you will have to use the fists until this happens. But if you lose your sword don't worry, not everything is lost, you can use the "NO PAIN, NO PAIN" movement rushing an attack directly in the chest of your enemy at the same time he makes a slash to you, that way you will stop the weapon of your enemy and make a strong grip that will send your enemy to the ground. Be careful, if you useyour sword too much in a round it will lose durability and will be less harmful, will be easier to catch by the adversary and use a "NO PAIN, NO PAIN" sprint too.
+
+![](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Controls/locking%20swords.PNG?raw=true)![](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Controls/the%20no%20pain.PNG?raw=true)![](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Controls/no%20pain.PNG?raw=true)
+
 **The Rage Gauge:**
 ### Bonus Stages:
 ### Round Bonuses:
