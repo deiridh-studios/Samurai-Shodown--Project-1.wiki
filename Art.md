@@ -35,6 +35,8 @@ The artist responsible for the characters designs and illustrations is Shiroi Ei
 ![](https://i.pinimg.com/originals/05/19/bb/0519bb3441d738d3c2a3a133a63eb8e1.jpg)
 ### Wan-fu
 ![](https://i.pinimg.com/originals/5f/04/40/5f0440384e643c5819426e26d6157b15.jpg)
+### Jubei
+![](https://i.pinimg.com/originals/89/1c/b5/891cb575e5878dc1e5b347b54e8f8473.jpg)
 ## Game manual
 ![](https://www.arcade-museum.com/images/118/1181242157309.jpg)
 ## Promotional posters and covers
