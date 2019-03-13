@@ -136,6 +136,32 @@
 ***
 
 # Design
+* Samurai Shodown: https://snk.fandom.com/es/wiki/Samurai_Shodown
+* Samurai Shodown 1993: http://wiki.shoryuken.com/Samurai_Shodown_1
+* Haohmaru: https://snk.fandom.com/es/wiki/Haohmaru
+* Nakoruru: https://snk.fandom.com/wiki/Nakoruru
+* Ukyo Tachibana: https://snk.fandom.com/wiki/Ukyo_Tachibana
+* Wan-fu: https://snk.fandom.com/wiki/Wan-fu
+* Tam Tam: https://snk.fandom.com/wiki/Tam_Tam
+* Charlotte: https://snk.fandom.com/wiki/Charlotte
+* Galford: https://snk.fandom.com/wiki/Galford
+* Kyoshiro Senryo: https://snk.fandom.com/wiki/Kyoshiro_Senryo
+* Earthquake: https://snk.fandom.com/wiki/Earthquake
+* Hanzo Hattori: https://snk.fandom.com/wiki/Hanzo_Hattori
+* Jubei Yagyuhttps://snk.fandom.com/wiki/Jubei_Yagyu
+* Genan Shiranui: https://snk.fandom.com/wiki/Genan_Shiranui
+* Shiro Tokisada Amakusa: https://snk.fandom.com/wiki/Shiro_Tokisada_Amakusa
+* Kuroko: https://snk.fandom.com/wiki/Kuroko
+* Hikyaku: https://snk.fandom.com/wiki/Hikyaku
+* https://snk.fandom.com/wiki/Samurai_Shodown_(series)
+* https://snk.fandom.com/es/wiki/Shiro_Tokisada_Amakusa
+* https://snk.fandom.com/es/wiki/SNK
+* https://www.insertcoinclasicos.com/2008/03/17/samurai-shodown-1993/
+* https://www.gamesdatabase.org/Media/SYSTEM/Arcade/Manual/formated/Samurai_Shodown_-_Samurai_Spirits_-_1993_-_SNK_Corporation.pdf
+* https://commons.wikimedia.org/wiki/File:Neo-Geo-CD-Controller-FL.jpg
+* http://www.arcade-fighter.com/af/guias/samurai-shodown.php
+* http://www.fightabase.com/gameQuote.aspx?id=91
+* http://emufanaticblog.blogspot.com/2016/08/esta-guia-corresponde-al-samurai.html
 
 ## Images:
 
