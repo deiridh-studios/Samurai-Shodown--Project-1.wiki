@@ -160,11 +160,18 @@
 ***
 
 # Audio
-
+-
 ## Images:
-
+-
 ***
 
 # Art
+* Kyoshiro and Tam Tam: http://www.arcadequartermaster.com/ss1_6.html
+* Samurai Shodown: https://samurai-shodown.fandom.com/wiki/Samurai_Shodown
+* Neo Geo: https://www.culturaneogeo.com/
+* Samurai Shodown Arcade: http://www.arcade-fighter.com/af/guias/samurai-shodown.php
+* Graphics intensive site: https://www.fightersgeneration.com/
+* History of Samurai Shodown: https://www.youtube.com/watch?v=CoK2HvdjfiI&t=245s
+* Characters: http://fightingzone.freehostia.com/personajes/7
 
 ## Images:
