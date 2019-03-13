@@ -142,8 +142,20 @@
 ***
 
 # UI
+Samurai Shodown Intro: https://www.youtube.com/watch?v=E1LKtdwk7DU&list=PLTEEa2-9mZ7ZQCS1zQVlScdKfNfGQfUlc&index=6
+Kanji: https://en.wikipedia.org/wiki/Kanji
+Ukyo Tachibana: https://snk.fandom.com/es/wiki/Ukyo_Tachibana
+https://www.youtube.com/watch?v=Aq9k5Gbh9xg
+Attract Mode: https://tvtropes.org/pmwiki/pmwiki.php/Main/AttractMode
+Tutorial: https://en.wikipedia.org/wiki/Tutorial
+Samurai Shodown/Spirits: https://www.gamesdatabase.org/Media/SYSTEM/Arcade/Manual/formated/Samurai_Shodown_-_Samurai_Spirits_-_1993_-_SNK_Corporation.pdf
+Haohmaru ending: https://www.youtube.com/watch?v=mHeTnz58Nao
+Boss(video gaming): https://en.wikipedia.org/wiki/Boss_(video_gaming)
+Head up display: https://en.wikipedia.org/wiki/Head-up_display_(video_gaming)
+Knockout: https://en.wikipedia.org/wiki/Knockout
 
 ## Images:
+Samurai Shodown Initial Page: https://i.ytimg.com/vi/E1LKtdwk7DU/maxresdefault.jpg
 
 ***
 
