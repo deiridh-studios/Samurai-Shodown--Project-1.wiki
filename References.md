@@ -153,15 +153,15 @@
 * Shiro Tokisada Amakusa: https://snk.fandom.com/wiki/Shiro_Tokisada_Amakusa
 * Kuroko: https://snk.fandom.com/wiki/Kuroko
 * Hikyaku: https://snk.fandom.com/wiki/Hikyaku
-* https://snk.fandom.com/wiki/Samurai_Shodown_(series)
-* https://snk.fandom.com/es/wiki/Shiro_Tokisada_Amakusa
-* https://snk.fandom.com/es/wiki/SNK
-* https://www.insertcoinclasicos.com/2008/03/17/samurai-shodown-1993/
-* https://www.gamesdatabase.org/Media/SYSTEM/Arcade/Manual/formated/Samurai_Shodown_-_Samurai_Spirits_-_1993_-_SNK_Corporation.pdf
-* https://commons.wikimedia.org/wiki/File:Neo-Geo-CD-Controller-FL.jpg
-* http://www.arcade-fighter.com/af/guias/samurai-shodown.php
-* http://www.fightabase.com/gameQuote.aspx?id=91
-* http://emufanaticblog.blogspot.com/2016/08/esta-guia-corresponde-al-samurai.html
+* Samurai Shodown Series: https://snk.fandom.com/wiki/Samurai_Shodown_(series)
+* Shiro Amakusa: https://snk.fandom.com/es/wiki/Shiro_Tokisada_Amakusa
+* SNK: https://snk.fandom.com/es/wiki/SNK
+* Samurai Shodown 1993: https://www.insertcoinclasicos.com/2008/03/17/samurai-shodown-1993/
+* SNK Corporation, Samurai Shodown: https://www.gamesdatabase.org/Media/SYSTEM/Arcade/Manual/formated/Samurai_Shodown_-_Samurai_Spirits_-_1993_-_SNK_Corporation.pdf
+* Neo Geo controller: https://commons.wikimedia.org/wiki/File:Neo-Geo-CD-Controller-FL.jpg
+* Samurai Shodown I: http://www.arcade-fighter.com/af/guias/samurai-shodown.php
+* Samurai Shodown combos: http://www.fightabase.com/gameQuote.aspx?id=91
+* SS guide: http://emufanaticblog.blogspot.com/2016/08/esta-guia-corresponde-al-samurai.html
 
 ## Images:
 
