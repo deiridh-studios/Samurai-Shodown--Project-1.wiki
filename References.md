@@ -87,6 +87,51 @@
 * Neo Geo Memory Card: https://wiki.neogeodev.org/index.php?title=Memory_card
 
 ## Images:
+* Injustice(PG vs WW): https://i.ytimg.com/vi/sGAKdRnqOn4/maxresdefault.jpg
+* Heavy Weight Champ: https://static.giantbomb.com/uploads/scale_small/13/139866/2429255-heavyweightchamp.jpg
+* Karate Champ 2: http://blogen8bits.com/wp-content/uploads/2015/10/Karate-Champ2.jpg
+* Street Fighter: https://cdn-static.denofgeek.com/sites/denofgeek/files/3/82/street-fighter-main_0.jpg
+* Super SF II turbo, gameplay: https://classicreload.com/sites/default/files/super-street-fighter-2-turbo-gameplay.png
+* Mortal Kombat(Scorpion vs Liu): https://images.gog.com/afa3762f2882f50d6d9fac5127e7714db86084b9a5b98ed9e57c4ab42c50d907_product_card_v2_mobile_slider_639.jpg
+* Mortal Kombat Fatality: https://i.ytimg.com/vi/qwZQikCk4N0/maxresdefault.jpg
+* Street Fighter: https://i.ytimg.com/vi/X31NzB57phw/maxresdefault.jpg
+* Haohmaru: https://cdn.wikimg.net/en/strategywiki/images/e/ea/SS_Haohmaru.png
+* Street Fighter Map: https://external-preview.redd.it/CSogdc1e7pFu3pG9SVRz1yGnuo6WWZN9EIWhiAoLiYk.jpg?width=1024&auto=webp&s=c68bac704c8fecfc95ab86d7ee2b1f031b7a0360
+* Genan vs Kyoshiro: https://www.mobygames.com/images/shots/l/75577-samurai-shodown-sega-cd-screenshot-gen-an-vs-kyoshiro-battle.gif
+* Fatal Fury: https://i.ytimg.com/vi/bG-4ZwWJPQw/hqdefault.jpg
+* Shown Warriors: https://i.ytimg.com/vi/ZTm5JoX6K2g/maxresdefault.jpg
+* Hanzo: https://cdn.wikimg.net/en/strategywiki/images/e/e5/SS_Hanzo.png
+* Ryo vs Mr. Big: https://www.culturaneogeo.com/personajes2/mr%20big/114169-art-of-fighting-neo-geo-screenshot-ryo-vs-mr-big-1s.png
+* Haohmaru vs Kyoshiro: https://www.retrogamer.net/wp-content/uploads/2013/10/sams1ih2.jpg
+* Neo Geo: https://upload.wikimedia.org/wikipedia/commons/thumb/d/d5/Neo_Geo_full_on.png/270px-Neo_Geo_full_on.png
+* Neo Geo AES Console: https://upload.wikimedia.org/wikipedia/commons/thumb/8/8e/Neo-Geo-AES-Console-Set.png/375px-Neo-Geo-AES-Console-Set.png
+* Animes S1 cover US: https://hg101.kontek.net/samuraishodown/animess1coverus.jpg
+* Animes S1 cover: https://hg101.kontek.net/samuraishodown/animess1coverjp1a.jpg
+* Animes S1: https://hg101.kontek.net/samuraishodown/animess1-06a.jpg
+* SS1 Comp Neo Geo: https://hg101.kontek.net/samuraishodown/ss1-comp-neogeo.png
+* SS1 Comp Sega: https://hg101.kontek.net/samuraishodown/ss1-comp-segacd.png
+* Samurai Shodown 1993: https://hg101.kontek.net/samuraishodown/ss1-12.png
+* Character selection SS1: https://gamefaqs.akamaized.net/screens/a/5/7/gfs_51500_2_1_mid.jpg
+* SS II Ukyo vs Cenjuro: https://gonintendo.com/system/file_uploads/uploads/000/039/954/original/l_5a71544b10035.jpg
+* Samurai Shodown 2019: https://i.ytimg.com/vi/0fIBqMjMDtk/hqdefault.jpg
+* Mother board: https://farm9.staticflickr.com/8213/8284910438_32b21dbd52_b.jpg
+* Motorola: https://upload.wikimedia.org/wikipedia/commons/thumb/2/2e/KL_Motorola_MC68000_CLCC.jpg/330px-KL_Motorola_MC68000_CLCC.jpg
+* Zilog: https://upload.wikimedia.org/wikipedia/commons/thumb/1/19/Zilog_Z80.jpg/330px-Zilog_Z80.jpg
+* Microprocessor: https://upload.wikimedia.org/wikipedia/commons/6/63/YM2610.jpg
+* Samurai Spirits: https://i.ebayimg.com/images/g/9t4AAOSwoYFboVU4/s-l300.jpg
+* SNK Memory Card: https://www.neostore.com/v/vspfiles/photos/378-2.jpg
+* Neo Geo AES Controller: https://upload.wikimedia.org/wikipedia/commons/thumb/7/73/Neo-Geo-AES-Controller-FL.jpg/1200px-Neo-Geo-AES-Controller-FL.jpg
+* SNK Logo: https://upload.wikimedia.org/wikipedia/commons/thumb/f/fd/SNK_logo.svg/1280px-SNK_logo.svg.png
+* Samurai Spirits Flyer: https://hg101.kontek.net/samuraishodown/ss1flyerjpa.jpg
+* Yasushi Adachi: https://cdn.vox-cdn.com/thumbor/aNC2TQPIhRYrxkxe8ihRV3Xf0B8=/0x0:960x960/1120x0/filters:focal(0x0:960x960):format(webp):no_upscale()/cdn.vox-cdn.com/uploads/chorus_asset/file/8317661/Adachi.JPG
+* Tomoko Fukui: https://cdn.vox-cdn.com/thumbor/IKKX_hsw30X1Yhc84n1aQEtot0k=/0x0:960x960/1120x0/filters:focal(0x0:960x960):format(webp):no_upscale()/cdn.vox-cdn.com/uploads/chorus_asset/file/8317669/Fukui.jpg
+* Norio Tate: https://cdn.vox-cdn.com/thumbor/oudDHfRq6DcXmUKm5W1Y8DaHR-A=/0x0:960x960/1120x0/filters:focal(0x0:960x960):format(webp):no_upscale()/cdn.vox-cdn.com/uploads/chorus_asset/file/8302419/Tate.JPG
+* Genan: https://cdn.wikimg.net/en/strategywiki/images/9/99/SS_Genan.png
+* SS I cover Neo Geo: https://hg101.kontek.net/samuraishodown/ss1coverneogeojpa.jpg
+* SS I cover SNES: https://hg101.kontek.net/samuraishodown/ss1coversnesjpa.jpg
+* SS I cover 3DO: https://hg101.kontek.net/samuraishodown/ss1cover3dojpa.jpg
+* SS I cover Game Boy: https://hg101.kontek.net/samuraishodown/ss1covergbjpa.jpg
+* Game Boy gameplay:https://2.bp.blogspot.com/-ashExrbTVcw/Ws9-CjelveI/AAAAAAAAGRA/-lQSFgCoMfctzE2XrcwAbKFw7W7n13R2ACLcBGAs/s1600/hikyaku%2Bin%2Bsamurai%2Bspirits%2Bshodown%2Bgame%2Bboy.jpg
 
 ***
 
