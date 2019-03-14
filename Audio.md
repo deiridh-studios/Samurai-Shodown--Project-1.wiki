@@ -1,6 +1,8 @@
 # Page Content:
 1. [Menu](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/wiki/Audio#menu)
 2. [Stages](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/wiki/Audio#stages)
+     * [OST](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/wiki/Audio#ost)
+     * [Stages FX](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/wiki/Audio#stages-fx)
 3. [History](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/wiki/Audio#history)
 4. [Fighters](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/wiki/Audio#fighters)
      * [Fighters' Names](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/wiki/Audio#fighters-names)
@@ -38,6 +40,7 @@
 
 ***
 # Stages:
+## OST:
 * [Charlotte - F.R.A](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Audio/Characters%20Stages/Foreign%20Lady%20(Charlotte).ogg/)
 * [Earthquake - Texas](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Audio/Characters%20Stages/Earth%20(Earthquake).ogg/)
 * [Galford - San Francisco](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Audio/Characters%20Stages/Tunny%20(Galford).ogg/)
@@ -50,6 +53,11 @@
 * [Tam Tam - Greenvale](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Audio/Characters%20Stages/Barbarian%20(Tam%20Tam).ogg/)
 * [Ukyo - Japan](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Audio/Characters%20Stages/Masculine%20Song%20-Moon-%20(Ukyo%20Tachibana).ogg/)
 * [Wan-Fu - China](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Audio/Characters%20Stages/Wan-Fu%20(Wan-Fu).ogg/)
+
+## Stages FX:
+* [Bonus Complete](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Audio/Stages%20FX/Samurai%20Shodown%20-%20Bonus%20Complete.wav/)
+* [Bonus Complete](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Audio/Stages%20FX/Samurai%20Shodown%20-%20Bonus%20Complete.wav/)
+* [Bonus Complete](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Audio/Stages%20FX/Samurai%20Shodown%20-%20Bonus%20Complete.wav/)
 
 ***
 # History:
