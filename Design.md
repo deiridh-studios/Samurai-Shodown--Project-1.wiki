@@ -2,15 +2,21 @@
 ***
 
 # Page Content:
+
 [Narrative Structure:](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/wiki/Design#narrative-structure)
 * [Story background](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/wiki/Design#story-background)
 * [Characters](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/wiki/Design#characters)
+
 [Controls and Gampley:](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/wiki/Design#controls-and-gameplay)
 * [Combos and advanced controls](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/wiki/Design#combos-and-characters-advanced-controls)
+
 [Level Design:](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/wiki/Design#level-design)
 * [Difficulty](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/wiki/Design#difficulty)
 * [Mechanics and rules](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/wiki/Design#mechanics-and-rules)
 * [Items](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/wiki/Design#items)
+
+
+***
 
 
  ## Story background:
