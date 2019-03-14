@@ -56,8 +56,8 @@
 
 ## Stages FX:
 * [Bonus Complete](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Audio/Stages%20FX/Samurai%20Shodown%20-%20Bonus%20Complete.wav/)
-* [Bonus Complete](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Audio/Stages%20FX/Samurai%20Shodown%20-%20Bonus%20Complete.wav/)
-* [Bonus Complete](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Audio/Stages%20FX/Samurai%20Shodown%20-%20Bonus%20Complete.wav/)
+* [Training Dummy Cut 01](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Audio/Stages%20FX/Samurai%20Shodown%20-%20Training%20Dummy%20Cut%2001.wav/)
+* [Training Dummy Cut 02](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Audio/Stages%20FX/Samurai%20Shodown%20-%20Training%20Dummy%20Cut%2002.wav/)
 
 ***
 # History:
