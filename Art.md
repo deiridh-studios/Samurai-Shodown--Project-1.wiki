@@ -184,5 +184,5 @@ Check the [stage](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/
 ### Stage sprites
 ### Characaters sprites
 ### UI sprites
-###Intro gameplay sprites
-###FX sprites
+### Intro gameplay sprites
+### FX sprites
