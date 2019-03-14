@@ -10,3 +10,16 @@ Welcome to the Samurai-Shodown--Project-1 wiki!
 # Members
 
 
+# Index
+
+### General analysis
+
+### Design
+
+### UI
+
+### Audio
+
+### Art
+
+### References
