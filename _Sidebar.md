@@ -4,3 +4,4 @@
 4. [UI](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/wiki/UI)
 5. [Audio](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/wiki/Audio)
 6. [Art](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/wiki/Art)
+7. [References](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/wiki/References)
