@@ -201,3 +201,21 @@
 * Characters: http://fightingzone.freehostia.com/personajes/7
 
 ## Images:
+* Nakoruru: http://www.pentomedia.com/wp-uasers.php?getimage=aHR0cHM6Ly9zLW1lZGlhLWNhY2hlLWFrMC5waW5pbWcuY29tLzczNngvNDkvYjEvN2EvNDliMTdhYWI0N2I0NTNkODRiODgzYjgyNDZhMTFlMjguanBn
+* Haohmaru: https://i.pinimg.com/736x/da/d3/c2/dad3c228a5f1fe4c3d0c89b67757e76d.jpg
+* Genan: https://vignette.wikia.nocookie.net/snk/images/3/3c/Genan-sstenka.png/revision/latest?cb=20080704190023
+* Galford: https://i.pinimg.com/originals/6a/72/4a/6a724a48e3c3b2fdb4770b876d98de80.jpg
+* Ukyo: https://i.pinimg.com/originals/97/57/d8/9757d83f52fbb6865f9c865b25875217.jpg
+* Charlotte: http://www.fightersgeneration.com/nz3/character/ss6/charlotte-samurai-shodown-6-tenka-artwork.jpg
+* Kyoshiro Senryo: https://i.pinimg.com/originals/70/c3/d6/70c3d633e7938d8459950267309d6710.jpg
+* Tam Tam: https://i.pinimg.com/originals/45/cd/52/45cd52448f4ea0215c226173eab42182.jpg
+* Hanzo: https://i.pinimg.com/originals/05/19/bb/0519bb3441d738d3c2a3a133a63eb8e1.jpg
+* Wan-Fu: https://i.pinimg.com/originals/5f/04/40/5f0440384e643c5819426e26d6157b15.jpg
+* Jubei: https://i.pinimg.com/originals/89/1c/b5/891cb575e5878dc1e5b347b54e8f8473.jpg
+* Game manual: https://www.arcade-museum.com/images/118/1181242157309.jpg
+* Promotional art and posters: https://http2.mlstatic.com/poster-exclusivo-game-samurai-shodown-neo-geo-30x42cm-D_NQ_NP_21246-MLB20207271220_122014-F.jpg
+* Promotional art and covers 2: https://upload.wikimedia.org/wikipedia/en/thumb/7/70/Samurai_Shodown_cover.jpg/220px-Samurai_Shodown_cover.jpg
+* Samurai Shodown graphic novel: https://images-na.ssl-images-amazon.com/images/I/51WK7EWFZNL._SX320_BO1,204,203,200_.jpg
+* samurai shodown graphic novel 2: https://geekforcenetwork.files.wordpress.com/2013/11/samuraishodown3.jpg
+* SS 1994 movie: https://images-na.ssl-images-amazon.com/images/I/61EWAF2G11L._SY445_.jpg
+* SS 1994 movie 2: http://www.hardcoregaming101.net/wp-content/uploads/2018/12/animess1-05.jpg
