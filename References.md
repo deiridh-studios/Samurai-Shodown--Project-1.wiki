@@ -164,6 +164,57 @@
 * SS guide: http://emufanaticblog.blogspot.com/2016/08/esta-guia-corresponde-al-samurai.html
 
 ## Images:
+* Character Selection: https://66.media.tumblr.com/b30529168f5d6df5dcc1c714cd2880b2/tumblr_inline_mrops8IBXz1qz4rgp.jpg
+* Haohmaru 1: https://vignette.wikia.nocookie.net/snk/images/a/ac/Haohmaru_SS_Sen.jpg/revision/latest/scale-to-width-down/230?cb=20170112212104&path-prefix=es
+* Haohmaru 2: https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/85f50e89990ff1617fc7c54f1af9a657b0cdc536/Personajes/haomaru.PNG?raw=true
+* Nakoruru 1: https://vignette.wikia.nocookie.net/snk/images/0/05/Nakoruru-KOF_XIV.jpg/revision/latest/scale-to-width-down/230?cb=20170112222038&path-prefix=es
+* Nakoruru 2: https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/85f50e89990ff1617fc7c54f1af9a657b0cdc536/Personajes/nakoruru.PNG?raw=true
+* Ukyo 1: https://vignette.wikia.nocookie.net/snk/images/c/cc/Ukyo-sen.jpg/revision/latest/scale-to-width-down/230?cb=20170118221640&path-prefix=es
+* Ukyo 2: https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/85f50e89990ff1617fc7c54f1af9a657b0cdc536/Personajes/ukyo.PNG?raw=true
+* Wan-Fu 1: https://vignette.wikia.nocookie.net/snk/images/b/ba/Wanfu-sen.jpg/revision/latest/scale-to-width-down/230?cb=20170920075046&path-prefix=es
+* Wan-Fu 2: https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/85f50e89990ff1617fc7c54f1af9a657b0cdc536/Personajes/wan%20fu.PNG?raw=true
+* Tam Tam 1: https://vignette.wikia.nocookie.net/snk/images/2/26/Tamtam-samurai-shodown-6-tenka-artwork.jpg/revision/latest/scale-to-width-down/230?cb=20170920085134&path-prefix=es
+* Tam Tam 2: https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/85f50e89990ff1617fc7c54f1af9a657b0cdc536/Personajes/tamtam.PNG?raw=true
+* Charlotte 1: https://vignette.wikia.nocookie.net/snk/images/a/a5/Charlotte-sen.jpg/revision/latest/scale-to-width-down/230?cb=20170129010228&path-prefix=es
+* Charlotte 2: https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/85f50e89990ff1617fc7c54f1af9a657b0cdc536/Personajes/Captura.PNG?raw=true
+* Galford 1: https://vignette.wikia.nocookie.net/snk/images/0/0f/Galford-sen.jpg/revision/latest/scale-to-width-down/230?cb=20170817230607&path-prefix=es
+* Galford 2: https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/85f50e89990ff1617fc7c54f1af9a657b0cdc536/Personajes/galford.PNG?raw=true
+* Kyoshiro 1: https://vignette.wikia.nocookie.net/snk/images/f/f0/Kyoshiro-sen.jpg/revision/latest/scale-to-width-down/230?cb=20170527231158&path-prefix=es
+* Kyoshiro 2: https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/85f50e89990ff1617fc7c54f1af9a657b0cdc536/Personajes/kyoshiro.PNG?raw=true
+* Earthquake 1: https://vignette.wikia.nocookie.net/snk/images/1/17/Svc-earthquake.jpg/revision/latest/scale-to-width-down/230?cb=20170806231025&path-prefix=es
+* Earthquake 2: https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/85f50e89990ff1617fc7c54f1af9a657b0cdc536/Personajes/earth.PNG?raw=true
+* Hanzo 1: https://vignette.wikia.nocookie.net/snk/images/5/56/Hanzo-sen.jpg/revision/latest/scale-to-width-down/230?cb=20170820114119&path-prefix=es
+* Hanzo 2: https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/85f50e89990ff1617fc7c54f1af9a657b0cdc536/Personajes/hanzo.PNG?raw=true
+* Jubei 1: https://vignette.wikia.nocookie.net/snk/images/9/97/Jubei_SS_Sen.jpg/revision/latest/scale-to-width-down/230?cb=20170114211510&path-prefix=es
+* Jubei 2: https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/85f50e89990ff1617fc7c54f1af9a657b0cdc536/Personajes/jubei.PNG?raw=true
+* Genan 1: https://vignette.wikia.nocookie.net/snk/images/3/3c/Genan-sstenka.png/revision/latest/scale-to-width-down/230?cb=20170815062601&path-prefix=es
+* Genan 2: https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/85f50e89990ff1617fc7c54f1af9a657b0cdc536/Personajes/genan.PNG?raw=true
+* Amakusa: https://vignette.wikia.nocookie.net/snk/images/2/28/Amakusa-btenka.png/revision/latest/scale-to-width-down/230?cb=20170813182058&path-prefix=es
+* Kuroko: https://vignette.wikia.nocookie.net/snk/images/8/86/Kuroko-samurai-shodown-6-tenka-artwork.jpg/revision/latest/scale-to-width-down/230?cb=20170518201340&path-prefix=es
+* Hikyaku: https://vignette.wikia.nocookie.net/snk/images/1/11/Hikyaku.jpg/revision/latest?cb=20170819002920&path-prefix=es
+* Neo Geo control: https://upload.wikimedia.org/wikipedia/commons/c/ca/Neo-Geo-CD-Controller-FL.jpg
+* Dash and charge: https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Controls/dash.PNG?raw=true
+* Controls key: https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Controls/basic%20attacks.PNG?raw=true
+* Methods of mayhem: https://raw.githubusercontent.com/deiridh-studios/Samurai-Shodown--Project-1/master/Controls/Captura.PNG
+* Haohmaru gif: http://www.arcade-fighter.com/images/samurai-shodown-gifs/ss-haohmaru.gif
+* Nakoruru gif: http://www.arcade-fighter.com/images/samurai-shodown-gifs/ss-nakoruru.gif
+* Ukyo gif: http://www.arcade-fighter.com/images/samurai-shodown-gifs/ss-ukyo.gif
+* Wan-Fu gif: http://www.arcade-fighter.com/images/samurai-shodown-gifs/ss-wan-fu.gif
+* Tam Tam gif: http://www.arcade-fighter.com/images/samurai-shodown-gifs/ss-tam-tam.gif
+* Charlotte gif: http://www.arcade-fighter.com/images/samurai-shodown-gifs/ss-charlotte.gif
+* Galford gif: http://www.arcade-fighter.com/images/samurai-shodown-gifs/ss-galford.gif
+* Kyoshiro gif: http://www.arcade-fighter.com/images/samurai-shodown-gifs/ss-kyoshiro.gif)
+* Earthquake gif: http://www.arcade-fighter.com/images/samurai-shodown-gifs/ss-earthquake.gif
+* Hanzo gif: http://www.arcade-fighter.com/images/samurai-shodown-gifs/ss-hanzo.gif
+* Jubei gif: http://www.arcade-fighter.com/images/samurai-shodown-gifs/ss-jubei.gif
+* Genan gif: http://www.arcade-fighter.com/images/samurai-shodown-gifs/ss-genan.gif
+* Locking swords: https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Controls/locking%20swords.PNG?raw=true
+* Losing your weapon: https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Controls/the%20no%20pain.PNG?raw=true
+* No pain, no pain: https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Controls/no%20pain.PNG?raw=true
+* Rage gauge: https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Level%20design/rage%20cause.PNG?raw=true
+* Bonus: https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Level%20design/bonus.PNG?raw=true
+* Continue playing: https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Level%20design/continue.PNG?raw=true
+* Items: https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Level%20design/items.PNG?raw=true
 
 ***
 
