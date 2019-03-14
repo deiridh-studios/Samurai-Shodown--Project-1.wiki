@@ -64,7 +64,7 @@ _Level select_
 
 _Light attack with weapon in the tutorial_
 
-![](https://raw.githubusercontent.com/deiridh-studios/Samurai-Shodown--Project-1/master/Wiki%20files/UI/Workflow%20of%20menus/attack1.PNG)
+![](https://raw.githubusercontent.com/deiridh-studios/Samurai-Shodown--Project-1/master/Wiki%20files/UI/Workflow%20of%20menus/attack2.PNG)
 
 _Medium attack with weapon in the tutorial_
 
