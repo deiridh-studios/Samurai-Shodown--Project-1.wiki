@@ -58,6 +58,19 @@
 * [Bonus Complete](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Audio/Stages%20FX/Samurai%20Shodown%20-%20Bonus%20Complete.wav/)
 * [Training Dummy Cut 01](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Audio/Stages%20FX/Samurai%20Shodown%20-%20Training%20Dummy%20Cut%2001.wav/)
 * [Training Dummy Cut 02](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Audio/Stages%20FX/Samurai%20Shodown%20-%20Training%20Dummy%20Cut%2002.wav/)
+* [Training Dummy Show](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Audio/Stages%20FX/Samurai%20Shodown%20-%20Training%20Dummy%20Show.wav/)
+* [Training Dummy End](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Audio/Stages%20FX/Samurai%20Shodown%20-%20Training%20Dummy%20End.wav/)
+* [Charlotte Stage - Chandelier Breaks](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Audio/Stages%20FX/Samurai%20Shodown%20-%20Charlotte%20Stage%20-%20Chandelier%20Breaks.wav/)
+* [Charlotte Stage - Chandelier Falls](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Audio/Stages%20FX/Samurai%20Shodown%20-%20Charlotte%20Stage%20-%20Chandelier%20Falls.wav/)
+* [Charlotte Stage - Pilar Breaks](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Audio/Stages%20FX/Samurai%20Shodown%20-%20Charlotte%20Stage%20-%20Pilar%20Breaks.wav/)
+* [Charlotte Stage - Pilar Falls](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Audio/Stages%20FX/Samurai%20Shodown%20-%20Charlotte%20Stage%20-%20Pilar%20Falls.wav/)
+* [Gen An Stage & Galford Stage - Bonfire Breaks & Barrel](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Audio/Stages%20FX/Samurai%20Shodown%20-%20Gen%20An%20Stage%20%26%20Galford%20Stage%20-%20Bonfire%20Breaks%20%26%20Barrel%20Breaks.wav/)
+* [Gen An Stage & Galford Stage - Bonfire Falls & Barrel Falls](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Audio/Stages%20FX/Samurai%20Shodown%20-%20Gen%20An%20Stage%20%26%20Galford%20Stage%20-%20Bonfire%20Falls%20%26%20Barrel%20Falls.wav/)
+* [Haohmaru Stage - Waves](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Audio/Stages%20FX/Samurai%20Shodown%20-%20Haohmaru%20Stage%20-%20Waves.wav/)
+* [Jubei Stage - Bamboo Cut](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Audio/Stages%20FX/Samurai%20Shodown%20-%20Jubei%20Stage%20-%20Bamboo%20Cut.wav/)
+* [Jubei Stage - Bamboo Falls](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Audio/Stages%20FX/Samurai%20Shodown%20-%20Jubei%20Stage%20-%20Bamboo%20Falls.wav/)
+* [Tam Tam Stage - Totem Breaks](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Audio/Stages%20FX/Samurai%20Shodown%20-%20Tam%20Tam%20Stage%20-%20Totem%20Breaks.wav/)
+* [Tam Tam Stage - Totem Falls](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Audio/Stages%20FX/Samurai%20Shodown%20-%20Tam%20Tam%20Stage%20-%20Totem%20Falls.wav/)
 
 ***
 # History:
