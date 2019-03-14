@@ -178,3 +178,11 @@ Check the [stage](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/
 There’s a little difference on the stage in Kyoshiro’s ending, the only difference is that four monks playing a typical Japanese instrument, the shamisen, two monks on each side with green clothes and with animations playing the instruments.
 
 Check the [stage](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Art/Stages/AmakusaStage(kyoshiro%20ending).png)
+
+# Sprites
+### How did we do it?
+### Stage sprites
+### Characaters sprites
+### UI sprites
+###Intro gameplay sprites
+###FX sprites
