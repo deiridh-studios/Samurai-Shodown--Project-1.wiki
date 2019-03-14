@@ -58,7 +58,7 @@ _SNK Heroines: Tag Team Frenzy._
 
 Finally when she beats Amakusa, she can return to her land knowing that the nature and the world is safe once more. 
 
-Nakoruru is gentle and peaceful and most of times she seems shy. She is also calm and maternal, cause she used to take car of her sister. She use to protect the weak and innocent, but sometimes she desire to be a normal girl showing selfish feelings that take away friends and family.
+Nakoruru is gentle and peaceful and most of times she seems shy. She is also calm and maternal, because she used to take care of her sister. She uses to protect the weak and innocent, but sometimes she desires to be a normal girl showing selfish feelings that take away friends and family.
 
 ### **Ingame dialog:**
 **(CPU) Before Battle**
@@ -68,13 +68,13 @@ Nakoruru is gentle and peaceful and most of times she seems shy. She is also cal
 * Scourge to the Ainu, prepare to die.
 
 **(CPU) Before Mirror Match**
-* If you're going to copy me,be prettier about it.
+* If you're going to copy me, be prettier about it.
 
 **Final Quote**
 * Who ever defiless the body, nature shall feel my wrath.
 
 **Win Quote**
-* Against my Hokkaido Hurricane attack,you didn't have a chance.
+* Against my Hokkaido Hurricane attack, you didn't have a chance.
 
 **Win Quote (Fatal Finish)**
 Da* ring to strike a lady. Think it over in traction.
@@ -93,7 +93,7 @@ Da* ring to strike a lady. Think it over in traction.
 ![](https://vignette.wikia.nocookie.net/snk/images/c/cc/Ukyo-sen.jpg/revision/latest/scale-to-width-down/230?cb=20170118221640&path-prefix=es)![](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/85f50e89990ff1617fc7c54f1af9a657b0cdc536/Personajes/ukyo.PNG?raw=true)
 _Samurai Shodown Sen._
 
-He is a full representation of a romantic knight, sometimes he writes haiku before and after a battle to avoid the the chaos of it.
+He is a full representation of a romantic knight, sometimes he writes haiku before and after a battle to avoid the chaos of it.
 
 ### **Ingame dialog:**
 **(CPU) Before Battle**
@@ -103,7 +103,7 @@ He is a full representation of a romantic knight, sometimes he writes haiku befo
 * Clear your thoughts and maybe you will win. Not!
 
 **(CPU) Before Mirror Match**
-* Hey! That's my face. You're meat, beanhead.
+* Hey! That's my face. You're meat, behead.
 
 **Final Quote**
 * Life is a stewed peach in a lot of syrup... Ukyo.
@@ -127,7 +127,7 @@ He is a full representation of a romantic knight, sometimes he writes haiku befo
 ![](https://vignette.wikia.nocookie.net/snk/images/b/ba/Wanfu-sen.jpg/revision/latest/scale-to-width-down/230?cb=20170920075046&path-prefix=es)![](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/85f50e89990ff1617fc7c54f1af9a657b0cdc536/Personajes/wan%20fu.PNG?raw=true)
 _Samurai Shodown Sen._
 
-Wan-Fu is a man that follows tha action and wrath, he is impacient and reckless but in the end he is a good man. He is an ancient warrio who only sees respect in the courage of the battle.
+Wan-Fu is a man that follows that action and wrath, he is impatient and reckless but in the end he is a good man. He is an ancient warrior who only sees respect in the courage of the battle.
 
 ### **Ingame dialog:**
 **(CPU) Before Battle**
@@ -143,7 +143,7 @@ Wan-Fu is a man that follows tha action and wrath, he is impacient and reckless 
 * I'm more than you expect. Pal! And it's not just the weight.
 
 **Win Quote**
-Thi* nk of the glory. Cut me down and live forever in legend.
+Think of the glory. Cut me down and live forever in legend.
 
 **Win Quote (Fatal Finish)**
 * I thought I was dead. But I think I'm Cleopatra, too.
@@ -157,12 +157,12 @@ Thi* nk of the glory. Cut me down and live forever in legend.
 
 
 
-•	**Tam Tam, the incan avenger:** he is the best warrior of his tribe called  Green Hell, the ancient ones in the tribe figured out that their magic stone “Palenke Stone” is missing and because of that the tribe is in agony to survive due the lack of the magic rock. So this warrior decides to recover the stone. This is the magic stone that Amakusa uses to create more demon power, Tam Tam must beat all the warriors in Japan and finally confront Amakusa. He end up killing Amakusa and getting back the Palenke Stone to his tribe.
+•	**Tam Tam, the Incan avenger:** he is the best warrior of his tribe called  Green Hell, the ancient ones in the tribe figured out that their magic stone “Palenke Stone” is missing and because of that the tribe is in agony to survive due the lack of the magic rock. So this warrior decides to recover the stone. This is the magic stone that Amakusa uses to create more demon power, Tam Tam must beat all the warriors in Japan and finally confront Amakusa. He end up killing Amakusa and getting back the Palenke Stone to his tribe.
 
 ![](https://vignette.wikia.nocookie.net/snk/images/2/26/Tamtam-samurai-shodown-6-tenka-artwork.jpg/revision/latest/scale-to-width-down/230?cb=20170920085134&path-prefix=es)![](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/85f50e89990ff1617fc7c54f1af9a657b0cdc536/Personajes/tamtam.PNG?raw=true)
 _Samurai Shodown VI._
 
-Tam Tam is the best and most brave warrior of his tribe and he truly loves his people and home. He follows his father's steps to make him proud. He enjoys peacee and tries to be alwas with his sister. He believes in his gods and try to make them happy.
+Tam Tam is the best and most brave warrior of his tribe and he truly loves his people and home. He follows his father's steps to make him proud. He enjoys peace and tries to be always with his sister. He believes in his gods and try to make them happy.
 
 ### **Ingame dialog:**
 **(CPU) Before Battle**
@@ -234,7 +234,7 @@ This lyncher was the son of a righteous sheriff who fought the against bandits a
 ![Samurai Shodown Sen](https://vignette.wikia.nocookie.net/snk/images/0/0f/Galford-sen.jpg/revision/latest/scale-to-width-down/230?cb=20170817230607&path-prefix=es)![](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/85f50e89990ff1617fc7c54f1af9a657b0cdc536/Personajes/galford.PNG?raw=true)
 _Samurai Shodown Sen._
 
-Unlike his srious face in battle Galford is a happy an optimistic person. The most cheerful ninja in the game. He follows a lot of american stereotypes in appearance, talk and personality. He has feelings for Nakoruru, but she seems to not like him that way.
+Unlike his serious face in battle Galford is a happy an optimistic person. He's the most cheerful ninja in the game. He follows a lot of American stereotypes in appearance, talk and personality. He has feelings for Nakoruru, but she seems to not like him that way.
 
 ### **Ingame dialog:**
 **(CPU) Before Battle**
@@ -269,7 +269,7 @@ Unlike his srious face in battle Galford is a happy an optimistic person. The mo
 ![Samurai Shodown Sen](https://vignette.wikia.nocookie.net/snk/images/f/f0/Kyoshiro-sen.jpg/revision/latest/scale-to-width-down/230?cb=20170527231158&path-prefix=es)![](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/85f50e89990ff1617fc7c54f1af9a657b0cdc536/Personajes/kyoshiro.PNG?raw=true)
 _Samurai Shodown Sen._
 
-Kyoshiro is an historical example of the rebel artist of his age. He looks for new ways of dance and is bored abut the usual structure and looks forwards for the change and accepting the occidental ideals much more before that the people of his age. Kyoshiro is known by his daring charism.
+Kyoshiro is an historical example of the rebel artist of his age. He looks for new ways of dance and is bored about the usual structure and looks forwards for the change and accepting the occidental ideals much more before that the people of his age. Kyoshiro is known by his daring charisma.
 
 ### **Ingame dialog:**
 **(CPU) Before Battle**
@@ -299,7 +299,7 @@ Kyoshiro is an historical example of the rebel artist of his age. He looks for n
 
 
 
-•	**Earthquake, the texan ninja anachronism:** this big boy is a Texan who learns ninjutsu from the same trainer of Galford, but he leaves early because of his bad behaviour and rivalry with Galford. He is an enormous man who knows how to fight and that’s what makes him fast and difficult to defeat. Earthquake uses this in his favour and became a bandit, when he becomes aware about what Amakusa is doing he takes advantage of that to steal big treasures from Japan. In the final battle Earthquake beats Amakusa and command his band to take all the treasures from the palace.
+•	**Earthquake, the Texan ninja anachronism:** this big boy is a Texan who learns ninjutsu from the same trainer of Galford, but he leaves early because of his bad behaviour and rivalry with Galford. He is an enormous man who knows how to fight and that’s what makes him fast and difficult to defeat. Earthquake uses this in his favour and became a bandit, when he becomes aware about what Amakusa is doing he takes advantage of that to steal big treasures from Japan. In the final battle Earthquake beats Amakusa and command his band to take all the treasures from the palace.
 
 ![SNK vs Capcom: SVC Chaos](https://vignette.wikia.nocookie.net/snk/images/1/17/Svc-earthquake.jpg/revision/latest/scale-to-width-down/230?cb=20170806231025&path-prefix=es)![](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/85f50e89990ff1617fc7c54f1af9a657b0cdc536/Personajes/earth.PNG?raw=true)
 _SNK vs Capcom: SVC Chaos._
@@ -314,7 +314,7 @@ Earthquake does not respect anybody but himself and some of his supporters. He f
 * I'll clean my teeth with you.
 
 **(CPU) Before Mirror Match**
-* Oooh. You have a lot of meat on you.Bon appetite
+* Oooh. You have a lot of meat on you. Bon appetite
 
 **Final Quote**
 * What? Over so soon? Hmmph! Not even a full serving.
@@ -339,7 +339,7 @@ Earthquake does not respect anybody but himself and some of his supporters. He f
 ![Samurai Shodown Sen](https://vignette.wikia.nocookie.net/snk/images/5/56/Hanzo-sen.jpg/revision/latest/scale-to-width-down/230?cb=20170820114119&path-prefix=es)![](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/85f50e89990ff1617fc7c54f1af9a657b0cdc536/Personajes/hanzo.PNG?raw=true)
 _Samurai Shodown Sen._
 
-Hanzo is a serious and amenable man. Usually is seen laughing at his enemys and looking for the best warrior to challenge him.
+Hanzo is a serious and amenable man. Usually is seen laughing at his enemies and looking for the best warrior to challenge him.
 
 ### **Ingame dialog:**
 **(CPU) Before Battle**
@@ -364,7 +364,7 @@ Hanzo is a serious and amenable man. Usually is seen laughing at his enemys and 
 * Poor fool. You don't yet realize...you're dead.
 
 **Win Quote vs. Hanzo**
-* It's your pick! Heaven.Hell. But Bermuda is impossible!!
+* It's your pick! Heaven. Hell. But Bermuda is impossible!!
   
 
 
@@ -374,7 +374,7 @@ Hanzo is a serious and amenable man. Usually is seen laughing at his enemys and 
 ![Samurai Shodown Sen](https://vignette.wikia.nocookie.net/snk/images/9/97/Jubei_SS_Sen.jpg/revision/latest/scale-to-width-down/230?cb=20170114211510&path-prefix=es)![](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/85f50e89990ff1617fc7c54f1af9a657b0cdc536/Personajes/jubei.PNG?raw=true)
 _Samurai Shodown Sen._
 
-Rude and experimented warrior who's loyal to his shogunato from Tokugawa as a ronin. He enjoys seeing the potential of younger warriors and encourage them to be better than him some day. Unlike his friend Hanzo, Jubei is more happy and unworried out of the battle, he also enjoys peace and a good guffaw.
+He's a rude and experimented warrior who's loyal to his shogunato from Tokugawa as a ronin. He enjoys seeing the potential of younger warriors and encourage them to be better than him some day. Unlike his friend Hanzo, Jubei is more happy and unworried out of the battle, he also enjoys peace and a good guffaw.
 
 ### **Ingame dialog:**
 **(CPU) Before Battle**
@@ -444,11 +444,11 @@ Genan is the typical confident but clumsy character in a saga, he declares himse
 ![Samurai Shodown VI](https://vignette.wikia.nocookie.net/snk/images/2/28/Amakusa-btenka.png/revision/latest/scale-to-width-down/230?cb=20170813182058&path-prefix=es)
 _Samurai Shodown VI._
 
-Amakusa is a crazy and vengeful spirit. With Ambrosia's power is a weapon of destruction. When is free from Ambrosia's spell he returns to a kind and merciful soul. Amakusa is a narcisist and thats the reason that he traded with Ambrosia.
+Amakusa is a crazy and vengeful spirit. With Ambrosia's power is a weapon of destruction. When is free from Ambrosia's spell he returns to a kind and merciful soul. Amakusa is a narcissist and that's the reason that he traded with Ambrosia.
 
 ### **Ingame dialog:**
 **(CPU) Before Battle**
-* My powar will bring you to your god. Abayo.
+* My power will bring you to your god. Abayo.
 
 **Cinema 1**
 * I awake from 100 years of sleep to kick some butt!
@@ -480,7 +480,7 @@ Amakusa is a crazy and vengeful spirit. With Ambrosia's power is a weapon of des
 
 
 
-•	**Kuroko:** this character is a mystery compared with all the others. We don’t know where is he from. He was forced to judge the battles between the warriors as a servant of Amakusa because his brothers where captured by the villain. When Amakusa is defeated he finally reunites with his family.
+•	**Kuroko:** this character is a mystery compared with all the others. We don’t know where he is from. He was forced to judge the battles between the warriors as a servant of Amakusa because his brothers where captured by the villain. When Amakusa is defeated he finally reunites with his family.
 
 ![Samurai Shodown VI](https://vignette.wikia.nocookie.net/snk/images/8/86/Kuroko-samurai-shodown-6-tenka-artwork.jpg/revision/latest/scale-to-width-down/230?cb=20170518201340&path-prefix=es)
 _Samurai Shodown VI._
@@ -504,13 +504,13 @@ To make one of the first we will use the control lever or joystick, you can cont
 
 ![](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Controls/dash.PNG?raw=true)
 
-Then, when we talk about the fihting movements we have two types of them:
+Then, when we talk about the fighting movements we have two types of them:
 * Slash(or hit when you are unarmed): you can use a weak attack with your weapon if you push A, a strong attack pushing B or a much powerful attack with your weapon if you press the two buttons at the same time.
-* Kick: the kick attack will not hurt the enemy as much as a weapon attack but maybe you will want to use it if you are unarmed or your adversary is out of range for your weapon. Like the slash attack you can spot differents intensities in your kicka, uing C you make a weak attack, with D you can add a some intensity into your kick and finally if you want to throw a powerful attack you can use twice at the same time.
+* Kick: the kick attack will not hurt the enemy as much as a weapon attack but maybe you will want to use it if you are unarmed or your adversary is out of range for your weapon. Like the slash attack you can spot differents intensities in your kick, using C you make a weak attack, with D you can add a some intensity into your kick and finally if you want to throw a powerful attack you can use twice at the same time.
 
 ![](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Controls/basic%20attacks.PNG?raw=true)
 
-Every playable character has his own combos or supermovements called "METHODS OF MAYHEM", you can see all of them in the following list:
+Every playable character has his own combos or super movements called "METHODS OF MAYHEM", you can see all of them in the following list:
 
 ![](https://raw.githubusercontent.com/deiridh-studios/Samurai-Shodown--Project-1/master/Controls/Captura.PNG)
 
@@ -642,7 +642,7 @@ Every playable character has his own combos or supermovements called "METHODS OF
 # Level design:
 ## Difficulty:
 **Game level setting:**
-Before you start your gore adventure you will have to set the strenght of the computer player. You can pick one of four levels:
+Before you start your gore adventure you will have to set the strength of the computer player. You can pick one of four levels:
 * Easy mode: this level will help you master the fundamental movements. It is the simplest level.
 * Normal level: Average difficulty. Good to see your abilities in real battle.
 * Hard level: the most difficult level. You will have to give the best of you and your experience will be necessary. It's time for the big leagues.
@@ -656,21 +656,21 @@ Each match consists of two duels. The first player to win the two duels will pro
 * If a victor is still unchosen after three rounds, a fourth round will be conducted. The result of this battle will determine the winner.
 
 **The Way of the Sword:**
-To become a master in the battles of Samurai Shodown you must control "THE WAY OF THE SWORD". The worth of these movements will depend in your speed to make it considerig that these movements are a directly competition with your adversary, the fastest will be the winner. The first one you must known is called "LOCKING SWORDS" and it will happen when both of you hit your weapons simultaneously, when that occurs you will want to push that A button repeatedly as if your life depends on it because if you lose the locking you will be disarmed and at the adversary's mercy. If you lose your weapon you will be unarmed until you go and get back your weapon from the ground using any attack with A, B or twice at the same time and you will have to use the fists until this happens. But if you lose your sword don't worry, not everything is lost, you can use the "NO PAIN, NO PAIN" movement rushing an attack directly in the chest of your enemy at the same time he makes a slash to you, that way you will stop the weapon of your enemy and make a strong grip that will send your enemy to the ground. Be careful, if you useyour sword too much in a round it will lose durability and will be less harmful, will be easier to catch by the adversary and use a "NO PAIN, NO PAIN" sprint too.
+To become a master in the battles of Samurai Shodown you must control "THE WAY OF THE SWORD". The worth of these movements will depend in your speed to make it considering that these movements are a directly competition with your adversary, the fastest will be the winner. The first one you must know is called "LOCKING SWORDS" and it will happen when both of you hit your weapons simultaneously, when that occurs you will want to push that A button repeatedly as if your life depends on it because if you lose the locking you will be disarmed and at the adversary's mercy. If you lose your weapon you will be unarmed until you go and get back your weapon from the ground using any attack with A, B or twice at the same time and you will have to use the fists until this happens. But if you lose your sword don't worry, not everything is lost, you can use the "NO PAIN, NO PAIN" movement rushing an attack directly in the chest of your enemy at the same time he makes a slash to you, that way you will stop the weapon of your enemy and make a strong grip that will send your enemy to the ground. Be careful, if you use your sword too much in a round it will lose durability and will be less harmful, will be easier to catch by the adversary and use a "NO PAIN, NO PAIN" sprint too.
 
 ![](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Controls/locking%20swords.PNG?raw=true)![](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Controls/the%20no%20pain.PNG?raw=true)![](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Controls/no%20pain.PNG?raw=true)
 
 **The Rage Gauge:**
-When you recieve a blow the POW bar will increment, this bar will indicate the level of your Rage gauge, when it begin to flash your character will anger reaching the full power. At this moments your attacks and "METHODS OF MAYHEM" will be their deadliest. On the other hand, during this time you will be so vulnerable so if your character is attacked, the damage he recieves will be proportionally larger too.
-* The Rage gauge wille rise differently in each character and this will continue for a limited time in the subsequent round.
+When you receive a blow the POW bar will increment, this bar will indicate the level of your Rage gauge, when it begin to flash your character will anger reaching the full power. At this moments your attacks and "METHODS OF MAYHEM" will be their deadliest. On the other hand, during this time you will be so vulnerable so if your character is attacked, the damage he receives will be proportionally larger too.
+* The Rage gauge will rise differently in each character and this will continue for a limited time in the subsequent round.
 
 ![](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Level%20design/rage%20cause.PNG?raw=true)
 ### Bonus Stages:
-After some battles its possible that a Bonus Stage appears, in them various straw dummies will be appearing and you will have to cut and destroy them with your weapon. They will be indicated with the arrow cursor. You'll have to be in a careful position to plan your slices to the closest fraction of a second to cut these dummies and rank up the game points.
+After some battles it's possible that a Bonus Stage appears, in them various straw dummies will be appearing and you will have to cut and destroy them with your weapon. They will be indicated with the arrow cursor. You'll have to be in a careful position to plan your slices to the closest fraction of a second to cut these dummies and rank up the game points.
 ### Round Bonuses:
 At the end of the match you will see all points made in that battle. There are some bonus points depending on the amount of: time, life and attack power of your character remaining after each battle.
 * POWER: the more power remaining, the more points you will receive.
-* TIME: bonus pints are determinated by the remaining time multiplied by 100.
+* TIME: bonus pints are determinate by the remaining time multiplied by 100.
 * ATTACK POWER: number of times attacked/number of attacks.
 
 All money dropped by the enemy after being defeated in a duel or dropped by Hikyaku will be added too as a bonus if you pick it.
