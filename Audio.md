@@ -124,7 +124,7 @@
 * [BOMB](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Audio/Characters%20Sounds/Common/Samurai%20Shodown%20-%20BOMB.wav/)
 * [Coin - 01](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Audio/Characters%20Sounds/Common/Samurai%20Shodown%20-%20COIN%20-%2001.wav/)
 * [Coin - 02](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Audio/Characters%20Sounds/Common/Samurai%20Shodown%20-%20COIN%20-%2002.wav/)
-* [Coin - 03](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Audio/Characters%20Sounds/Common/Samurai%20Shodown%20-%20COIN%20-%2003.wavv/)
+* [Coin - 03](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Audio/Characters%20Sounds/Common/Samurai%20Shodown%20-%20COIN%20-%2003.wav/)
 * [Drop Swords - 01](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Audio/Characters%20Sounds/Common/Samurai%20Shodown%20-%20DROP%20SWORDS%2001.wav/)
 * [Drop Swords - 02](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Audio/Characters%20Sounds/Common/Samurai%20Shodown%20-%20DROP%20SWORDS%2002.wav/)
 * [Draw Swords](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Audio/Characters%20Sounds/Common/Samurai%20Shodown%20-%20Draw%20Swords.wav/)
