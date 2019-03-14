@@ -15,7 +15,7 @@ The only character with a different style is Charlotte, who is from Paris and it
 The artist responsible for the characters designs and illustrations is Shiroi Eiji. The artist  illustrations feature traditional Japanese calligraphy, based on the texts of the 18th century japan.
 
 # Concept art
-### Nako Ruru
+### Nakoruru
 ![](http://www.pentomedia.com/wp-uasers.php?getimage=aHR0cHM6Ly9zLW1lZGlhLWNhY2hlLWFrMC5waW5pbWcuY29tLzczNngvNDkvYjEvN2EvNDliMTdhYWI0N2I0NTNkODRiODgzYjgyNDZhMTFlMjguanBn)
 ### Haohmaru
 ![](https://i.pinimg.com/736x/da/d3/c2/dad3c228a5f1fe4c3d0c89b67757e76d.jpg)
