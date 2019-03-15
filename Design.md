@@ -487,6 +487,18 @@ Amakusa is a crazy and vengeful spirit. With Ambrosia's power is a weapon of des
 **Cinema 6**
 * Come on, come on! I promise to kill you quickly.
 
+**Cinema 7**
+* Come, let me cure you of the disease called life.
+
+**Cinema 8**
+My power will bring you to your god.  Abayo! 
+
+**Cinema 9**
+* My religion says all men are equal.  Peasant!
+
+**Cinema 10**
+* Kneel before me and be saved.  Not!  Die, fool.  Hahahaha!
+
 **Win Quote**
 * Why not accept your end? This battle bores me.
 
