@@ -66,7 +66,13 @@ Haomaru enjoys the adrenaline of battle, he trust his abilities with the sword a
 * Was all my work for naught? Or am I too damn good?
 
 **Final scene**
-
+* Haohmaru: You should have practiced more, arrogant fool.
+* Haohmaru: Oshizu.
+* Oshitzu: Haohmaru.
+* Haohmaru: I am a samurai, a rebel guy. We must part.
+* Oshitzu: Haohmaru.
+* Haohmaru: You'll get no favors from me.
+* Fighter: Stop whining and attack.
 
 •	**Nakoruru, the angle-faced eagle handler:** warrior and daughter this girl lives in the nation of Kamui Kotan, in this nation they have an spiritual bond with the earth and nature and to protect it a warrior. When the father of Nakoruru dies when she is fifteen by the hand of a warrior she decides to became the new fighter of Kamui and protector of the nature. She always travels with Mamahaha, her falcon friend who helps her in combat. 
 
@@ -397,7 +403,13 @@ Hanzo is a serious and amenable man. Usually is seen laughing at his enemies and
 * It's your pick! Heaven. Hell. But Bermuda is impossible!!
   
 **Final scene**
-
+* Hanzo: Oh no, my Amakusa.  Stolen from me by death. My son... life means nothing to me now. Poor soul.  I shall follow you to death.
+* Ninja: Wait!
+* Ninja: We need you to teach us your skills.
+* Hanzo: Hmmm.
+* Ninja 2: Do not take this offer lightly.
+* Hanzo: Very well.
+* Ninja: Yeah!
 
 •	**Jubei Yagyu, the emperor's secret servant:** this ronin or samurai is a different interpretation of Yagyū Jūbei Mitsuyoshi. Like Hanzo, friend of him, he is from the clan of ninjas Tokugawa and teach there tha art of the sword. Then he wants to find a worthy enemy and that’s what he fights with the others warriors and finally Amakusa who ends up not being powerful enough. After the battle Hikyaku appears with a note that tells him that there is another mad warrior terrorizing a castle then he leaves the place looking for the defeat of this enemy.
 
@@ -432,7 +444,13 @@ He's a rude and experimented warrior who's loyal to his shogunato from Tokugawa 
 * How sad. I bet you even thought you could win.
 
 **Final scene**
-
+* Jubei: Unh. I thought I had found a worthy opponent.
+* Jubei: You are?
+* Hikyaku: Pardon sire. My sister was abducted by Amakusa.
+* Hikyaku: I brought you this.
+* Hikyaku: A thousand pardons. I know I got in your way before. Please forgive me.
+* Jubei: Rui Shosetsi terrorizes Roshiki Castle.
+* Jubei: My legend begins a new chapter!
 
 •	**Genan Shiranui, the taloned fiend:** Genan belongs to a ninja clan that follows a dark path. He wants to develop his evil side and become more terrifying. For that he travels around Japan looking for warriors to kill, when he kills Amakusa he refuse to go back with the clan and continues traveling around Japan until is killed in a fight by a ninja warrior.
 
@@ -467,7 +485,13 @@ Genan is the typical confident but clumsy character in a saga, he declares himse
 * Your clothes and talons, toad! Ooh, a perfect fit.
 
 **Final scene**
-
+Gen-an: The same path as I, yet not as good.
+Gen-an: Azami!
+Azami: Gen-An!
+Gen-an: You'll get no favors from me.
+Fighter: Stop whining and attack!
+Gen-an: A... Azami
+Black screed: 1858 - Gen-An Shiranui dies
 
 •	**Shiro Tokisada Amakusa:** this character represents the historical man with the same name. In the game Ambrosia uses the body of Shinzo, son of Hanzo, to resuscitate Amakusa. The will of Amakusa is to steal the Palenke Stone and bring with it Ambrosia to the world. The characters avoid that when they defeat him.
 
