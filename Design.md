@@ -71,6 +71,7 @@ Haomaru enjoys the adrenaline of battle, he trust his abilities with the sword a
 •	**Nakoruru, the angle-faced eagle handler:** warrior and daughter this girl lives in the nation of Kamui Kotan, in this nation they have an spiritual bond with the earth and nature and to protect it a warrior. When the father of Nakoruru dies when she is fifteen by the hand of a warrior she decides to became the new fighter of Kamui and protector of the nature. She always travels with Mamahaha, her falcon friend who helps her in combat. 
 
 ![](https://vignette.wikia.nocookie.net/snk/images/0/05/Nakoruru-KOF_XIV.jpg/revision/latest/scale-to-width-down/230?cb=20170112222038&path-prefix=es)![](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/85f50e89990ff1617fc7c54f1af9a657b0cdc536/Personajes/nakoruru.PNG?raw=true)
+
 _SNK Heroines: Tag Team Frenzy._
 
 Finally when she beats Amakusa, she can return to her land knowing that the nature and the world is safe once more. 
@@ -319,6 +320,7 @@ Kyoshiro is an historical example of the rebel artist of his age. He looks for n
 •	**Earthquake, the Texan ninja anachronism:** this big boy is a Texan who learns ninjutsu from the same trainer of Galford, but he leaves early because of his bad behaviour and rivalry with Galford. He is an enormous man who knows how to fight and that’s what makes him fast and difficult to defeat. Earthquake uses this in his favour and became a bandit, when he becomes aware about what Amakusa is doing he takes advantage of that to steal big treasures from Japan. In the final battle Earthquake beats Amakusa and command his band to take all the treasures from the palace.
 
 ![SNK vs Capcom: SVC Chaos](https://vignette.wikia.nocookie.net/snk/images/1/17/Svc-earthquake.jpg/revision/latest/scale-to-width-down/230?cb=20170806231025&path-prefix=es)![](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/85f50e89990ff1617fc7c54f1af9a657b0cdc536/Personajes/earth.PNG?raw=true)
+
 _SNK vs Capcom: SVC Chaos._
 
 Earthquake does not respect anybody but himself and some of his supporters. He follows his greed and love for the material things and luxuries. He is not known to be a clever fighter and usually uses insults versus his adversaries.
