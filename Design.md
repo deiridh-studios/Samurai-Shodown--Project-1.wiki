@@ -110,6 +110,8 @@ Da* ring to strike a lady. Think it over in traction.
 * Strength. Beauty. I am without equal in god's kingdom.
 
 **Final scene**
+* Nakoruru: Thou foul despoiler of nature.  Thou just desserts.
+* Nakoruru: That done, I return to fair Kamui Koran (not too shure on the last word).
 
 
 •	**Ukyo Tachibana, the merciless samurai heart-throe:** this character is the representation of the main rival of the swordsman that Haohmaru represents, making the rivalry between the characters based in a real fact. Ukyo is a swordsman who loves Kei Odagiri, a noble, although he has a good impact in women he just loves Kei and fights for his love to prove him. This warrior is ill with tuberculosis and wants to dedicate his life to protect and court his loved one. When he knows that the Suprem Flower is located in Makai he decides to kill Amakusa and achieve the flower, then give it to Kei.
@@ -145,6 +147,10 @@ He is a full representation of a romantic knight, sometimes he writes haiku befo
 * Even if you imitate me, you still can't get a date!
 
 **Final scene**
+* Ukyo: !
+* Woman: Sir Ukyo!  What a hunk!
+* Kei Odagiri: What?  What are you doing here?
+* Ukyo: To present you with these.
 
 
 •	**Wan-Fu, demon king of the continents:** this character is based on a warrior of the Sanada Ten Braves, a old Japanese group of ninjas. Wan-Fu is a rich character who is from a noble family from China. With his strategies and army he plans to domain all china. When this warrior hears that a group of powerful fighters is going to Japan he decides to go and recruit all of them and for that he fights each one and finally ends up killing Amakusa. Then he decides that no warrior in Japan is powerful enough to be recruited and he ends up going back to his country.
@@ -180,7 +186,13 @@ Think of the glory. Cut me down and live forever in legend.
 * Goodbye, brothers. Forget me not in that eternal sleep.
 
 **Final scene**
-
+* Wan Fu: No worthy adversary was to be found in Japan.
+* Wan Fu: ...no warriors, only sushi.
+* Chinese soldier: Lord Wan Fu! The enemy is attacking and have breached our front!
+* Chinese soldier: Sire! The enemy has reached Jyu-ri and is approaching!
+* Wan Fu: Very well.  I shall enter the fray myself.
+* Wan Fu: Come fools, feel my wrath!
+* Wan Fu: The fight was over.  Few people remember Wan Fu now."
 
 •	**Tam Tam, the Incan avenger:** he is the best warrior of his tribe called  Green Hell, the ancient ones in the tribe figured out that their magic stone “Palenke Stone” is missing and because of that the tribe is in agony to survive due the lack of the magic rock. So this warrior decides to recover the stone. This is the magic stone that Amakusa uses to create more demon power, Tam Tam must beat all the warriors in Japan and finally confront Amakusa. He end up killing Amakusa and getting back the Palenke Stone to his tribe.
 
@@ -215,7 +227,9 @@ Tam Tam is the best and most brave warrior of his tribe and he truly loves his p
 * I salute your noble death. Wook ah wook ah woo woo.
 
 **Final scene**
-
+* Tam Tam: The Pherenx stone!  At last I have recovered it.
+* Tam Tam: Quetzalcoatl, restore light to out land once again.
+* Tam Tam: Oh, well.  Now that things are back to normal, I guess I can get rid of this.
 
 •	**Charlotte Christine Colde, the noble revolutionette:** this character appearance is based in Oscar François de Jarjayes, this is character from the manga Versailles no Bara.
 Charlotte is a French noble who likes to get along with the plebeian. She hears about a number of catastrophes without reason and decides to investigate. She ends up fighting against Amakusa and killing him. Then she gets back to his land to help in the French Revolution.
@@ -329,7 +343,9 @@ Kyoshiro is an historical example of the rebel artist of his age. He looks for n
 * To the fires of hell with you, ham!
 
 **Final scene**
-
+* Kyoshiro: Having been trounced, you realize the sublimity of Kabuki.
+* Kyoshiro: Hey, what a great place.  Why, of course...
+* Voice: Lords, Ladies, come hither.
 
 •	**Earthquake, the Texan ninja anachronism:** this big boy is a Texan who learns ninjutsu from the same trainer of Galford, but he leaves early because of his bad behaviour and rivalry with Galford. He is an enormous man who knows how to fight and that’s what makes him fast and difficult to defeat. Earthquake uses this in his favour and became a bandit, when he becomes aware about what Amakusa is doing he takes advantage of that to steal big treasures from Japan. In the final battle Earthquake beats Amakusa and command his band to take all the treasures from the palace.
 
@@ -485,13 +501,13 @@ Genan is the typical confident but clumsy character in a saga, he declares himse
 * Your clothes and talons, toad! Ooh, a perfect fit.
 
 **Final scene**
-Gen-an: The same path as I, yet not as good.
-Gen-an: Azami!
-Azami: Gen-An!
-Gen-an: You'll get no favors from me.
-Fighter: Stop whining and attack!
-Gen-an: A... Azami
-Black screed: 1858 - Gen-An Shiranui dies
+* Gen-an: The same path as I, yet not as good. 
+* Gen-an: Azami!
+* Azami: Gen-An!
+* Gen-an: You'll get no favors from me.
+* Fighter: Stop whining and attack!
+* Gen-an: A... Azami
+* Black screed: 1858 - Gen-An Shiranui dies
 
 •	**Shiro Tokisada Amakusa:** this character represents the historical man with the same name. In the game Ambrosia uses the body of Shinzo, son of Hanzo, to resuscitate Amakusa. The will of Amakusa is to steal the Palenke Stone and bring with it Ambrosia to the world. The characters avoid that when they defeat him.
 
