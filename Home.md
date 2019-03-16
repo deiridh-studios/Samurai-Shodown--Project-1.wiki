@@ -8,7 +8,7 @@ Welcome to the Samurai-Shodown--Project-1 wiki!
 ***
 
 # Members
-
+![](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/31a76cad-3e66-4ea9-b328-1c6705cf5b31.jpg?raw=true)
 ### Marc Ramos Gomez
 * Responsability: Art
 * Github account: Ramsubito
