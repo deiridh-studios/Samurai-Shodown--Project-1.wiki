@@ -186,7 +186,6 @@ Sprites of every character stage including the sprites of the objects that can b
 [Onigami Island (Gen-an stage)](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/tree/master/Art/Stages/Stage%20Sprite%20Sheet/Genan(onigami%20island))
 
 [San Franisco ( Galford stage)](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/tree/master/Art/Stages/Stage%20Sprite%20Sheet/San%20Francisco)
-## Characaters sprites
 
 [Versailles (Charlotte Stage)](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/tree/master/Art/Stages/Stage%20Sprite%20Sheet/Versailles)
 [Green Hell (Tam Tam Stage)](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/tree/master/Art/Stages/Stage%20Sprite%20Sheet/green%20hell%20Tam%20Tam)
@@ -212,6 +211,10 @@ Sprites of every character stage including the sprites of the objects that can b
 [Tojyo theatre ( Kyoshiro stage)](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Art/Stages/Stage%20Sprite%20Sheet/Tokyo(Kyoshiro).png)
 
 [Wan-Fu stage](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Art/Stages/Stage%20Sprite%20Sheet/Wan-Fu(China).png)
+
+## Characaters sprites
+
+Check every character spritesheet [here](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/tree/master/Art/Characters%20SpriteSheet)
 ## UI sprites
 
 Check the UI and tutorial sprites [here](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/tree/master/Art/UI%20SpriteSheet/Sprites%20UI%20and%20tutorial)
