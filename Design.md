@@ -66,13 +66,13 @@ Haomaru enjoys the adrenaline of battle, he trust his abilities with the sword a
 * Was all my work for naught? Or am I too damn good?
 
 **Final scene**
-* Haohmaru: You should have practiced more, arrogant fool.
-* Haohmaru: Oshizu.
-* Oshitzu: Haohmaru.
-* Haohmaru: I am a samurai, a rebel guy. We must part.
-* Oshitzu: Haohmaru.
-* Haohmaru: You'll get no favors from me.
-* Fighter: Stop whining and attack.
+* _Haohmaru:_ You should have practiced more, arrogant fool.
+* _Haohmaru:_ Oshizu.
+* _Oshitzu:_ Haohmaru.
+* _Haohmaru:_ I am a samurai, a rebel guy. We must part.
+* _Oshitzu:_ Haohmaru.
+* _Haohmaru:_ You'll get no favors from me.
+* _Fighter:_ Stop whining and attack.
 
 •	**Nakoruru, the angle-faced eagle handler:** warrior and daughter this girl lives in the nation of Kamui Kotan, in this nation they have an spiritual bond with the earth and nature and to protect it a warrior. When the father of Nakoruru dies when she is fifteen by the hand of a warrior she decides to became the new fighter of Kamui and protector of the nature. She always travels with Mamahaha, her falcon friend who helps her in combat. 
 
@@ -110,8 +110,8 @@ Da* ring to strike a lady. Think it over in traction.
 * Strength. Beauty. I am without equal in god's kingdom.
 
 **Final scene**
-* Nakoruru: Thou foul despoiler of nature.  Thou just desserts.
-* Nakoruru: That done, I return to fair Kamui Koran (not too shure on the last word).
+* _Nakoruru:_ Thou foul despoiler of nature.  Thou just desserts.
+* _Nakoruru:_ That done, I return to fair Kamui Koran (not too shure on the last word).
 
 
 •	**Ukyo Tachibana, the merciless samurai heart-throe:** this character is the representation of the main rival of the swordsman that Haohmaru represents, making the rivalry between the characters based in a real fact. Ukyo is a swordsman who loves Kei Odagiri, a noble, although he has a good impact in women he just loves Kei and fights for his love to prove him. This warrior is ill with tuberculosis and wants to dedicate his life to protect and court his loved one. When he knows that the Suprem Flower is located in Makai he decides to kill Amakusa and achieve the flower, then give it to Kei.
@@ -147,10 +147,10 @@ He is a full representation of a romantic knight, sometimes he writes haiku befo
 * Even if you imitate me, you still can't get a date!
 
 **Final scene**
-* Ukyo: !
-* Woman: Sir Ukyo!  What a hunk!
-* Kei Odagiri: What?  What are you doing here?
-* Ukyo: To present you with these.
+* _Ukyo:_ !
+* _Woman:_ Sir Ukyo!  What a hunk!
+* _Kei Odagiri:_ What?  What are you doing here?
+* _Ukyo:_ To present you with these.
 
 
 •	**Wan-Fu, demon king of the continents:** this character is based on a warrior of the Sanada Ten Braves, a old Japanese group of ninjas. Wan-Fu is a rich character who is from a noble family from China. With his strategies and army he plans to domain all china. When this warrior hears that a group of powerful fighters is going to Japan he decides to go and recruit all of them and for that he fights each one and finally ends up killing Amakusa. Then he decides that no warrior in Japan is powerful enough to be recruited and he ends up going back to his country.
@@ -186,13 +186,13 @@ Think of the glory. Cut me down and live forever in legend.
 * Goodbye, brothers. Forget me not in that eternal sleep.
 
 **Final scene**
-* Wan Fu: No worthy adversary was to be found in Japan.
-* Wan Fu: ...no warriors, only sushi.
-* Chinese soldier: Lord Wan Fu! The enemy is attacking and have breached our front!
-* Chinese soldier: Sire! The enemy has reached Jyu-ri and is approaching!
-* Wan Fu: Very well.  I shall enter the fray myself.
-* Wan Fu: Come fools, feel my wrath!
-* Wan Fu: The fight was over.  Few people remember Wan Fu now."
+* _Wan Fu:_ No worthy adversary was to be found in Japan.
+* _Wan Fu:_ ...no warriors, only sushi.
+* _Chinese soldier:_ Lord Wan Fu! The enemy is attacking and have breached our front!
+* _Chinese soldier:_ Sire! The enemy has reached Jyu-ri and is approaching!
+* _Wan Fu:_ Very well.  I shall enter the fray myself.
+* _Wan Fu:_ Come fools, feel my wrath!
+* _Wan Fu:_ The fight was over.  Few people remember Wan Fu now."
 
 •	**Tam Tam, the Incan avenger:** he is the best warrior of his tribe called  Green Hell, the ancient ones in the tribe figured out that their magic stone “Palenke Stone” is missing and because of that the tribe is in agony to survive due the lack of the magic rock. So this warrior decides to recover the stone. This is the magic stone that Amakusa uses to create more demon power, Tam Tam must beat all the warriors in Japan and finally confront Amakusa. He end up killing Amakusa and getting back the Palenke Stone to his tribe.
 
@@ -227,9 +227,9 @@ Tam Tam is the best and most brave warrior of his tribe and he truly loves his p
 * I salute your noble death. Wook ah wook ah woo woo.
 
 **Final scene**
-* Tam Tam: The Pherenx stone!  At last I have recovered it.
-* Tam Tam: Quetzalcoatl, restore light to out land once again.
-* Tam Tam: Oh, well.  Now that things are back to normal, I guess I can get rid of this.
+* _Tam Tam:_ The Pherenx stone!  At last I have recovered it.
+* _Tam Tam:_ Quetzalcoatl, restore light to out land once again.
+* _Tam Tam:_ Oh, well.  Now that things are back to normal, I guess I can get rid of this.
 
 •	**Charlotte Christine Colde, the noble revolutionette:** this character appearance is based in Oscar François de Jarjayes, this is character from the manga Versailles no Bara.
 Charlotte is a French noble who likes to get along with the plebeian. She hears about a number of catastrophes without reason and decides to investigate. She ends up fighting against Amakusa and killing him. Then she gets back to his land to help in the French Revolution.
@@ -265,11 +265,11 @@ Proud woman who seems to be a little masculine for her people, cause she talks l
 * Protecting the honor of my family is my bread and brie..
 
 **Final scene**
-* Charlotte: Far East tour... what a let down!
-* Charlotte: Pierre?  What's this?
-* Charlotte: Well, uh... A revolution!  I will lead the proles.
-* Aristocrat: Desist all!!  Go back to your huts.
-* Charlotte: We face the enemy.  Forward.
+* _Charlotte:_ Far East tour... what a let down!
+* _Charlotte:_ Pierre?  What's this?
+* _Charlotte:_ Well, uh... A revolution!  I will lead the proles.
+* _Aristocrat:_ Desist all!!  Go back to your huts.
+* _Charlotte:_ We face the enemy.  Forward.
 
 •	**Galford D. Weiler, the ninja knight without a cause:** this character was inspired by the main character from the manga Doubutsu no Oisha-san who’s mate is a husky that helps in battle if its needed. 
 This lyncher was the son of a righteous sheriff who fought the against bandits all his life. When Galford’s father died to protect him from a bullet, asked the boy to be strong and that’s the reason why Galford became sailor and learned the Japanese ninja style of fighting. From the death of his father he brought with him the bullet that killed the sheriff until one day he decides to build a sword(the Justice Blade) with the metal of the bullet in it. From that moment Galford started fighting bandits and criminals and ended his training with Ayame, Hanzo’s master wife and there was when he met Earthquake. When he finally beats Amakusa in the final battle he decides to destroy the source of the power, the “Palenke Stone”, with that he breaks the spell of the resurrection that used the demon in Amakusa and finally he moves forward to male justice in the world with a new litter of dogs.
@@ -305,10 +305,10 @@ Unlike his serious face in battle Galford is a happy an optimistic person. He's 
 * Boy! Meet me when you can lift your sword, wimp!
 
 **Final scene**
-* Galford: Whew that was a tough battle.
-* Galford: So this was the source of the madness.
-* Amakusa(free)Now the spell is broken. Be praised.
-* Galford: We': re history. Let's go Poppy.
+* _Galford:_ Whew that was a tough battle.
+* _Galford:_ So this was the source of the madness.
+* _Amakusa(free):_ Now the spell is broken. Be praised.
+* _Galford:_ We': re history. Let's go Poppy.
 
 •	**Kyoshiro Senryo, the kabuki master:** Kyoshiro is a master of the strange art of fighting named kabuki, he is convinced that his fight is the most beautiful and majestic of all styles of fights. This is the reason why he decides to travel around the world showing and proving what he thinks. Finally when he beats Amakusa he uses the palace where Amakusa resides to teach and show the kabuki art of fighting.
 
@@ -343,9 +343,9 @@ Kyoshiro is an historical example of the rebel artist of his age. He looks for n
 * To the fires of hell with you, ham!
 
 **Final scene**
-* Kyoshiro: Having been trounced, you realize the sublimity of Kabuki.
-* Kyoshiro: Hey, what a great place.  Why, of course...
-* Voice: Lords, Ladies, come hither.
+* _Kyoshiro:_ Having been trounced, you realize the sublimity of Kabuki.
+* _Kyoshiro:_ Hey, what a great place.  Why, of course...
+* _Voice:_ Lords, Ladies, come hither.
 
 •	**Earthquake, the Texan ninja anachronism:** this big boy is a Texan who learns ninjutsu from the same trainer of Galford, but he leaves early because of his bad behaviour and rivalry with Galford. He is an enormous man who knows how to fight and that’s what makes him fast and difficult to defeat. Earthquake uses this in his favour and became a bandit, when he becomes aware about what Amakusa is doing he takes advantage of that to steal big treasures from Japan. In the final battle Earthquake beats Amakusa and command his band to take all the treasures from the palace.
 
@@ -381,10 +381,10 @@ Earthquake does not respect anybody but himself and some of his supporters. He f
 * With your weight, heaven is an unlikely destination..
 
 **Final scene**
-* Earthquake: Now this is a treasure!
-* Earthquake: Well?  What are you waiting for?
-* Ninja-EQ: We got it all boss.
-* Earthquake: Let's go, rogues.
+* _Earthquake:_ Now this is a treasure!
+* _Earthquake:_ Well?  What are you waiting for?
+* _Ninja-EQ:_ We got it all boss.
+* _Earthquake:_ Let's go, rogues.
 
 •	**Hanzo Hattori, the ninja master of the shadows:** the man who wears the mask is based in the historic character with the same name. Hanzo is a leader of the Tokugawa Ninja and is specialized in the assassination. He marries a ninja koga  named Kaege and has some children, one of them named Shinzo. Amakusa and Ambrosia use the body of Shinzo to complete the spell that allows Amakusa obtain all the demon’s power and that’s why Hanzo fights to save his son. When he defeats Amakusa the spell is broken but he does not save the life of his son. In front of that situation he decides to kill himself but the Tokugawa clan stops him and asks him to teach them his techniques, he finally accepts to train them.
 
@@ -420,12 +420,12 @@ Hanzo is a serious and amenable man. Usually is seen laughing at his enemies and
   
 **Final scene**
 * Hanzo: Oh no, my Amakusa.  Stolen from me by death. My son... life means nothing to me now. Poor soul.  I shall follow you to death.
-* Ninja: Wait!
-* Ninja: We need you to teach us your skills.
-* Hanzo: Hmmm.
-* Ninja 2: Do not take this offer lightly.
-* Hanzo: Very well.
-* Ninja: Yeah!
+* _Ninja:_ Wait!
+* _Ninja:_ We need you to teach us your skills.
+* _Hanzo:_ Hmmm.
+* _Ninja 2:_ Do not take this offer lightly.
+* _Hanzo:_ Very well.
+* _Ninja:_ Yeah!
 
 •	**Jubei Yagyu, the emperor's secret servant:** this ronin or samurai is a different interpretation of Yagyū Jūbei Mitsuyoshi. Like Hanzo, friend of him, he is from the clan of ninjas Tokugawa and teach there tha art of the sword. Then he wants to find a worthy enemy and that’s what he fights with the others warriors and finally Amakusa who ends up not being powerful enough. After the battle Hikyaku appears with a note that tells him that there is another mad warrior terrorizing a castle then he leaves the place looking for the defeat of this enemy.
 
@@ -460,13 +460,13 @@ He's a rude and experimented warrior who's loyal to his shogunato from Tokugawa 
 * How sad. I bet you even thought you could win.
 
 **Final scene**
-* Jubei: Unh. I thought I had found a worthy opponent.
-* Jubei: You are?
-* Hikyaku: Pardon sire. My sister was abducted by Amakusa.
-* Hikyaku: I brought you this.
-* Hikyaku: A thousand pardons. I know I got in your way before. Please forgive me.
-* Jubei: Rui Shosetsi terrorizes Roshiki Castle.
-* Jubei: My legend begins a new chapter!
+* _Jubei:_ Unh. I thought I had found a worthy opponent.
+* _Jubei:_ You are?
+* _Hikyaku:_ Pardon sire. My sister was abducted by Amakusa.
+* _Hikyaku:_ I brought you this.
+* _Hikyaku:_ A thousand pardons. I know I got in your way before. Please forgive me.
+* _Jubei:_ Rui Shosetsi terrorizes Roshiki Castle.
+* _Jubei:_ My legend begins a new chapter!
 
 •	**Genan Shiranui, the taloned fiend:** Genan belongs to a ninja clan that follows a dark path. He wants to develop his evil side and become more terrifying. For that he travels around Japan looking for warriors to kill, when he kills Amakusa he refuse to go back with the clan and continues traveling around Japan until is killed in a fight by a ninja warrior.
 
@@ -501,13 +501,13 @@ Genan is the typical confident but clumsy character in a saga, he declares himse
 * Your clothes and talons, toad! Ooh, a perfect fit.
 
 **Final scene**
-* Gen-an: The same path as I, yet not as good. 
-* Gen-an: Azami!
-* Azami: Gen-An!
-* Gen-an: You'll get no favors from me.
-* Fighter: Stop whining and attack!
-* Gen-an: A... Azami
-* Black screed: 1858 - Gen-An Shiranui dies
+* _Gen-an:_ The same path as I, yet not as good. 
+* _Gen-an:_ Azami!
+* _Azami:_ Gen-An!
+* _Gen-an:_ You'll get no favors from me.
+* _Fighter:_ Stop whining and attack!
+* _Gen-an:_ A... Azami
+* _Black screen:_ 1858 - Gen-An Shiranui dies
 
 •	**Shiro Tokisada Amakusa:** this character represents the historical man with the same name. In the game Ambrosia uses the body of Shinzo, son of Hanzo, to resuscitate Amakusa. The will of Amakusa is to steal the Palenke Stone and bring with it Ambrosia to the world. The characters avoid that when they defeat him.
 
