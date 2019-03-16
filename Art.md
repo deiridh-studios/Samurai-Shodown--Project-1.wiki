@@ -181,8 +181,38 @@ Check the [stage](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/
 
 # Sprites
 ##  Stage sprites
-[Onigami Island(Gen-an stage)](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/tree/master/Art/Stages/Stage%20Sprite%20Sheet/Genan(onigami%20island))
+Sprites of every character stage including the sprites of the objects that can be destroyed by the player during the fight.
+
+[Onigami Island (Gen-an stage)](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/tree/master/Art/Stages/Stage%20Sprite%20Sheet/Genan(onigami%20island))
+
+[San Franisco ( Galford stage)](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/tree/master/Art/Stages/Stage%20Sprite%20Sheet/San%20Francisco)
 ## Characaters sprites
+
+[Versailles (Charlotte Stage)](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/tree/master/Art/Stages/Stage%20Sprite%20Sheet/Versailles)
+[Green Hell (Tam Tam Stage)](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/tree/master/Art/Stages/Stage%20Sprite%20Sheet/green%20hell%20Tam%20Tam)
+
+[Amakusa Stage (Round 1)](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Art/Stages/Stage%20Sprite%20Sheet/Amakusa1.png)
+
+[Amakusa Stage ( round 2)](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Art/Stages/Stage%20Sprite%20Sheet/Amakusa2.png)
+
+[Amakusa Stage (Kyoshiro's ending)](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Art/Stages/Stage%20Sprite%20Sheet/Amakusa3(KyoshiroEnding).png)
+
+[Gairyu Island (Haouhmaru stage)](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Art/Stages/Stage%20Sprite%20Sheet/GairyuIslandDaylight(Haohmaru).png)
+
+[Gairyu island (Ukyo Stage)](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Art/Stages/Stage%20Sprite%20Sheet/GairyuIslandMoonligh(Ukyo).png)
+
+[Jubei Stage](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Art/Stages/Stage%20Sprite%20Sheet/Jubei.png)
+
+[Nakoruru Stage](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Art/Stages/Stage%20Sprite%20Sheet/Nakoruru.png)
+
+[Shadow (Hanzo stage)](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Art/Stages/Stage%20Sprite%20Sheet/Shadow(Hanzo).png)
+
+[Texas Canyon (Earthquake stage)](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Art/Stages/Stage%20Sprite%20Sheet/TexasCanyon(Earthquake).png)
+
+[Tojyo theatre ( Kyoshiro stage)](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Art/Stages/Stage%20Sprite%20Sheet/Tokyo(Kyoshiro).png)
+
+[Wan-Fu stage](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Art/Stages/Stage%20Sprite%20Sheet/Wan-Fu(China).png)
 ## UI sprites
-## Intro gameplay sprites
-## FX sprites
+
+Check the UI and tutorial sprites [here](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/tree/master/Art/UI%20SpriteSheet/Sprites%20UI%20and%20tutorial)
+
