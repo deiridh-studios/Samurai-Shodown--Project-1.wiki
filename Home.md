@@ -27,14 +27,14 @@ Welcome to the Samurai-Shodown--Project-1 wiki!
 
 # Index
 
-### General analysis
+[### General analysis](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/wiki/General-Analysis)
 
-### Design
+[### Design](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/wiki/Design)
 
-### UI
+[### UI](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/wiki/UI)
 
-### Audio
+[### Audio](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/wiki/Audio)
 
-### Art
+[### Art](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/wiki/Art)
 
-### References
+[### References](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/wiki/References)
