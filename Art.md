@@ -180,9 +180,9 @@ There’s a little difference on the stage in Kyoshiro’s ending, the only diff
 Check the [stage](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Art/Stages/AmakusaStage(kyoshiro%20ending).png)
 
 # Sprites
-### How did we do it?
-### Stage sprites
-### Characaters sprites
-### UI sprites
-### Intro gameplay sprites
-### FX sprites
+##  Stage sprites
+[Onigami Island(Gen-an stage)](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/tree/master/Art/Stages/Stage%20Sprite%20Sheet/Genan(onigami%20island))
+## Characaters sprites
+## UI sprites
+## Intro gameplay sprites
+## FX sprites
