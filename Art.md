@@ -32,11 +32,13 @@ The artist responsible for the characters designs and illustrations is Shiroi Ei
 ### Tam tam
 ![](https://i.pinimg.com/originals/45/cd/52/45cd52448f4ea0215c226173eab42182.jpg)
 ### Hanzo
-![](https://i.pinimg.com/originals/05/19/bb/0519bb3441d738d3c2a3a133a63eb8e1.jpg)
+![](https://www.fightersgeneration.com/characters/awesome-hanzo2.JPG)
 ### Wan-fu
-![](https://i.pinimg.com/originals/5f/04/40/5f0440384e643c5819426e26d6157b15.jpg)
+![](https://i.pinimg.com/originals/29/c0/e6/29c0e6a87217c0188699433c79b8aee2.jpg)
 ### Jubei
 ![](https://i.pinimg.com/originals/89/1c/b5/891cb575e5878dc1e5b347b54e8f8473.jpg)
+### Earthquake
+![](https://pbs.twimg.com/media/CjO_AxqUYAAvH8x.jpg:large)
 ## Game manual
 ![](https://www.arcade-museum.com/images/118/1181242157309.jpg)
 ## Promotional posters and covers
