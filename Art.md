@@ -28,7 +28,7 @@ The artist responsible for the characters designs and illustrations is Shiroi Ei
 ### Charlotte
 ![](https://www.fightersgeneration.com/characters/charlotte-ss1-original.jpg)
 ### Kyoshiro Senryo
-![](https://i.pinimg.com/originals/70/c3/d6/70c3d633e7938d8459950267309d6710.jpg)
+![](http://www.fightersgeneration.com/characters2/kyoshiro-samurai2.jpg)
 ### Tam tam
 ![](https://i.pinimg.com/originals/45/cd/52/45cd52448f4ea0215c226173eab42182.jpg)
 ### Hanzo
