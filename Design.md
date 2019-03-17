@@ -1,25 +1,18 @@
-#  Narrative structure
-***
-
 # Page Content:
 
-[Narrative Structure:](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/wiki/Design#narrative-structure)
-* [Story background](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/wiki/Design#story-background)
-* [Characters](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/wiki/Design#characters)
-
-[Controls and Gampley:](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/wiki/Design#controls-and-gameplay)
-* [Combos and advanced controls](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/wiki/Design#combos-and-characters-advanced-controls)
-
-[Level Design:](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/wiki/Design#level-design)
-* [Difficulty](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/wiki/Design#difficulty)
-* [Mechanics and rules](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/wiki/Design#mechanics-and-rules)
-* [Items](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/wiki/Design#items)
-
-
+1. [Narrative Structure:](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/wiki/Design#narrative-structure)
+   * [Story background](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/wiki/Design#story-background)
+   * [Characters](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/wiki/Design#characters)
+2. [Controls and Gampley:](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/wiki/Design#controls-and-gameplay)
+   * [Combos and advanced controls](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/wiki/Design#combos-and-characters-advanced-controls)
+3. [Level Design:](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/wiki/Design#level-design)
+   * [Difficulty](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/wiki/Design#difficulty)
+   * [Mechanics and rules](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/wiki/Design#mechanics-and-rules)
+   * [Items](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/wiki/Design#items)
 ***
 
-
- ## Story background:
+#  Narrative structure
+## Story background:
 We can place this story in the XVIII century where a man named Shiro Tokisada Amakusa has been resurrected and taken by the demon Ambrosia, the dark demon from the demon world(called Makai).  This is resurrected after his death in hands of Japanese shogunate and to bring him alive Ambrosia uses the body of Hanzo’s son Shinzo Hattori, being Hanzo a playable character in this game.
 Amakusa with the help of the demon spreads the death, war and caos through the Japanese nation and the world, then a group of fighters decides to send the most powerful warrior to defeat Amakusa and end the reign of his satanic creed. This warrior will be de survivor of the battles between the fighters.
 
