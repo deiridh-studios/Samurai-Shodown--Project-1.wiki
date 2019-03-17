@@ -22,7 +22,7 @@ It is a versus fighting game set in the late 18th century. Considered to be the 
 
 The story of the game goes around Ambrosia, the god of darkness, who wants to spread chaos, and revives Amakusa as a demon.
 The game consists in use the “Palenque” stone from Green Hell to bring Ambrosia to the living world.So the objective of the game is , through a tournament,  defeating the most powerful fighters in the world and absorbing their energy to give it to Ambrosia to make her stronger and rule the world.
-
+![](http://www.gamereactor.es/media/61/samuraishodownmakes_1676153.jpg)
 _From left to right: Josep Sànchez, Arnau Falgueras, Roger Pérez and Marc Ramos_
 ### Marc Ramos Gomez
 * Responsability: Art
