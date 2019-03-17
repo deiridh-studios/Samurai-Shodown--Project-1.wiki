@@ -61,10 +61,10 @@ Jubei from Samurai Shodown Sen.
 He is a big fat man. He wears a pink vest and pink pants. He also has blue wristbands. He has red tattoos in his face and arms, that represent flames.
 ![](https://pbs.twimg.com/media/CjO_AxqUYAAvH8x.jpg:large)
 ## Game manual
-The game manual shows us two playable characters of the game on  top, Haohmaru on the leftand Ukyo on the right , and below it shows us the main controls of the game, but it doensn't show how the special attacks work. Also explains what rage is.
+The game manual shows us two playable characters of the game on top, Haohmaru on the left hand and Ukyo on the right, and below it shows us the main controls of the game, but it doensn't show how the special attacks work. Also explains what the rage gauge is.
 ![](https://www.arcade-museum.com/images/118/1181242157309.jpg)
 ## Promotional posters and covers
-Official posters and covers have both the same image of a realistic representation of haohmaru at sunset. The posters shows us some screenshots of the gameplay.
+Official posters and covers have both the same image of a realistic representation of Haohmaru at sunset. The posters shows us some screenshots of the gameplay.
 ![](https://http2.mlstatic.com/poster-exclusivo-game-samurai-shodown-neo-geo-30x42cm-D_NQ_NP_21246-MLB20207271220_122014-F.jpg)
 ![](https://upload.wikimedia.org/wikipedia/en/thumb/7/70/Samurai_Shodown_cover.jpg/220px-Samurai_Shodown_cover.jpg)
 ## Samurai Shodown graphic novel
@@ -74,7 +74,7 @@ The manga takes place during the events of Samurai Shodown and before Samurai Sh
 ## Samurai shodown movie
 Samurai Shodown movie was released in 1994, based on the videogame story of the series, with all the fighters appearing on it.
 
-Movie sinopsis:
+**Movie sinopsis:**
 "One hundred years after their deaths, six legendary holy warriors are reborn to seek justice against the former comrade who betrayed them into the hands of an evil god! The six warriors search the feudal province of Edo questing for the last Saint Soldier, Haohmaru, and their sworn nemesis Shirou Amakusa. Will the followers of the divine light triumph over the forces of darkness, or is history destined to repeat itself? Before their hundred-year journey has ended, six samurai will prove that the only thing stronger than their holy blades is the steel of their wills"
 
 ![](https://images-na.ssl-images-amazon.com/images/I/61EWAF2G11L._SY445_.jpg)
@@ -83,60 +83,59 @@ Movie sinopsis:
 # Level art
 Each stage is based on characters homeland or a special place of the characters story.
 ### Charlotte stage. Versaille Palace, Paris.
-The stage represents the versailles palace, since Charlotte is a minor french noble.
-We can see that the colors we focus on first are the pink of the curtains and the yellow of the different golden decoration. Pink is a color that represents wealthness very well, so as golden objects.
-In the rest of the room we can see two statues placed ona black and white shiny marble floor, all of this elements together make us feel like in a palace of rich people, of noble people, as it is Charlotte.
+The stage represents the Versailles Palace, since Charlotte is a minor french noble.
+We can see that the colors we focus on first are the pink of the curtains and the yellow of the different golden decoration. Pink is a color that represents wealthness very well, as do golden objects.
+In the rest of the room we can see two statues placed on a black and white shiny marble floor, all of this elements together make us feel like in a palace of rich people, of noble people, as it is Charlotte.
 
-Lights como from both sides of the scene so it's a very enlightened scene.
+Lights come from both sides of the scene so it's a very enlightened scene.
 At the back of the stage we could see two guardians of the palace under a big painting of a noble knight defeating his enemy. 
 
-Check the stage: 
+
 ![](https://raw.githubusercontent.com/deiridh-studios/Samurai-Shodown--Project-1/master/Art/Stages/Stages%20tilemap%20png/Charlotte%20stage(Versailles%20palace).png)
 
-### Earthquake stage. Southern Texas canyon)
-In this stage we are located in southern texas canyon, homeland of earthquake.
-It’s a very enlightened scene, where the light comes from behind the canyon and doesn’t disturb the scene, the main colors are a light brown and the blue of the sky, represents perfectly the landscape of the canyon. This stage is a very big and empty space, so it has no detail.
-
-Check the stage: 
+### Earthquake stage. Southern Texas canyon
+In this stage we are located in Southern Texas Canyon, homeland of Earthquake.
+It’s a very enlightened scene, where the light comes from behind the canyon and doesn’t disturb the scene, the main colors are a light brown and the blue of the sky, representing perfectly the landscape of the canyon. This stage is a very big and empty space, so it has no detail.
+ 
 ![](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Art/Stages/Stages%20tilemap%20png/TexasEarthquake.png)
 
 ### Galford stage. San Francisco.
 Galford is a character from America, from the United States, so his stage is located in a port in San Francisco during the sunset. San Francisco is the city where this character was born.
-We can see that there’s expectation, and the crowd is composed by american people, so the clothes they’re wearing are normal t-shirts and jeans.
+We can see that there’s expectation, and the crowd is composed by American people, so the clothes they’re wearing are normal t-shirts and jeans.
 The dock is made of wooden boards, and there are three barrels which are interactive.
 In the right side of the stage there is an anchored ship called “TOMAMU”, and on the left side there’s a black ship named “APC AZUMI PACIFIC”. In the horizon there is one last ship sailing.
 
 In this composition the main colors are orange and yellow because of the sunset.
-This stage has many details, the crowd has got a lot of different elements such as dogs and other different animals and people doing different actions such as eating, fighting and celebrating. About the ships, the level of detail is really high too, the black one on the left has a golden statue on the front with lots of detail, and the one in the right has a lot of detail too on the sails.
+This stage has many details, the crowd has got a lot of different elements such as dogs and other different animals and people doing different actions such as eating, fighting and celebrating. Above the ships, the level of detail is really high too, the black one on the left has a golden statue on the front with lots of detail, and the one in the right has a lot of detail too on the sails.
 
-Check the stage:
+
 ![](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Art/Stages/Stages%20tilemap%20png/Galford%20stageSan_francisco.png)
 
 ### Gen-an stage. Onigami Isle.
 The stage takes place in a green cave in Onigami Isle, Genan’s birthplace.
-The cave is supposed to be Genan’s lair, we can see a green stone scenario, with stalactites on the top , of which the water drips and forms small puddles on the floor.
+The cave is supposed to be Genan’s lair, we can see a green stone scenario, with stalactites on the top, of which the water drips and forms small puddles on the floor.
 
 There are four lighted bonfires, two on the right and two on the left. Those bonfires are interactive, when they get hit, they get destroyed and the fire goes out, and some smoke appears. In the center of the stone wall at the back of the stage there’s some kind of altar with human skulls and candles.
 It feels like a dark place, the only light in the stage comes from the fire which enlightens the center of the fighting scene.
 
-Check the stage:
+
 ![](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Art/Stages/Stages%20tilemap%20png/Onigami_isleGenanStage.png)
 
 ### Hanzo Stage. Shadow.
-This stage is located in and empty crop field, lonely, completely destroyed. It can be related with the demon, because Hanzo is some point accepts a mission to kill the demon because of  the massacres and murders that he has done, it is not clear where this stage is, but because of the red color of the sky and the destroyed place might be some place where hanzo has fighted the demon in the past.
+This stage is located in an empty corp field, lonely, completely destroyed. It can be related with the demon, because Hanzo at some point accepts a mission to kill the demon because of the massacres and murders that he has done, it is not clear where this stage is, but because of the red color of the sky and the destroyed place might be some place where Hanzo has fighted the demon in the past.
 
 The main color in the stage is red, and it is a dark place with little lighting, it is a corp field but with almost no green so it makes us feel like a bad place.
 There are some details like statues with black crows on them, and crows in the past where thought to appear when somebody died, so the crows in this dark and red scenario empowers the feeling of death and catastrophe.
 
-Check the stage:
+
 ![](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Art/Stages/Stages%20tilemap%20png/ShadowHanzo.png)
 
 ### Haohmaru stage. Gairyu isle.
 The stage is located at Gairyu isle by sunlight, it’s an open space, a rocky place in the island, with more islands and a mountain in the background. 
-The main color in the composition si blue, in the see and in a clear sky, with a shiny sun enlightening the whole scenario.
+The main color in the composition is blue, in the sea and in a clear sky, with a shiny sun enlightening the whole scenario.
 The only animations in this stage are the sea waves and some waves hitting into the rocks and splashing water.
 
-Check the stage:
+
 ![](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Art/Stages/Stages%20tilemap%20png/Gairyu_isleDaylighHaoohmaru.png)
 ### Jubei stage.
 The stage is inspired in a place related to Jubei Yagyu, a master swordsman, friends with Hanzo Hattori and once defeated Haohmaru.
@@ -144,83 +143,87 @@ According to his personality he is a wise Swordsman who enjoys peace and quiet p
 
 The stage is located in a kind of bamboo forest, with Jubei’s house at the back, a lonely and peaceful place.
 
-The scenario is covered in bambú, so green is the main color, the light comes from the back and because of the tall Bambu, there are a lot of shadows and different tones of green.
+The scenario is covered in bamboo, so green is the main color, the light comes from the back and because of the tall bamboo, there are a lot of shadows and different tones of green.
 
-In front of the house there’s a place cleared of bambu, and there’s where the action takes place.
+In front of the house there’s a place cleared of bamboo, and there’s where the action takes place.
 
-Check the stage:
+
 ![](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Art/Stages/Stages%20tilemap%20png/JubeiStagte.png)
 
 ### Nakoruru stage. Kamui Kotan.
-The stage is placed in Kamui Kotan, Nakoruru birthplace , it’s a village surrounded by mountains and forest, and the citizens are friends with animals and nature.
-It’s a cold place and it snows very often, so the fighting stage it’s all covered in snow, so white is the main colour.
-Behind the fighting place, there’s an small wood house covered in snow , and with two old people under the porch, and three monkeys in the roof.
+The stage is placed in Kamui Kotan, Nakoruru birthplace, it’s a village surrounded by mountains and forest, and the citizens are friends with animals and nature.
+It’s a cold place and it snows very often, so the fighting stage it’s all covered in snow, so white is the main color.
+Behind the fighting place, there’s an small wood house covered in snow, and with two old people under the porch, and three monkeys on the roof.
 On the left of the house there are rabbits, wolfs, a white horse and a bear, all of them animated. And on the right side of the stage there are two foxes, a dog, a monkey on a bear’s back and a bird on a cow’s back.
 
-The stage is full of detail, animals have lots so does the house and the forest of the back.
+The stage is full of detail, animals have lots of detail so does the house and the forest of the back.
 
 Nakoruru is a calmed and gentle character, and this scenario brings peace to the scene and fits perfectly with the personality of the character.
 
-Check the stage:
+
 ![](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Art/Stages/Stages%20tilemap%20png/Nakoruru(kamuiKotan).png)
 
 ### Tam tam stage. Green hell waterfalls.
 We’re now in The Green Hell waterfalls, where Tam Tam lives and he is the bravest and greatest warrior the village.
 
 Green Hell is a place with dangerous jungles and ferocious beasts.
-On the stage we can observe in the frond a kind of orange and yellow ring, where the fight is going to happen.
+On the stage we can observe in the front a kind of orange and yellow ring, where the fight is going to happen.
 There are two golden statues, inspired in the culture of the fictional village of Green Hell, two statues on each side.
 
 Behind the fighting spot, there are the waterfalls. Four big golden heads with details in pink and green. The style of the heads statues ara the same as the ones on both sides of the ring.
 Between the heads, waterfalls come down, blue clean water is continually dropping into the lake. We can observe animations in the waterfalls and in some fishes jumping and swimming in the lake.
 
-It’s a green place, with a lot of life, but the creepy faces of the statues remnind us what kind of place is hell, a dangerous village filled with cruel beasts.
+It’s a green place, with a lot of life, but the creepy faces of the statues remind us what kind of place is hell, a dangerous village filled with cruel beasts.
 
-Check the stage:
+
 ![](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Art/Stages/Stages%20tilemap%20png/Green_hellTam%20Tam.png)
 
 ### Ukyo stage. Gairyu isle.
 This is the night version of Haohmaru stage.
-The battle, takes place on the rock, the same place as Haohmaru stage, in Haohmaru version of Gairyu Isle is during daylight, in Ukyo’s version the fight takes place during night, where the full moon can be seen. The brightness of the moon is reflected in the sea and fireworks appear in the sky during the match.
+The battle, takes place on the rock, the same place as Haohmaru stage, in Haohmaru's version of Gairyu Isle is during daylight, in Ukyo’s version the fight takes place during night, where the full moon can be seen. The brightness of the moon is reflected in the sea and fireworks appear in the sky during the match.
 
-The stage is exactly the same spot as Haohmaru stage, with mount fuji and some island on the back of the scene, and with and animations on the waves hitting the rocks.
+The stage is exactly the same spot as Haohmaru stage, with mount fuji and some island on the back of the scene, and with animations of the waves hitting the rocks.
 
-Check the stage:
+
 
 ![](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Art/Stages/Stages%20tilemap%20png/StageUkyo.png)
 
 ### Wan-fu stage. Seian.
 The battle happens in Seian, a china-based stage. The fight takes place inside a Chinese palace of the Dynasties era, open to the outside.
-In the center of the stage, where the characters will be fighting, there’s a red carpet on the floor with the design of a Buddhist monk. Behind the carpet, there is a big Jade vessel with a small statue of a Gorilla in top, and on both sides of the jade vessel there are two chinese boxes with candles on the top.On each side of the scene there are two big gold statues that represent chinese demons of war, surrounded by red fences.
+In the center of the stage, where the characters will be fighting, there’s a red carpet on the floor with the design of a Buddhist monk. Behind the carpet, there is a big Jade vessel with a small statue of a Gorilla in top, and on both sides of the jade vessel there are two chinese boxes with candles on the top. On each side of the scene there are two big gold statues that represent chinese demons of war, surrounded by red fences.
 Outside the palace we can observe a chinese village, under a big and scary storm.
 
 The scenario is full of red, which remind us of violence and it is a violent atmosphere, that represents the personality of Wan-fu, an angry and violent character. 
 
-Check the stage:
+
 ![](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Art/Stages/Stages%20tilemap%20png/SeianWanFu.png)
 
 ### Amakusa stage.
-This is the stage of a boss Amakusa, inspired in a real character, Shiro Tokisada Amakusa, who was the leader of the Shimabara rebellion.
+This is the stage of the boss Amakusa, inspired in a real character, Shiro Tokisada Amakusa, who was the leader of the Shimabara rebellion.
 
 The name of the stage is Shimabara, and it’s the final one in the game, here is where Amakusa fights against the player in the last match.
 
-The stage has two different forms, one for the first round and one for the second one..
-It is a courtyard, in the fighting spot there’s a red symbol apparently painted with blood. In the center of the stage there’s a big stone with different symbols and surrounded by many Shide(a zig-zag shaped papers used in japanese rituals).Behind the wall of the courtyard we can see several buildings under the Shimbara castle.
+The stage has two different forms, one for the first round and one for the second one.
+The first form is a courtyard, in the fighting spot there’s a red symbol apparently painted with blood. In the center of the stage there’s a big stone with different symbols and surrounded by many Shide (a zig-zag shaped papers used in japanese rituals). Behind the wall of the courtyard we can see several buildings under the Shimbara castle.
 
 When the player beats Amakusa in one round, an earthquake breaks the stone into two parts, from which emerges the demon Ambrosia that wants to return to the human world, and a lot of yellow lights animated rotate surrounding the demon.
 The buildings and the wall on the background are completely destroyed and wrapped in animated purple flames, also the sky changes its colors constantly into blue green and turquoise.
 
-Check the stage:
-![](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Art/Stages/Stages%20tilemap%20png/Samsho1_bg_amakusa1.png) (round 1)
 
-Check the stage:
-![](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Art/Stages/Stages%20tilemap%20png/Shimabara_2Amakusa.png)(round 2)
+![](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Art/Stages/Stages%20tilemap%20png/Samsho1_bg_amakusa1.png) 
+
+_Round 1_
+
+
+![](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Art/Stages/Stages%20tilemap%20png/Shimabara_2Amakusa.png)
+
+_Round 2_
 
 ### Amakusa’s stage (Kyoshiro’s ending).
 
 There’s a little difference on the stage in Kyoshiro’s ending, the only difference is that four monks playing a typical Japanese instrument, the shamisen, two monks on each side with green clothes and with animations playing the instruments.
 
-Check the stage:
+
 ![](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Art/Stages/Stages%20tilemap%20png/AmakusaStage(kyoshiro%20ending).png)
 
 # Sprites
