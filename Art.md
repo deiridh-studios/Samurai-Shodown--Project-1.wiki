@@ -16,7 +16,7 @@ The artist responsible for the characters designs and illustrations is Shiroi Ei
 
 # Concept art
 ### Nakoruru
-![](https://www.google.com/url?sa=i&source=images&cd=&cad=rja&uact=8&ved=2ahUKEwiJmOjAponhAhUOrxoKHRvMBxcQjRx6BAgBEAU&url=https%3A%2F%2Fsnk.fandom.com%2Fes%2Fwiki%2FNakoruru&psig=AOvVaw3hV756732a_AhXwW0V51-7&ust=1552916315323392)
+![](https://i.pinimg.com/236x/03/0c/f3/030cf34bf3066d5fc8606e76286ef122--fighting-games-full-body.jpg)
 ### Haohmaru
 ![](https://vignette.wikia.nocookie.net/snk/images/f/fd/HAOHMARU_002.jpg/revision/latest?cb=20121029155909)
 ### Gen-an
