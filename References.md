@@ -1,5 +1,5 @@
 # Page Content:
-1. [Welcome Page](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/wiki/References#welcome-page)
+1. [Home](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/wiki/References#welcome-page)
    * [Images](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/wiki/References#images)
 2. [General Analysis](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/wiki/References#general-analysis)
    * [Images](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/wiki/References#images-1)
@@ -12,7 +12,7 @@
 
 ***
 
-# Welcome Page
+# Home
 
 ## Images:
 * Gameplay of Samurai Shodown: https://i.ytimg.com/vi/kQlDpKla2u0/maxresdefault.jpg
