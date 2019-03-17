@@ -14,6 +14,15 @@ _Samurai Shodown Logo_
 # Members
 ![](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/31a76cad-3e66-4ea9-b328-1c6705cf5b31.jpg?raw=true)
 
+
+# Samurai Shodown
+Samurai Shodown is the first game of this series from SNK, released in 1993,  becoming really popular and a total success. It can be played in different platforms such as Neo Geo, Neo-Geo CD, SNES and gameboy. 
+
+It is a versus fighting game set in the late 18th century. Considered to be the first 2D weapons fighter, with a big variety of characters from around the world and with different stories behind them.
+
+The story of the game goes around Ambrosia, the god of darkness, who wants to spread chaos, and revives Amakusa as a demon.
+The game consists in use the “Palenque” stone from Green Hell to bring Ambrosia to the living world.So the objective of the game is , through a tournament,  defeating the most powerful fighters in the world and absorbing their energy to give it to Ambrosia to make her stronger and rule the world.
+
 _From left to right: Josep Sànchez, Arnau Falgueras, Roger Pérez and Marc Ramos_
 ### Marc Ramos Gomez
 * Responsability: Art
