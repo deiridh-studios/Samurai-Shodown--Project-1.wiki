@@ -21,12 +21,14 @@ The artist responsible for the characters designs and illustrations is Shiroi Ei
 # Concept art
 ### Nakoruru
 Nakoruru is a calmed and gentle character, and her innocence is represented in her design, wearing a white and red woman hakama always along hith her eagle.
+
 ![](https://i.pinimg.com/236x/03/0c/f3/030cf34bf3066d5fc8606e76286ef122--fighting-games-full-body.jpg)
 ### Haohmaru
 Haohmaru is a confident warrior, who loves challenges and fighting againts strong oponents. He is represented with the typical samurai clothes, he has long hair. An element that represents this character is the seku he always carries with him.
 ![](https://vignette.wikia.nocookie.net/snk/images/f/fd/HAOHMARU_002.jpg/revision/latest?cb=20121029155909)
 ### Gen-an
 This character is inspired by yokais, monsters from the japaneese mythology who used to be mean, strong and stupid. So it is Gen-an. He is very confident even though he is a fool. He fight with a representative claw.
+
 ![](https://vignette.wikia.nocookie.net/snk/images/3/3c/Genan-sstenka.png/revision/latest?cb=20080704190023)
 ### Galford
 Galford is an optimistic and cheerful person, and is the most lighthearted of franchise's ninja characters. He is from the USA so his face has an occidental look, but he wears a blue ninja suite with an orange scarf. He is always fighting alongside with his husky Poppy.
@@ -35,13 +37,13 @@ Galford is an optimistic and cheerful person, and is the most lighthearted of fr
 He is the embodiment of a Japanese gentleman of the 1700s. He is very sensitive and romantic. He wears a white hakama with a long blue skirt, that matches with his long blue hair.
 ![](https://vignette.wikia.nocookie.net/snk/images/d/d9/UKYO_TACHIBANA_001.jpg/revision/latest/scale-to-width-down/2000?cb=20121031181129)
 ### Charlotte
-She is a strong proud women, perceived as manly by the soldiers of his country because of the way she talks. She is gentle and generoys. She wears a french armor with a blue dress below, and high heel boots that show elegance, because she is a noble from Paris.
+She is a strong proud women, perceived as manly by the soldiers of his country because of the way she talks. She is gentle and generous. She wears a french armor with a blue dress below, and high heel boots that show elegance, because she is a noble from Paris.
 ![](https://www.fightersgeneration.com/characters/charlotte-ss1-original.jpg)
 ### Kyoshiro Senryo
 Kyoshiro is a historic example of the artistic rebel of his time era. He attracts a lot of fans to his plays. He has a very artistic way of fighting. Kyoshiro wears the typical clothes of the japaneese plays in the 18th century, the face painting is also inspired in the actor of those plays.
 ![](http://www.fightersgeneration.com/characters2/kyoshiro-samurai2.jpg)
 ### Tam tam
-He is the greatest warrior of his village. He is a big and strong man. Who wears the typical clothes of his village, Green hell. And he wears a red mask with two big tusks.
+He is the greatest warrior of his village. He is a big and strong man who wears the typical clothes of his village, Green hell. And he wears a red mask with two big tusks.
 ![](https://i.pinimg.com/originals/45/cd/52/45cd52448f4ea0215c226173eab42182.jpg)
 ### Hanzo
 He is a serious man, who feels superior to his enemies. Hanzo wears a ninja black armor with a red scarf and his face covered.
@@ -50,10 +52,10 @@ He is a serious man, who feels superior to his enemies. Hanzo wears a ninja blac
  He is an old-fashioned warrior. He wears white shorts and no t-shirt with a buddhist black necklace.
 ![](https://i.pinimg.com/originals/29/c0/e6/29c0e6a87217c0188699433c79b8aee2.jpg)
 ### Jubei
-Jubei wears a green long hakama with a green jacket on, he wears a path on his left eye.
+Jubei wears a green long hakama with a green jacket on, he wears a patch on his left eye.
 ![](https://i.pinimg.com/originals/89/1c/b5/891cb575e5878dc1e5b347b54e8f8473.jpg)
 ### Earthquake
-He is a ig fat man. He wears a pink vest and pink pants. He also has blue wristbands. He has red tattoos in his face and arms, that represent flames.
+He is a big fat man. He wears a pink vest and pink pants. He also has blue wristbands. He has red tattoos in his face and arms, that represent flames.
 ![](https://pbs.twimg.com/media/CjO_AxqUYAAvH8x.jpg:large)
 ## Game manual
 The game manual shows us two playable characters of the game on  top, Haohmaru on the leftand Ukyo on the right , and below it shows us the main controls of the game, but it doensn't show how the special attacks work. Also explains what rage is.
