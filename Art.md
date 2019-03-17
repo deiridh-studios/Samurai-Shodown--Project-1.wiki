@@ -30,6 +30,7 @@ Haohmaru is a confident warrior, who loves challenges and fighting againts stron
 This character is inspired by yokais, monsters from the japaneese mythology who used to be mean, strong and stupid. So it is Gen-an. He is very confident even though he is a fool. He fight with a representative claw.
 
 ![](https://vignette.wikia.nocookie.net/snk/images/3/3c/Genan-sstenka.png/revision/latest?cb=20080704190023)
+From Samurai Shodown VI.
 ### Galford
 Galford is an optimistic and cheerful person, and is the most lighthearted of franchise's ninja characters. He is from the USA so his face has an occidental look, but he wears a blue ninja suite with an orange scarf. He is always fighting alongside with his husky Poppy.
 ![](https://vignette.wikia.nocookie.net/snk/images/e/e0/Galford-1.jpg/revision/latest?cb=20080625194339)
