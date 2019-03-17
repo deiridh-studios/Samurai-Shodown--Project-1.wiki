@@ -31,6 +31,8 @@ _From left to right: Josep Sànchez, Arnau Falgueras, Roger Pérez and Marc Ramo
 * Responsability: Design
 * Github account: [Rugiacreed](https://github.com/Rugiacreed)
 
+***
+
 # Index
 
 ### [General analysis](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/wiki/General-Analysis)
