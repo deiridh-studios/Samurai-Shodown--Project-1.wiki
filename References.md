@@ -13,6 +13,8 @@
 ***
 
 # Home
+* Samurai Shodown: https://snk.fandom.com/es/wiki/Samurai_Shodown
+* Samurai Shodown Series:
 
 ## Images:
 * Gameplay of Samurai Shodown: https://i.ytimg.com/vi/kQlDpKla2u0/maxresdefault.jpg
