@@ -9,6 +9,7 @@
    * [Ending](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/wiki/UI#ending)
 2. [HUD Analysis](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/wiki/UI#hud-analysis)
 3. [Spritesheet of all the UI elements](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/wiki/UI#spritesheet-of-all-the-ui-elements)
+4. [References](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/wiki/UI#references)
 ***
 
 # Workflow of menus
@@ -264,3 +265,6 @@ _The different features of the HUD of Samurai Shodown_
 * [Intro Neo Geo SNK sprites](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/tree/master/Art/Intros/Intro%20Neo%20Geo%20Sprite%20Sheet)
 * [Additional Sprites from different endings](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/tree/master/Art/Additional%20sprites%20(Endings))
 ***
+# References
+* [References of the text and links](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/wiki/References#ui)
+* [Links of the images used](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/wiki/References#images-3)
