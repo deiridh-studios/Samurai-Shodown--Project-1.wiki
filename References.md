@@ -1,3 +1,17 @@
+# Page Content:
+1. [Welcome Page](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/wiki/References#welcome-page)
+   * [Images](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/wiki/References#images)
+2. [General Analysis](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/wiki/References#general-analysis)
+   * [Images](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/wiki/References#images-1)
+3. [Design](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/wiki/References#design)
+   * [Images](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/wiki/References#images-2)
+4. [UI](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/wiki/References#ui)
+   * [Images](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/wiki/References#images-3)
+5. [Art](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/wiki/References#art)
+   * [Images](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/wiki/References#images-4)
+
+***
+
 # Welcome Page
 
 ## Images:
@@ -150,7 +164,7 @@
 * Kyoshiro Senryo: https://snk.fandom.com/wiki/Kyoshiro_Senryo
 * Earthquake: https://snk.fandom.com/wiki/Earthquake
 * Hanzo Hattori: https://snk.fandom.com/wiki/Hanzo_Hattori
-* Jubei Yagyuhttps://snk.fandom.com/wiki/Jubei_Yagyu
+* Jubei Yagyu: https://snk.fandom.com/wiki/Jubei_Yagyu
 * Genan Shiranui: https://snk.fandom.com/wiki/Genan_Shiranui
 * Shiro Tokisada Amakusa: https://snk.fandom.com/wiki/Shiro_Tokisada_Amakusa
 * Kuroko: https://snk.fandom.com/wiki/Kuroko
@@ -224,7 +238,7 @@
 * Samurai Shodown Intro: https://www.youtube.com/watch?v=E1LKtdwk7DU&list=PLTEEa2-9mZ7ZQCS1zQVlScdKfNfGQfUlc&index=6
 * Kanji: https://en.wikipedia.org/wiki/Kanji
 * Ukyo Tachibana: https://snk.fandom.com/es/wiki/Ukyo_Tachibana
-* https://www.youtube.com/watch?v=Aq9k5Gbh9xg
+* Gameplay of Samurai Shodown for Neo Geo AES: https://www.youtube.com/watch?v=Aq9k5Gbh9xg
 * Attract Mode: https://tvtropes.org/pmwiki/pmwiki.php/Main/AttractMode
 * Tutorial: https://en.wikipedia.org/wiki/Tutorial
 * Samurai Shodown/Spirits: https://www.gamesdatabase.org/Media/SYSTEM/Arcade/Manual/formated/Samurai_Shodown_-_Samurai_Spirits_-_1993_-_SNK_Corporation.pdf
@@ -236,12 +250,6 @@
 ## Images:
 * Samurai Shodown Initial Page: https://i.ytimg.com/vi/E1LKtdwk7DU/maxresdefault.jpg
 
-***
-
-# Audio
--
-## Images:
--
 ***
 
 # Art
