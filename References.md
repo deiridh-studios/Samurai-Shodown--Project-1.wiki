@@ -4,7 +4,7 @@
 
 ***
 
-# General Anlysis
+# General Analysis
 * Heavyweight Champ: https://en.wikipedia.org/wiki/Heavyweight_Champ
 * Sega: https://en.wikipedia.org/wiki/Sega
 * History of the fighting games: https://arcadesushi.com/the-history-of-fighting-games-part-1/
