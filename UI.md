@@ -258,3 +258,9 @@ _A message thanking the player_
 _The different features of the HUD of Samurai Shodown_
 
 ***
+# Spritesheet of all the UI elements
+* [UI and tutorial sprites](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/tree/master/Art/UI%20SpriteSheet/Sprites%20UI%20and%20tutorial)
+* [Main title Samurai Shodown sprites](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/tree/master/Art/Intros/Spritesheet%20SamuraiShodown%20title)
+* [Intro Neo Geo SNK sprites](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/tree/master/Art/Intros/Intro%20Neo%20Geo%20Sprite%20Sheet)
+* [Additional Sprites from different endings](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/tree/master/Art/Additional%20sprites%20(Endings))
+***
