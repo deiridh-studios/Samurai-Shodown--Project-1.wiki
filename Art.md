@@ -5,7 +5,7 @@ The culture of the 18th century Japan is reflected on the different stages, repr
 ![](https://cdn.wallpapersafari.com/85/54/VXdDra.jpg)
 About the characters, there are characters from different countries and the design and the clothes they’re wearing are based on the culture of the places they allegedly come from.
 
-The characters from japan wear hakamas of different colors and styles along with different samurai accessories. But as a japanese character, Hanzo Hattori is the exception, he wears an Uwa-Obi, a type of belt worn by Samurais in feudal Japan.
+The characters from Japan wear hakamas of different colors and styles along with different samurai accessories. But as a japanese character, Hanzo Hattori is the exception, he wears an Uwa-Obi, a type of belt worn by Samurais in feudal Japan.
 ![](http://www.angelfire.com/hi5/interactive_learning/Japan/feudal_system/samurai2.png)
 In the Cast, there’s a monster, Genan SHiranui, who comes from  Onigami isle, he is based in the Japanese culture monsters called Yokais.![](https://c-lj.gnst.jp/public/article/detail/a/00/00/a0000695/img/basic/a0000695_main.jpg?20181030144344)
 A couple more characters are from U.S.A but it’s art and clothes are inspired also in the japanese style of the 18th century.
