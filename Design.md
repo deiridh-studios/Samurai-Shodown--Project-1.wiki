@@ -13,26 +13,26 @@
 
 #  Narrative structure
 ## Story background:
-We can place this story in the XVIII century where a man named Shiro Tokisada Amakusa has been resurrected and taken by the demon Ambrosia, the dark demon from the demon world(called Makai).  This is resurrected after his death in hands of Japanese shogunate and to bring him alive Ambrosia uses the body of Hanzo’s son Shinzo Hattori, being Hanzo a playable character in this game.
-Amakusa with the help of the demon spreads the death, war and caos through the Japanese nation and the world, then a group of fighters decides to send the most powerful warrior to defeat Amakusa and end the reign of his satanic creed. This warrior will be de survivor of the battles between the fighters.
+We can place this story in the XVIII century where a man named Shiro Tokisada Amakusa has been resurrected and taken by the demon Ambrosia, the dark demon from the demon world (called Makai). Amakusa is resurrected after his death in hands of Japanese shogunate and to bring him alive Ambrosia uses the body of Hanzo’s son Shinzo Hattori, being Hanzo a playable character in this game.
+Amakusa, with the help of the demon, spreads the death, war and caos through the Japanese nation and the world, then a group of fighters decides to send the most powerful warrior to defeat Amakusa and end the reign of his satanic creed. This warrior will be the survivor of the battles between the fighters.
 
 ![Samurai Shodown Fighter Selection](https://66.media.tumblr.com/b30529168f5d6df5dcc1c714cd2880b2/tumblr_inline_mrops8IBXz1qz4rgp.jpg)
 
-There are twelve playable warriors in the original Samurai Shodown and each of these warriors have a different ending for the game if they reach the final battle with Amakusa the final boss.
+There are twelve playable warriors in the original Samurai Shodown and each of these warriors have a different ending for the game if they reach the final battle with Amakusa, the final boss.
 
 
 
  ## Characters:
 
 ## Haohmaru, the invencible samurai sake expert:
-This is maybe the most known character of the franchise and its protagonist, sharing this place with Nakoruru. This character was based in a Japanese fighter who claimed that never lost a battle. His story is the next:
-At the age of fifteen Haohmaru tries to defeat in combat the samurai Jubei Yagyu but fails because the experience disadvantage and the samurai send him to the house of a trainer named Nicotine Caffeine where meets his friend Genjuro Kibagami. Nicotine sees potential in his pupils and decides to make a tournament to decide who’s better and the winner will receive the exceptional sword Fugudoku. During the tournament the trainer sees how ambitious is Genjuro with the power but in Haohmaru sees the will to learn and be better fighter. Finally Haohmaru wins the sword and that’s the reason why Genjuro leaves the house. Then Haohmaru decides to travel around the world to learn and battle with others warriors and became the best of them.
-That’s why finally gets to fight with the evil man Amakusa and beats him, just after the fight Haohmaru decides to meet new warriors around the world so he continues his travel. 
+This is maybe the most known character of the franchise and its protagonist, sharing this place with Nakoruru. This character was based in a Japanese fighter who claimed that he never lost a battle. His story is the next:
+at the age of fifteen, Haohmaru tries to defeat in combat the samurai Jubei Yagyu, but fails because the samurai has more experience than him, the samurai sends him to the house of a trainer named Nicotine Caffeine where he meets his friend Genjuro Kibagami. Nicotine sees potential in his pupils and decides to make a tournament to decide who’s better and the winner will receive the exceptional sword Fugudoku. During the tournament the trainer sees how ambitious is Genjuro with the power, but in Haohmaru sees the will to learn and be a better fighter. Finally, Haohmaru wins the sword and that’s the reason why Genjuro leaves the house. Then Haohmaru decides to travel around the world to learn and battle with others warriors and became the best of them.
+That’s why he finally gets to fight with the evil man Amakusa and beats him, just after the fight Haohmaru decides to meet new warriors around the world so he continues his travel. 
 
 ![](https://vignette.wikia.nocookie.net/snk/images/a/ac/Haohmaru_SS_Sen.jpg/revision/latest/scale-to-width-down/230?cb=20170112212104&path-prefix=es)![](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/85f50e89990ff1617fc7c54f1af9a657b0cdc536/Personajes/haomaru.PNG?raw=true)
-_Samurai Shodown Sen._
+_Haohmaru from Samurai Shodown Sen._
 
-Haomaru enjoys the adrenaline of battle, he trust his abilities with the sword and he rathers to fight with a powerful enemy before a weak one. He is rude but kind, his principal worries are sake and food.
+Haohmaru enjoys the adrenaline of battle, he trusts his abilities with the sword and he rather fight with a powerful enemy before a weak one. He is rude but kind, his principal worries are sake and food.
 
 ### **Ingame dialog:**
 **(CPU) Before Battle**
@@ -42,13 +42,13 @@ Haomaru enjoys the adrenaline of battle, he trust his abilities with the sword a
 * To fight. To die. Enjoy the afterlife.
 
 **(CPU) Before Mirror Match**
-* Oooh,goody!A challenger. Who is stronger?Hint.Me!
+* Oooh, goody! A challenger. Who is stronger? Hint. Me!
 
 **Final Quote**
 * Whew, what a fight. I'm speachless. Not!
 
 **Win Quote**
-* Hmm.Not bad. I have met the second strongest in the world.
+* Hmm. Not bad. I have met the second strongest in the world.
 
 **Win Quote (Fatal Finish)**
 * To call me "awesome" is an understatement.
@@ -69,15 +69,15 @@ Haomaru enjoys the adrenaline of battle, he trust his abilities with the sword a
 * _Fighter:_ Stop whining and attack.
 
 ## Nakoruru, the angle-faced eagle handler:
-Warrior and daughter this girl lives in the nation of Kamui Kotan, in this nation they have an spiritual bond with the earth and nature and to protect it a warrior. When the father of Nakoruru dies when she is fifteen by the hand of a warrior she decides to became the new fighter of Kamui and protector of the nature. She always travels with Mamahaha, her falcon friend who helps her in combat. 
+Warrior and daughter, this girl lives in the nation of Kamui Kotan. In this nation, they have an spiritual bond with the earth and nature and a warrior to protect it. When the father of Nakoruru dies when she is fifteen by the hand of a warrior, she decides to became the new fighter of Kamui and protector of the nature. She always travels with Mamahaha, her falcon friend who helps her in combat. 
 
 ![](https://vignette.wikia.nocookie.net/snk/images/0/05/Nakoruru-KOF_XIV.jpg/revision/latest/scale-to-width-down/230?cb=20170112222038&path-prefix=es)![](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/85f50e89990ff1617fc7c54f1af9a657b0cdc536/Personajes/nakoruru.PNG?raw=true)
 
-_SNK Heroines: Tag Team Frenzy._
+_Nakoruru from SNK Heroines: Tag Team Frenzy._
 
 Finally when she beats Amakusa, she can return to her land knowing that the nature and the world is safe once more. 
 
-Nakoruru is gentle and peaceful and most of times she seems shy. She is also calm and maternal, because she used to take care of her sister. She uses to protect the weak and innocent, but sometimes she desires to be a normal girl showing selfish feelings that take away friends and family.
+Nakoruru is gentle and peaceful and most of the time she seems shy. She is also calm and maternal, because she used to take care of her sister. She uses to protect the weak and innocent, but sometimes she desires to be a normal girl showing selfish feelings that take away friends and family.
 
 ### **Ingame dialog:**
 **(CPU) Before Battle**
@@ -96,8 +96,8 @@ Nakoruru is gentle and peaceful and most of times she seems shy. She is also cal
 * Against my Hokkaido Hurricane attack, you didn't have a chance.
 
 **Win Quote (Fatal Finish)**
-Da* ring to strike a lady. Think it over in traction.
-
+* Daring to strike a lady. Think it over in traction.
+ 
 **Win Quote (Special Finish)**
 * With the mountain gods. Protecting me, I can't lose.
 
@@ -105,15 +105,15 @@ Da* ring to strike a lady. Think it over in traction.
 * Strength. Beauty. I am without equal in god's kingdom.
 
 **Final scene**
-* _Nakoruru:_ Thou foul despoiler of nature.  Thou just desserts.
-* _Nakoruru:_ That done, I return to fair Kamui Koran (not too shure on the last word).
+* _Nakoruru:_ Thou foul despoiler of nature!  Your just desserts.
+* _Nakoruru:_ That done, I return to fair Kamui-Kotan.
 
 
 ## Ukyo Tachibana, the merciless samurai heart-throe:
-This character is the representation of the main rival of the swordsman that Haohmaru represents, making the rivalry between the characters based in a real fact. Ukyo is a swordsman who loves Kei Odagiri, a noble, although he has a good impact in women he just loves Kei and fights for his love to prove him. This warrior is ill with tuberculosis and wants to dedicate his life to protect and court his loved one. When he knows that the Suprem Flower is located in Makai he decides to kill Amakusa and achieve the flower, then give it to Kei.
+This character is the representation of the main rival of the swordsman that Haohmaru represents, making the rivalry between the characters based in a real fact. Ukyo is a swordsman who loves Kei Odagiri, a noble, although he has a good impact in women, he just loves Kei and fights for his love to prove himself. This warrior is ill with tuberculosis and wants to dedicate his life to protect and court his loved one. When he knows that the Suprem Flower is located in Makai he decides to kill Amakusa and achieve the flower, then give it to Kei.
 
 ![](https://vignette.wikia.nocookie.net/snk/images/c/cc/Ukyo-sen.jpg/revision/latest/scale-to-width-down/230?cb=20170118221640&path-prefix=es)![](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/85f50e89990ff1617fc7c54f1af9a657b0cdc536/Personajes/ukyo.PNG?raw=true)
-_Samurai Shodown Sen._
+_Ukyo from Samurai Shodown Sen._
 
 He is a full representation of a romantic knight, sometimes he writes haiku before and after a battle to avoid the chaos of it.
 
@@ -146,16 +146,16 @@ He is a full representation of a romantic knight, sometimes he writes haiku befo
 * _Ukyo:_ !
 * _Woman:_ Sir Ukyo!  What a hunk!
 * _Kei Odagiri:_ What?  What are you doing here?
-* _Ukyo:_ To present you with these.
+* _Ukyo:_ To present you with this.
 
 
 ## Wan-Fu, demon king of the continents:
-This character is based on a warrior of the Sanada Ten Braves, a old Japanese group of ninjas. Wan-Fu is a rich character who is from a noble family from China. With his strategies and army he plans to domain all china. When this warrior hears that a group of powerful fighters is going to Japan he decides to go and recruit all of them and for that he fights each one and finally ends up killing Amakusa. Then he decides that no warrior in Japan is powerful enough to be recruited and he ends up going back to his country.
+This character is based on a warrior of the Sanada Ten Braves, an old Japanese group of ninjas. Wan-Fu is a rich character who is from a noble family from China. With his strategies and army he plans to domain all China. When this warrior hears that a group of powerful fighters is going to Japan, he decides to go and recruit all of them, and for that, he fights each one and finally ends up killing Amakusa. Then, he decides that no warrior in Japan is powerful enough to be recruited and he ends up going back to his country.
 
 ![](https://vignette.wikia.nocookie.net/snk/images/b/ba/Wanfu-sen.jpg/revision/latest/scale-to-width-down/230?cb=20170920075046&path-prefix=es)![](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/85f50e89990ff1617fc7c54f1af9a657b0cdc536/Personajes/wan%20fu.PNG?raw=true)
-_Samurai Shodown Sen._
+_Wan-Fu from Samurai Shodown Sen._
 
-Wan-Fu is a man that follows that action and wrath, he is impatient and reckless but in the end he is a good man. He is an ancient warrior who only sees respect in the courage of the battle.
+Wan-Fu is a man that follows the action and wrath, he is impatient and reckless but in the end he is a good man. He is an ancient warrior who only sees respect in the courage of the battle.
 
 ### **Ingame dialog:**
 **(CPU) Before Battle**
@@ -171,7 +171,7 @@ Wan-Fu is a man that follows that action and wrath, he is impatient and reckless
 * I'm more than you expect. Pal! And it's not just the weight.
 
 **Win Quote**
-Think of the glory. Cut me down and live forever in legend.
+* Think of the glory. Cut me down and live forever in legend.
 
 **Win Quote (Fatal Finish)**
 * I thought I was dead. But I think I'm Cleopatra, too.
@@ -192,12 +192,12 @@ Think of the glory. Cut me down and live forever in legend.
 * _Wan Fu:_ The fight was over.  Few people remember Wan Fu now."
 
 ## Tam Tam, the Incan avenger:
-He is the best warrior of his tribe called  Green Hell, the ancient ones in the tribe figured out that their magic stone “Palenke Stone” is missing and because of that the tribe is in agony to survive due the lack of the magic rock. So this warrior decides to recover the stone. This is the magic stone that Amakusa uses to create more demon power, Tam Tam must beat all the warriors in Japan and finally confront Amakusa. He end up killing Amakusa and getting back the Palenke Stone to his tribe.
+He is the best warrior of his tribe called  Green Hell, the ancient ones in the tribe figured out that their magic stone “Palenke Stone” is missing and because of that, the tribe is in agony to survive due to the lack of the magic rock. So this warrior decides to recover the stone. This is the magic stone that Amakusa uses to create more demon power, Tam Tam must beat all the warriors in Japan and finally confront Amakusa. He ends up killing Amakusa and getting back the Palenke Stone to his tribe.
 
 ![](https://vignette.wikia.nocookie.net/snk/images/2/26/Tamtam-samurai-shodown-6-tenka-artwork.jpg/revision/latest/scale-to-width-down/230?cb=20170920085134&path-prefix=es)![](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/85f50e89990ff1617fc7c54f1af9a657b0cdc536/Personajes/tamtam.PNG?raw=true)
-_Samurai Shodown VI._
+_Tam Tam from Samurai Shodown VI._
 
-Tam Tam is the best and most brave warrior of his tribe and he truly loves his people and home. He follows his father's steps to make him proud. He enjoys peace and tries to be always with his sister. He believes in his gods and try to make them happy.
+Tam Tam is the best and most brave warrior of his tribe and he truly loves his people and home. He follows his father's steps to make him proud. He enjoys peace and tries to be always with his sister. He believes in his gods and tries to make them happy.
 
 ### **Ingame dialog:**
 **(CPU) Before Battle**
@@ -230,13 +230,13 @@ Tam Tam is the best and most brave warrior of his tribe and he truly loves his p
 * _Tam Tam:_ Oh, well.  Now that things are back to normal, I guess I can get rid of this.
 
 ## Charlotte Christine Colde, the noble revolutionette:
-This character appearance is based in Oscar François de Jarjayes, this is character from the manga Versailles no Bara.
+This character appearance is based in Oscar François de Jarjayes, a character from the manga Versailles no Bara.
 Charlotte is a French noble who likes to get along with the plebeian. She hears about a number of catastrophes without reason and decides to investigate. She ends up fighting against Amakusa and killing him. Then she gets back to his land to help in the French Revolution.
 
 ![](https://vignette.wikia.nocookie.net/snk/images/a/a5/Charlotte-sen.jpg/revision/latest/scale-to-width-down/230?cb=20170129010228&path-prefix=es)![](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/85f50e89990ff1617fc7c54f1af9a657b0cdc536/Personajes/Captura.PNG?raw=true)
-_Samurai Shodown Sen._
+_Charlotte from Samurai Shodown Sen._
 
-Proud woman who seems to be a little masculine for her people, cause she talks like a soldier. Charlotte is gentle and kind with her mates and friends but is rude and rough in battle.
+Proud woman who seems to be a little masculine for her people because she talks like a soldier. Charlotte is gentle and kind with her mates and friends but is rude and rough in battle.
 
 ### **Ingame dialog:**
 **(CPU) Before Battle**
@@ -271,13 +271,13 @@ Proud woman who seems to be a little masculine for her people, cause she talks l
 * _Charlotte:_ We face the enemy.  Forward.
 
 ## Galford D. Weiler, the ninja knight without a cause:
-This character was inspired by the main character from the manga Doubutsu no Oisha-san who’s mate is a husky that helps in battle if its needed. 
-This lyncher was the son of a righteous sheriff who fought the against bandits all his life. When Galford’s father died to protect him from a bullet, asked the boy to be strong and that’s the reason why Galford became sailor and learned the Japanese ninja style of fighting. From the death of his father he brought with him the bullet that killed the sheriff until one day he decides to build a sword(the Justice Blade) with the metal of the bullet in it. From that moment Galford started fighting bandits and criminals and ended his training with Ayame, Hanzo’s master wife and there was when he met Earthquake. When he finally beats Amakusa in the final battle he decides to destroy the source of the power, the “Palenke Stone”, with that he breaks the spell of the resurrection that used the demon in Amakusa and finally he moves forward to male justice in the world with a new litter of dogs.
+This character was inspired by the main character from the manga Doubutsu no Oisha-san, whose mate is a husky that helps in battle if its needed. 
+This lyncher was the son of a righteous sheriff who fought against bandits all his life. When Galford’s father died to protect him from a bullet, he asked the boy to be strong and that’s the reason why Galford became sailor and learned the Japanese ninja style of fighting. From the death of his father, he brought with him the bullet that killed the sheriff until one day he decides to build a sword (the Justice Blade) with the metal of the bullet in it. From that moment, Galford started fighting bandits and criminals and ended his training with Ayame, the wife of Hanzo’s master, and there was when he met Earthquake. When he finally beats Amakusa in the final battle, he decides to destroy the source of the power, the “Palenke Stone”. With that, he breaks the spell of the resurrection that used the demon in Amakusa and finally he moves forward to male justice in the world with a new litter of dogs.
 
 ![Samurai Shodown Sen](https://vignette.wikia.nocookie.net/snk/images/0/0f/Galford-sen.jpg/revision/latest/scale-to-width-down/230?cb=20170817230607&path-prefix=es)![](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/85f50e89990ff1617fc7c54f1af9a657b0cdc536/Personajes/galford.PNG?raw=true)
-_Samurai Shodown Sen._
+_Galford from Samurai Shodown Sen._
 
-Unlike his serious face in battle Galford is a happy an optimistic person. He's the most cheerful ninja in the game. He follows a lot of American stereotypes in appearance, talk and personality. He has feelings for Nakoruru, but she seems to not like him that way.
+Unlike his serious face in battle, Galford is a happy an optimistic person. He's the most cheerful ninja in the game. He follows a lot of American stereotypes in appearance, talk and personality. He has feelings for Nakoruru, but she seems to not like him that way.
 
 ### **Ingame dialog:**
 **(CPU) Before Battle**
@@ -311,12 +311,12 @@ Unlike his serious face in battle Galford is a happy an optimistic person. He's 
 * _Galford:_ We': re history. Let's go Poppy.
 
 ## Kyoshiro Senryo, the kabuki master:
-Kyoshiro is a master of the strange art of fighting named kabuki, he is convinced that his fight is the most beautiful and majestic of all styles of fights. This is the reason why he decides to travel around the world showing and proving what he thinks. Finally when he beats Amakusa he uses the palace where Amakusa resides to teach and show the kabuki art of fighting.
+Kyoshiro is a master of the strange art of fighting named kabuki, he is convinced that his fight is the most beautiful and majestic of all styles of fights. This is the reason why he decides to travel around the world showing and proving what he thinks. Finally, when he beats Amakusa he uses the palace where Amakusa resided to teach and show the kabuki art of fighting.
 
 ![Samurai Shodown Sen](https://vignette.wikia.nocookie.net/snk/images/f/f0/Kyoshiro-sen.jpg/revision/latest/scale-to-width-down/230?cb=20170527231158&path-prefix=es)![](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/85f50e89990ff1617fc7c54f1af9a657b0cdc536/Personajes/kyoshiro.PNG?raw=true)
-_Samurai Shodown Sen._
+_Kyoshiro from Samurai Shodown Sen._
 
-Kyoshiro is an historical example of the rebel artist of his age. He looks for new ways of dance and is bored about the usual structure and looks forwards for the change and accepting the occidental ideals much more before that the people of his age. Kyoshiro is known by his daring charisma.
+Kyoshiro is an historical example of the rebel artist of his age. He looks for new ways of dance and is bored about the usual structure. He looks forwards for the change and accepting the occidental ideals much more before than the people of his age. Kyoshiro is known by his daring charisma.
 
 ### **Ingame dialog:**
 **(CPU) Before Battle**
@@ -349,11 +349,11 @@ Kyoshiro is an historical example of the rebel artist of his age. He looks for n
 * _Voice:_ Lords, Ladies, come hither.
 
 ## Earthquake, the Texan ninja anachronism:
-This big boy is a Texan who learns ninjutsu from the same trainer of Galford, but he leaves early because of his bad behaviour and rivalry with Galford. He is an enormous man who knows how to fight and that’s what makes him fast and difficult to defeat. Earthquake uses this in his favour and became a bandit, when he becomes aware about what Amakusa is doing he takes advantage of that to steal big treasures from Japan. In the final battle Earthquake beats Amakusa and command his band to take all the treasures from the palace.
+This big boy is a Texan who learns ninjutsu from the same trainer than Galford, but he leaves early because of his bad behaviour and rivalry with Galford. He is an enormous man who knows how to fight and that’s what makes him fast and difficult to defeat. Earthquake uses this in his favour and becomes a bandit, when he becomes aware about what Amakusa is doing, he takes advantage of that to steal big treasures from Japan. In the final battle, Earthquake beats Amakusa and commands his band to take all the treasures from the palace.
 
 ![SNK vs Capcom: SVC Chaos](https://vignette.wikia.nocookie.net/snk/images/1/17/Svc-earthquake.jpg/revision/latest/scale-to-width-down/230?cb=20170806231025&path-prefix=es)![](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/85f50e89990ff1617fc7c54f1af9a657b0cdc536/Personajes/earth.PNG?raw=true)
 
-_SNK vs Capcom: SVC Chaos._
+_Earthquake from SNK vs Capcom: SVC Chaos._
 
 Earthquake does not respect anybody but himself and some of his supporters. He follows his greed and love for the material things and luxuries. He is not known to be a clever fighter and usually uses insults versus his adversaries.
 
@@ -389,12 +389,12 @@ Earthquake does not respect anybody but himself and some of his supporters. He f
 * _Earthquake:_ Let's go, rogues.
 
 ## Hanzo Hattori, the ninja master of the shadows:
-The man who wears the mask is based in the historic character with the same name. Hanzo is a leader of the Tokugawa Ninja and is specialized in the assassination. He marries a ninja koga  named Kaege and has some children, one of them named Shinzo. Amakusa and Ambrosia use the body of Shinzo to complete the spell that allows Amakusa obtain all the demon’s power and that’s why Hanzo fights to save his son. When he defeats Amakusa the spell is broken but he does not save the life of his son. In front of that situation he decides to kill himself but the Tokugawa clan stops him and asks him to teach them his techniques, he finally accepts to train them.
+The man who wears the mask is based in the historic character with the same name. Hanzo is a leader of the Tokugawa Ninja and is specialized in the assassination. He marries a ninja koga named Kaege and has some children, one of them named Shinzo. Amakusa and Ambrosia use the body of Shinzo to complete the spell that allows Amakusa obtain all the demon’s power and that’s why Hanzo fights to save his son. When he defeats Amakusa the spell is broken but he does not save the life of his son. In front of that situation he decides to kill himself but the Tokugawa clan stops him and asks him to teach them his techniques, he finally accepts to train them.
 
 ![Samurai Shodown Sen](https://vignette.wikia.nocookie.net/snk/images/5/56/Hanzo-sen.jpg/revision/latest/scale-to-width-down/230?cb=20170820114119&path-prefix=es)![](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/85f50e89990ff1617fc7c54f1af9a657b0cdc536/Personajes/hanzo.PNG?raw=true)
-_Samurai Shodown Sen._
+_Hanzo from Samurai Shodown Sen._
 
-Hanzo is a serious and amenable man. Usually is seen laughing at his enemies and looking for the best warrior to challenge him.
+Hanzo is a serious and amenable man. Usually he is seen laughing at his enemies and looking for the best warrior to challenge him.
 
 ### **Ingame dialog:**
 **(CPU) Before Battle**
@@ -431,10 +431,10 @@ Hanzo is a serious and amenable man. Usually is seen laughing at his enemies and
 * _Ninja:_ Yeah!
 
 ## Jubei Yagyu, the emperor's secret servant:
-This ronin or samurai is a different interpretation of Yagyū Jūbei Mitsuyoshi. Like Hanzo, friend of him, he is from the clan of ninjas Tokugawa and teach there tha art of the sword. Then he wants to find a worthy enemy and that’s what he fights with the others warriors and finally Amakusa who ends up not being powerful enough. After the battle Hikyaku appears with a note that tells him that there is another mad warrior terrorizing a castle then he leaves the place looking for the defeat of this enemy.
+This ronin or samurai is a different interpretation of Yagyū Jūbei Mitsuyoshi. Like Hanzo, a friend of him, he is from the clan of ninjas Tokugawa and teach there the art of the sword. Then, wanting to find a worthy enemy, he fights with the others warriors and finally Amakusa who ends up not being powerful enough. After the battle, Hikyaku appears with a note that tells him that there is another mad warrior terrorizing a castle, then he leaves the place looking for the defeat of this enemy.
 
 ![Samurai Shodown Sen](https://vignette.wikia.nocookie.net/snk/images/9/97/Jubei_SS_Sen.jpg/revision/latest/scale-to-width-down/230?cb=20170114211510&path-prefix=es)![](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/85f50e89990ff1617fc7c54f1af9a657b0cdc536/Personajes/jubei.PNG?raw=true)
-_Samurai Shodown Sen._
+_Jubei from Samurai Shodown Sen._
 
 He's a rude and experimented warrior who's loyal to his shogunato from Tokugawa as a ronin. He enjoys seeing the potential of younger warriors and encourage them to be better than him some day. Unlike his friend Hanzo, Jubei is more happy and unworried out of the battle, he also enjoys peace and a good guffaw.
 
@@ -473,12 +473,12 @@ He's a rude and experimented warrior who's loyal to his shogunato from Tokugawa 
 * _Jubei:_ My legend begins a new chapter!
 
 ## Genan Shiranui, the taloned fiend:
- Genan belongs to a ninja clan that follows a dark path. He wants to develop his evil side and become more terrifying. For that he travels around Japan looking for warriors to kill, when he kills Amakusa he refuse to go back with the clan and continues traveling around Japan until is killed in a fight by a ninja warrior.
+ Genan belongs to a ninja clan that follows a dark path. He wants to develop his evil side and become more terrifying. For that, he travels around Japan looking for warriors to kill. When he kills Amakusa, he refuses to go back with the clan and continues traveling around Japan until he is killed in a fight with a ninja warrior.
 
 ![Samurai Shodown](https://vignette.wikia.nocookie.net/snk/images/3/3c/Genan-sstenka.png/revision/latest/scale-to-width-down/230?cb=20170815062601&path-prefix=es)![](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/85f50e89990ff1617fc7c54f1af9a657b0cdc536/Personajes/genan.PNG?raw=true)
-_Samurai Shodown VI._
+_Genan from Samurai Shodown VI._
 
-Genan is the typical confident but clumsy character in a saga, he declares himself as a king but really is from the bottom of the society. He's so violent and stupid to be feared and dangerous for the humanity but a strong hit or a powerful enemy will make him hide.  
+Genan is the typical confident but clumsy character in a saga, he declares himself as a king but really, he is from the bottom of the society. He's so violent and stupid in order to be feared and be considered dangerous for the humanity, but a strong hit or a powerful enemy will make him hide.  
 
 ### **Ingame dialog:**
 **(CPU) Before Battle**
@@ -515,12 +515,13 @@ Genan is the typical confident but clumsy character in a saga, he declares himse
 * _Black screen:_ 1858 - Gen-An Shiranui dies
 
 ## Shiro Tokisada Amakusa:
-this character represents the historical man with the same name. In the game Ambrosia uses the body of Shinzo, son of Hanzo, to resuscitate Amakusa. The will of Amakusa is to steal the Palenke Stone and bring with it Ambrosia to the world. The characters avoid that when they defeat him.
+This character represents the historical man with the same name. In the game, Ambrosia uses the body of Shinzo, son of Hanzo, to resuscitate Amakusa. The will of Amakusa is to steal the Palenke Stone and bring with it Ambrosia to the world. The characters avoid that when they defeat him.
 
 ![Samurai Shodown VI](https://vignette.wikia.nocookie.net/snk/images/2/28/Amakusa-btenka.png/revision/latest/scale-to-width-down/230?cb=20170813182058&path-prefix=es)
-_Samurai Shodown VI._
 
-Amakusa is a crazy and vengeful spirit. With Ambrosia's power is a weapon of destruction. When is free from Ambrosia's spell he returns to a kind and merciful soul. Amakusa is a narcissist and that's the reason that he traded with Ambrosia.
+_Amakusa from Samurai Shodown VI._
+
+Amakusa is a crazy and vengeful spirit. With Ambrosia's power is a weapon of destruction. When he is free from Ambrosia's spell he returns to a kind and merciful soul. Amakusa is a narcissist and that's the reason that he traded with Ambrosia.
 
 ### **Ingame dialog:**
 **(CPU) Before Battle**
@@ -548,7 +549,7 @@ Amakusa is a crazy and vengeful spirit. With Ambrosia's power is a weapon of des
 * Come, let me cure you of the disease called life.
 
 **Cinema 8**
-My power will bring you to your god.  Abayo! 
+* My power will bring you to your god.  Abayo! 
 
 **Cinema 9**
 * My religion says all men are equal.  Peasant!
@@ -572,15 +573,18 @@ My power will bring you to your god.  Abayo!
 This character is a mystery compared with all the others. We don’t know where he is from. He was forced to judge the battles between the warriors as a servant of Amakusa because his brothers where captured by the villain. When Amakusa is defeated he finally reunites with his family.
 
 ![Samurai Shodown VI](https://vignette.wikia.nocookie.net/snk/images/8/86/Kuroko-samurai-shodown-6-tenka-artwork.jpg/revision/latest/scale-to-width-down/230?cb=20170518201340&path-prefix=es)
-_Samurai Shodown VI._
+
+
+_Kuroko from Samurai Shodown VI._
 
 
 
 ## Hikyaku:
-This character is based in a archaic Japanese messenger. Hikyaku is a servant of the Tokugawa clan that often is ordered to bring messages to the allies. When he was working Amakusa kidnapped his sister Yuki and make him work throwing food, money and bombs in the field of a battle without making any favours to the warriors. When Jubei defeats Amakusa and saves Yuki, Hikyaku is free again and decides to help Jubei in every mission.
+This character is based in an archaic Japanese messenger. Hikyaku is a servant of the Tokugawa clan that often is ordered to bring messages to the allies. When he was working, Amakusa kidnapped his sister Yuki and made him work throwing food, money and bombs in the field of the battles without making any favours to the warriors. When Jubei defeats Amakusa and saves Yuki, Hikyaku is free again and decides to help Jubei in every mission.
 
 ![Samurai Shodown Game Boy Version](https://vignette.wikia.nocookie.net/snk/images/1/11/Hikyaku.jpg/revision/latest?cb=20170819002920&path-prefix=es)
-_Samurai Shodown Gameboy port._
+
+_Hikyaku from Samurai Shodown Gameboy port._
 
 ***
 
@@ -588,15 +592,15 @@ _Samurai Shodown Gameboy port._
 
 ![](https://upload.wikimedia.org/wikipedia/commons/c/ca/Neo-Geo-CD-Controller-FL.jpg)
 
-Like every other 2D fighting videogame Samurai Shodown have some basic controls or movements that you would be interested to learn if you want to beat your adversary. We can classify them in two categories: displacement move and fighting move.
+Like every other 2D fighting videogame, Samurai Shodown has some basic controls or movements that you would be interested to learn if you want to beat your adversary. We can classify them in two categories: displacement moves and fighting moves.
 
-To make one of the first we will use the control lever or joystick, you can control the character movement right to left, jump, crouch, etc. With these movements you can also use dash using the "BAKUFU BLITZ" shifting the joystick twice forward quickly or the "FLYING RETREAT" shifting backwards, you can also guard if you move your character back when the enemy is hitting you. You can run to an enemy to if you push twice the direction of a movement an keep the button pushed, if you make any strike when you are running you will charge against the enemy.
+To make one of the first group, we will use the control lever or joystick. You can control the character movement: go right or go left, jump, crouch, etc. With these movements you can also use dash using the "BAKUFU BLITZ" (shifting the joystick twice forward quickly) or the "FLYING RETREAT" (shifting backwards), you can also guard if you move your character back when the enemy is hitting you. You can run to an enemy too if you push twice the direction of a movement an keep the button pushed, if you make any strike when you are running you will charge against the enemy.
 
 ![](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Controls/dash.PNG?raw=true)
 
 Then, when we talk about the fighting movements we have two types of them:
-* Slash(or hit when you are unarmed): you can use a weak attack with your weapon if you push A, a strong attack pushing B or a much powerful attack with your weapon if you press the two buttons at the same time.
-* Kick: the kick attack will not hurt the enemy as much as a weapon attack but maybe you will want to use it if you are unarmed or your adversary is out of range for your weapon. Like the slash attack you can spot differents intensities in your kick, using C you make a weak attack, with D you can add a some intensity into your kick and finally if you want to throw a powerful attack you can use twice at the same time.
+* Slash (or hit when you are unarmed): you can use a weak attack with your weapon if you push A, a strong attack pushing B or a much powerful attack with your weapon if you press the two buttons at the same time.
+* Kick: the kick attack will not hurt the enemy as much as a weapon attack but maybe you will want to use it if you are unarmed or your adversary is out of range for your weapon. Like the slash attack you can spot differents intensities in your kick, using C you make a weak attack, with D you can add a some intensity into your kick and finally if you want to throw a powerful attack, you can use twice buttons at the same time.
 
 ![](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Controls/basic%20attacks.PNG?raw=true)
 
@@ -724,7 +728,7 @@ Every playable character has his own combos or super movements called "METHODS O
 ## Key:
 * **',';** the player must push the buttons one after the other.
 * **'/';** it does not matter which button push the player, you can make the movement with both options.
-* **'+';** the player will have the buttons at the same time.
+* **'+';** the player will have to push the buttons at the same time.
 
 
 ***
@@ -739,36 +743,40 @@ Before you start your gore adventure you will have to set the strength of the co
 * Arcade level: this level is an intermediate between HARD and NORMAL level. The difficulty will change between the adversaries.
 ## Mechanics and rules:
 ### Duelling:
-Each match consists of two duels. The first player to win the two duels will proceed to fight with the next fighter. If nobody dies or is defeated Kuroko, the judge will decide the victor. There are some rules to be respected:
+Each match consists of two duels. The first player to win the two duels will proceed to fight with the next fighter. If nobody dies or is defeated, Kuroko, the judge will decide the victor. There are some rules to be respected:
 * Lose all of your power or life, and you die. You also lose the duel.
 * If the battle doesn't end with some of the warriors losing their life or power, the one with more power left will be decided as victor by the judge.
 * If any of the above conditions are met the match will result as a tie. And the warriors will fight a third round.
 * If a victor is still unchosen after three rounds, a fourth round will be conducted. The result of this battle will determine the winner.
 
 **The Way of the Sword:**
-To become a master in the battles of Samurai Shodown you must control "THE WAY OF THE SWORD". The worth of these movements will depend in your speed to make it considering that these movements are a directly competition with your adversary, the fastest will be the winner. The first one you must know is called "LOCKING SWORDS" and it will happen when both of you hit your weapons simultaneously, when that occurs you will want to push that A button repeatedly as if your life depends on it because if you lose the locking you will be disarmed and at the adversary's mercy. If you lose your weapon you will be unarmed until you go and get back your weapon from the ground using any attack with A, B or twice at the same time and you will have to use the fists until this happens. But if you lose your sword don't worry, not everything is lost, you can use the "NO PAIN, NO PAIN" movement rushing an attack directly in the chest of your enemy at the same time he makes a slash to you, that way you will stop the weapon of your enemy and make a strong grip that will send your enemy to the ground. Be careful, if you use your sword too much in a round it will lose durability and will be less harmful, will be easier to catch by the adversary and use a "NO PAIN, NO PAIN" sprint too.
+To become a master in the battles of Samurai Shodown you must control "THE WAY OF THE SWORD". The worth of these movements will depend in your speed to make it considering that these movements are a directly competition with your adversary, the fastest will be the winner. The first one you must know is called "LOCKING SWORDS" and it will happen when both of you hit your weapons simultaneously, when that occurs, you will want to push the A button repeatedly as if your life depends on it because if you lose the locking you will be disarmed and be at the adversary's mercy. If you lose your weapon you will be unarmed until you go and get back your weapon from the ground using any attack with A, B or twice at the same time and you will have to use the fists until this happens. But if you lose your sword don't worry, not everything is lost, you can use the "NO PAIN, NO PAIN" movement rushing an attack directly in the chest of your enemy at the same time he makes a slash to you, that way you will stop the weapon of your enemy and make a strong grip that will send your enemy to the ground. Be careful, if you use your sword too much in a round it will lose durability and will be less harmful, will be easier to be caught by the adversary and use a "NO PAIN, NO PAIN" sprint too.
 
 ![](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Controls/locking%20swords.PNG?raw=true)![](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Controls/the%20no%20pain.PNG?raw=true)![](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Controls/no%20pain.PNG?raw=true)
 
 **The Rage Gauge:**
-When you receive a blow the POW bar will increment, this bar will indicate the level of your Rage gauge, when it begin to flash your character will anger reaching the full power. At this moments your attacks and "METHODS OF MAYHEM" will be their deadliest. On the other hand, during this time you will be so vulnerable so if your character is attacked, the damage he receives will be proportionally larger too.
+When you receive a blow the POW bar will increment, this bar will indicate the level of your Rage gauge, when it begins to flash, your character will anger reaching to his full power. At this moments, your attacks and "METHODS OF MAYHEM" will be their deadliest. On the other hand, during this time you will be vulnerable, so if your character is attacked, the damage he receives will be proportionally larger too.
 * The Rage gauge will rise differently in each character and this will continue for a limited time in the subsequent round.
 
 ![](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Level%20design/rage%20cause.PNG?raw=true)
 ### Bonus Stages:
 After some battles it's possible that a Bonus Stage appears, in them various straw dummies will be appearing and you will have to cut and destroy them with your weapon. They will be indicated with the arrow cursor. You'll have to be in a careful position to plan your slices to the closest fraction of a second to cut these dummies and rank up the game points.
+
+![](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Level%20design/bonus.PNG?raw=true)
+### 2-Player Competition:
 ### Round Bonuses:
 At the end of the match you will see all points made in that battle. There are some bonus points depending on the amount of: time, life and attack power of your character remaining after each battle.
 * POWER: the more power remaining, the more points you will receive.
-* TIME: bonus pints are determinate by the remaining time multiplied by 100.
+* TIME: bonus points are determinate by the remaining time multiplied by 100.
 * ATTACK POWER: number of times attacked/number of attacks.
 
 All money dropped by the enemy after being defeated in a duel or dropped by Hikyaku will be added too as a bonus if you pick it.
-![](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Level%20design/bonus.PNG?raw=true)
-### 2-Player Competition:
-You can also play against a friend if you press start on the unused control. A second player may also enter the game and will be allowed to pick character.
+
+You can also play against a friend if you press start on the unused control. A second player may also enter the game and will be allowed to pick a character.
 ### Resurrection-Continue Play:
-After being defeated a "continue" count will start, if you want to try again and continue playing press the button start before the count reach zero. If you are playing with a friend and you don't push the button before the count ends it will revert to computer play for the victor.
+After being defeated, a "continue" count will start. If you want to try again and continue playing press the button start before the count reaches zero. If you are playing with a friend and you don't push the button before the count ends it will revert to computer play for the victor.
+
+
 ![](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Level%20design/continue.PNG?raw=true)
 ## Items:
 During the battle, an archaic Japanese courier called Hikyaku will appear. Sometimes he will fail in his job and will drop some of his parcels in the middle of the battle. Some of this items will help you in battle if you pick them or they will hurt you if you don't avoid them. 
@@ -776,7 +784,7 @@ During the battle, an archaic Japanese courier called Hikyaku will appear. Somet
 ### Power Items: 
 Meat and more meat, these items will fall in different sizes and they will provide you with extra life that will be added in your power meter or health bar. 
 ### Bonus Items:
-Cash boxes, gold coins and small change. This type of item will add bonus points at the end of the match.
+Cash, boxes, gold coins and small change. This type of item will add bonus points at the end of the match.
 ### Ouch Items:
 Careful! The explosives and bombs will hurt you if they catch you, try to escape them and if you can't, use the GUARD to protect yourself.
 
