@@ -356,7 +356,7 @@
 
 ### Referee
 * [01- "Iza"](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Audio/Characters%20Sounds/Referee/Samurai%20Shodown%20-%20Referee%20-%2001.wav/)
-* [02 - "Gin Jon Hi"](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Audio/Characters%20Sounds/Referee/Samurai%20Shodown%20-%20Referee%20-%2002.wav/)
+* [02 - "Gin Jonni"](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Audio/Characters%20Sounds/Referee/Samurai%20Shodown%20-%20Referee%20-%2002.wav/)
 * [03 - "Sobe"](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Audio/Characters%20Sounds/Referee/Samurai%20Shodown%20-%20Referee%20-%2003.wav/)
 * [04 - "Cho Te Ensa Ahri"](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Audio/Characters%20Sounds/Referee/Samurai%20Shodown%20-%20Referee%20-%2004.wav/)
 * [05 - "Ippon"](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Audio/Characters%20Sounds/Referee/Samurai%20Shodown%20-%20Referee%20-%2005.wav/)
