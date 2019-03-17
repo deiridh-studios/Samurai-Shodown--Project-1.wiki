@@ -1,6 +1,7 @@
 # Welcome Page
 
 ## Images:
+* Gameplay of Samurai Shodown: https://i.ytimg.com/vi/kQlDpKla2u0/maxresdefault.jpg
 
 ***
 
