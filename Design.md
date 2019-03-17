@@ -33,7 +33,19 @@
        * [Hikyaku](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/wiki/Design#hikyaku)
 2. [Controls and Gameplay:](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/wiki/Design#controls-and-gameplay)
    * [Combos and advanced controls](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/wiki/Design#combos-and-characters-advanced-controls)
-       * [Key](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/wiki/Design#key)
+       * [Haohmaru](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/wiki/Design#haomaru-)
+       * [Nakoruru](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/wiki/Design#nakoruru-)
+       * [Ukyo](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/wiki/Design#ukyo-tachibana-)
+       * [Wan-Fu](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/wiki/Design#wan-fu-)
+       * [Tam Tam](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/wiki/Design#tam-tam-)
+       * [Charlotte](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/wiki/Design#charlotte-christine-colde-)
+       * [Galford](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/wiki/Design#galford-d-weiler-)
+       * [Kyoshiro](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/wiki/Design#kyoshiro-senryo-)
+       * [Earthquake](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/wiki/Design#earthquake-)
+       * [Hanzo](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/wiki/Design#hanzo-hattori-)
+       * [Jubei](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/wiki/Design#jubei-yagyu-)
+       * [Genan](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/wiki/Design#genan-shiranui-)
+            * [Key](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/wiki/Design#key)
 3. [Level Design:](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/wiki/Design#level-design)
    * [Difficulty](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/wiki/Design#difficulty)
    * [Mechanics and rules](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/wiki/Design#mechanics-and-rules)
@@ -46,6 +58,7 @@
        * [Power Items](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/wiki/Design#power-items)
        * [Bonus Items](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/wiki/Design#bonus-items)
        * [Ouch Items](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/wiki/Design#ouch-items)
+4. [References](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/wiki/Design#references)
 ***
 
 #  Narrative structure
@@ -826,3 +839,7 @@ Cash, boxes, gold coins and small change. This type of item will add bonus point
 Careful! The explosives and bombs will hurt you if they catch you, try to escape them and if you can't, use the GUARD to protect yourself.
 
 ![](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Level%20design/items.PNG?raw=true)
+***
+# References
+* [References of the text and links](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/wiki/References#design)
+* [Links of the images used](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/wiki/References#images-2)
