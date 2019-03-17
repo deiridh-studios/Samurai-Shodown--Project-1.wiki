@@ -16,9 +16,9 @@ The artist responsible for the characters designs and illustrations is Shiroi Ei
 
 # Concept art
 ### Nakoruru
-![](http://www.pentomedia.com/wp-uasers.php?getimage=aHR0cHM6Ly9zLW1lZGlhLWNhY2hlLWFrMC5waW5pbWcuY29tLzczNngvNDkvYjEvN2EvNDliMTdhYWI0N2I0NTNkODRiODgzYjgyNDZhMTFlMjguanBn)
+![](https://www.google.com/url?sa=i&source=images&cd=&cad=rja&uact=8&ved=2ahUKEwiJmOjAponhAhUOrxoKHRvMBxcQjRx6BAgBEAU&url=https%3A%2F%2Fsnk.fandom.com%2Fes%2Fwiki%2FNakoruru&psig=AOvVaw3hV756732a_AhXwW0V51-7&ust=1552916315323392)
 ### Haohmaru
-![](https://i.pinimg.com/736x/da/d3/c2/dad3c228a5f1fe4c3d0c89b67757e76d.jpg)
+![](https://vignette.wikia.nocookie.net/snk/images/f/fd/HAOHMARU_002.jpg/revision/latest?cb=20121029155909)
 ### Gen-an
 ![](https://vignette.wikia.nocookie.net/snk/images/3/3c/Genan-sstenka.png/revision/latest?cb=20080704190023)
 ### Galford
