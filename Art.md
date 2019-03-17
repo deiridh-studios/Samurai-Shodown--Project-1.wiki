@@ -161,6 +161,7 @@ The battle, takes place on the rock, the same place as Haohmaru stage, in Haohma
 The stage is exactly the same spot as Haohmaru stage, with mount fuji and some island on the back of the scene, and with and animations on the waves hitting the rocks.
 
 Check the stage:
+
 ![](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Art/Stages/Stages%20tilemap%20png/StageUkyo.png)
 
 ### Wan-fu stage. Seian.
@@ -186,6 +187,7 @@ The buildings and the wall on the background are completely destroyed and wrappe
 
 Check the stage:
 ![](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Art/Stages/Stages%20tilemap%20png/Samsho1_bg_amakusa1.png) (round 1)
+
 Check the stage:
 ![](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Art/Stages/Stages%20tilemap%20png/Shimabara_2Amakusa.png)(round 2)
 
