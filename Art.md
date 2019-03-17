@@ -22,7 +22,7 @@ The artist responsible for the characters designs and illustrations is Shiroi Ei
 ### Gen-an
 ![](https://vignette.wikia.nocookie.net/snk/images/3/3c/Genan-sstenka.png/revision/latest?cb=20080704190023)
 ### Galford
-![](https://i.pinimg.com/originals/6a/72/4a/6a724a48e3c3b2fdb4770b876d98de80.jpg)
+![](https://vignette.wikia.nocookie.net/snk/images/e/e0/Galford-1.jpg/revision/latest?cb=20080625194339)
 ### Ukyo
 ![](https://i.pinimg.com/originals/97/57/d8/9757d83f52fbb6865f9c865b25875217.jpg)
 ### Charlotte
