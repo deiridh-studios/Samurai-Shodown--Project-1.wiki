@@ -228,3 +228,4 @@ _Hikyaku vs Jubei in Samurai Shodown for Game Boy_
 # References
 * [References of the text and links](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/wiki/References#general-anlysis)
 * [Links of the images used](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/wiki/References#images-1)
+***
