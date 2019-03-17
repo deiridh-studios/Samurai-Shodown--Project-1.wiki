@@ -46,11 +46,14 @@ The artist responsible for the characters designs and illustrations is Shiroi Ei
 ![](https://http2.mlstatic.com/poster-exclusivo-game-samurai-shodown-neo-geo-30x42cm-D_NQ_NP_21246-MLB20207271220_122014-F.jpg)
 ![](https://upload.wikimedia.org/wikipedia/en/thumb/7/70/Samurai_Shodown_cover.jpg/220px-Samurai_Shodown_cover.jpg)
 ## Samurai Shodown graphic novel
-Samurai shodown has also mangas of its own, published in 1997.
+The manga takes place during the events of Samurai Shodown and before Samurai Shodown II. The graphic novel was produced by writer, Kyoichi Nanatsuki, and artist, Yuki Miyoshi. It was first published in Japan by Shogakukan in its Shounen Sunday magazine in July 1994.
 ![](https://images-na.ssl-images-amazon.com/images/I/51WK7EWFZNL._SX320_BO1,204,203,200_.jpg)
 ![](https://geekforcenetwork.files.wordpress.com/2013/11/samuraishodown3.jpg)
 ## Samurai shodown movie
 Samurai Shodown movie was released in 1994, based on the videogame story of the series, with all the fighters appearing on it.
+
+Movie sinopsin:
+"One hundred years after their deaths, six legendary holy warriors are reborn to seek justice against the former comrade who betrayed them into the hands of an evil god! The six warriors search the feudal province of Edo questing for the last Saint Soldier, Haohmaru, and their sworn nemesis Shirou Amakusa. Will the followers of the divine light triumph over the forces of darkness, or is history destined to repeat itself? Before their hundred-year journey has ended, six samurai will prove that the only thing stronger than their holy blades is the steel of their wills"
 
 ![](https://images-na.ssl-images-amazon.com/images/I/61EWAF2G11L._SY445_.jpg)
 ![](http://www.hardcoregaming101.net/wp-content/uploads/2018/12/animess1-05.jpg)
