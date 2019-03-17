@@ -4,9 +4,20 @@
 
 _Deiridh Studios Logo_
 
-![Samurai Shodown Logo](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Art/Samurai%20Shodown%20LOGO.PNG)
+***
+# Samurai Shodown
+Samurai Shodown is the first game of this series from SNK, released in 1993,  becoming really popular and a total success. It can be played in different platforms such as Neo Geo, Neo-Geo CD, SNES and Gameboy. 
 
-_Samurai Shodown Logo_
+It is a versus fighting game set in the late 18th century. Considered to be the first 2D weapons fighter, with a big variety of characters from around the world and with different stories behind them.
+
+The story of the game goes around Ambrosia, the god of darkness, who wants to spread chaos and revives Amakusa as a demon.
+Amakusa, then steals the “Palenque” stone from Green Hell to bring Ambrosia to the living world. So the objective of the game is, through a tournament,  defeat the most powerful fighters in the world in order to arrive to Amakusa and stop him before he achieves to revive Ambrosia who with all his power will rule the world.
+![Samurai Shodown Logo](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Art/Samurai%20Shodown%20LOGO.PNG)
+![](https://raw.githubusercontent.com/deiridh-studios/Samurai-Shodown--Project-1/master/Wiki%20files/Home/maxresdefault.jpg)
+
+
+
+
 
 
 ***
@@ -14,15 +25,6 @@ _Samurai Shodown Logo_
 # Members
 ![](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/31a76cad-3e66-4ea9-b328-1c6705cf5b31.jpg?raw=true)
 
-
-# Samurai Shodown
-Samurai Shodown is the first game of this series from SNK, released in 1993,  becoming really popular and a total success. It can be played in different platforms such as Neo Geo, Neo-Geo CD, SNES and gameboy. 
-
-It is a versus fighting game set in the late 18th century. Considered to be the first 2D weapons fighter, with a big variety of characters from around the world and with different stories behind them.
-
-The story of the game goes around Ambrosia, the god of darkness, who wants to spread chaos, and revives Amakusa as a demon.
-The game consists in use the “Palenque” stone from Green Hell to bring Ambrosia to the living world.So the objective of the game is , through a tournament,  defeating the most powerful fighters in the world and absorbing their energy to give it to Ambrosia to make her stronger and rule the world.
-![](http://www.gamereactor.es/media/61/samuraishodownmakes_1676153.jpg)
 _From left to right: Josep Sànchez, Arnau Falgueras, Roger Pérez and Marc Ramos_
 ### Marc Ramos Gomez
 * Responsability: Art
