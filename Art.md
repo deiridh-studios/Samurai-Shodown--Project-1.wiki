@@ -223,3 +223,7 @@ Check the UI and tutorial sprites [here](https://github.com/deiridh-studios/Samu
 Main title Samurai Shodown [sprites.](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/tree/master/Art/Intros/Spritesheet%20SamuraiShodown%20title)
 
 Intro Neo Geo SNK [sprites](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/tree/master/Art/Intros/Intro%20Neo%20Geo%20Sprite%20Sheet)
+
+### Additional Sprites from different endings.
+
+Check the sprites [here](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/tree/master/Art/Additional%20sprites%20(Endings))
