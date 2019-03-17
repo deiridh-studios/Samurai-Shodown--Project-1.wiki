@@ -26,7 +26,7 @@ The artist responsible for the characters designs and illustrations is Shiroi Ei
 ### Ukyo
 ![](https://vignette.wikia.nocookie.net/snk/images/d/d9/UKYO_TACHIBANA_001.jpg/revision/latest/scale-to-width-down/2000?cb=20121031181129)
 ### Charlotte
-![](http://www.fightersgeneration.com/nz3/character/ss6/charlotte-samurai-shodown-6-tenka-artwork.jpg)
+![](https://www.fightersgeneration.com/characters/charlotte-ss1-original.jpg)
 ### Kyoshiro Senryo
 ![](https://i.pinimg.com/originals/70/c3/d6/70c3d633e7938d8459950267309d6710.jpg)
 ### Tam tam
