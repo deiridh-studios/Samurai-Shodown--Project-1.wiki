@@ -80,7 +80,7 @@ Another game by SNK that was made before Samurai Shodown is [Art of Fighting](ht
 
 ![](https://raw.githubusercontent.com/deiridh-studios/Samurai-Shodown--Project-1/master/Wiki%20files/General%20Analysis/Similar%20games/artoffighting.png)![](https://raw.githubusercontent.com/deiridh-studios/Samurai-Shodown--Project-1/master/Wiki%20files/General%20Analysis/Similar%20games/samuraipowbattle.jpg)
 
-_Ryo vs Mr. Big in Art of fighting (left) & battle of Samurai Shodown (right)_
+_Ryo vs Mr. Big in Art of fighting (up) & battle of Samurai Shodown (down)_
 
 ***
 # Market positioning
