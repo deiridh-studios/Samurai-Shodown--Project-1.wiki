@@ -1,3 +1,12 @@
+# Page Content
+
+1. [Mood analysis](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/wiki/Art#mood-analysis)
+2. [Concept art](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/wiki/Art#concept-art)
+3. [Level art](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/wiki/Art#level-art)
+4. [Sprites](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/wiki/Art#sprites)
+5. [References]([References](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/wiki/Art#references)
+***
+
 # Mood analysis
 Samurai Shodown is a versus fighting game set in the 18th century Japan, The game runs across 1788, during the Sakoku or seclusion period of Japan, a period where Japan was isolated, nobody could get in or get out the country, and relationships with other country where limited. 
 ![](https://upload.wikimedia.org/wikipedia/commons/thumb/1/11/Tokugawa_Ieyasu2.JPG/1683px-Tokugawa_Ieyasu2.JPG)
@@ -17,6 +26,9 @@ The only character with a different style is Charlotte, who is from Paris and it
 ![](http://1.bp.blogspot.com/_2S3zBTjSXk4/R9AUhlIAFAI/AAAAAAAAARE/qT2aHGm6c3o/s400/esgrima+4.jpg)
 
 The artist responsible for the characters designs and illustrations is Shiroi Eiji. The artist  illustrations feature traditional Japanese calligraphy, based on the texts of the 18th century japan.
+
+***
+
 
 # Concept art
 ### Nakoruru
@@ -79,6 +91,9 @@ Samurai Shodown movie was released in 1994, based on the videogame story of the 
 
 ![](https://images-na.ssl-images-amazon.com/images/I/61EWAF2G11L._SY445_.jpg)
 ![](http://www.hardcoregaming101.net/wp-content/uploads/2018/12/animess1-05.jpg)
+
+
+***
 
 # Level art
 Each stage is based on characters homeland or a special place of the characters story.
@@ -226,6 +241,9 @@ There’s a little difference on the stage in Kyoshiro’s ending, the only diff
 
 ![](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Art/Stages/Stages%20tilemap%20png/AmakusaStage(kyoshiro%20ending).png)
 
+
+***
+
 # Sprites
 ##  Stage sprites
 Sprites of every character stage including the sprites of the objects that can be destroyed by the player during the fight.
@@ -260,6 +278,11 @@ Sprites of every character stage including the sprites of the objects that can b
 
 [Wan-Fu stage](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Art/Stages/Stage%20Sprite%20Sheet/Wan-Fu(China).png)
 
-## Characaters sprites
+## Characters sprites
 
 Check every character spritesheet [here](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/tree/master/Art/Characters%20SpriteSheet)
+
+***
+# References
+* [References of the text and links](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/wiki/References#art)
+* [Links of the images used](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/wiki/References#images-4)
