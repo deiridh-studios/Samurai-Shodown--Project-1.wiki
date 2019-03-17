@@ -9,6 +9,7 @@
 3. [Market positioning](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/wiki/General-Analysis#market-positioning)
 4. [Technical profile](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/wiki/General-Analysis#technical-profile)
 5. [History of the game](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/wiki/General-Analysis#history-of-the-game)
+6. [References](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/wiki/General-Analysis#references)
 ***
 # Genre
 [Samurai Shodown](https://snk.fandom.com/wiki/Samurai_Shodown) is a [fighting video game](https://gamicus.gamepedia.com/Fighting_video_games). To be more concrete, it is a [2D fighting video game](https://gamicus.gamepedia.com/2D_fighting_video_games), a sub-genre of the [versus fighting video games](https://gamicus.gamepedia.com/2D_fighting_video_games) (which it is at the same time a sub-genre of the fighting video games). Like all the 2D fighting games, Samurai Shodown consists in the player choosing one character of the game's cast and fight another character controlled by either the machine or another player. The main goal of the game is to beat the other fighter by using attacks, [combos](https://gamicus.gamepedia.com/Combo) or special attacks, by doing so, the rival's health bar will be drained until it is fully empty, when it will finish the round. Logically, the player will have to dodge and block the enemie's attacks to avoid the drain of his/her health bar. The fight usually finishes after one fighter has won two rounds.
@@ -224,3 +225,6 @@ Among the differences between versions (appart from the censor that most version
 _Hikyaku vs Jubei in Samurai Shodown for Game Boy_
 
 ***
+# References
+* [References of the text and links](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/wiki/References#general-anlysis)
+* [Links of the images used](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/wiki/References#images-1)
