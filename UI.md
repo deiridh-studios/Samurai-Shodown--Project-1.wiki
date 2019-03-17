@@ -8,7 +8,7 @@
    * [In game screens from boss](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/wiki/UI#in-game-screens-from-boss)
    * [Ending](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/wiki/UI#ending)
 2. [HUD Analysis](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/wiki/UI#hud-analysis)
-3. Spritesheet of all the UI elements
+3. [Spritesheet of all the UI elements](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/wiki/UI#spritesheet-of-all-the-ui-elements)
 ***
 
 # Workflow of menus
