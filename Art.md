@@ -4,7 +4,7 @@
 2. [Concept art](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/wiki/Art#concept-art)
 3. [Level art](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/wiki/Art#level-art)
 4. [Sprites](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/wiki/Art#sprites)
-5. [References]([References](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/wiki/Art#references)
+5. [References](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/wiki/Art#references)
 ***
 
 # Mood analysis
