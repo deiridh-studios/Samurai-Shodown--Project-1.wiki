@@ -41,7 +41,7 @@ The artist responsible for the characters designs and illustrations is Shiroi Ei
 ### Earthquake
 ![](https://pbs.twimg.com/media/CjO_AxqUYAAvH8x.jpg:large)
 ## Game manual
-
+The game manual shows us two playable characters of the game on  top, Haohmaru on the leftand Ukyo on the right , and below it shows us the main controls of the game, but it doensn't show how the special attacks work. Also explains what rage is.
 ![](https://www.arcade-museum.com/images/118/1181242157309.jpg)
 ## Promotional posters and covers
 Official posters and covers have both the same image of a realistic representation of haohmaru at sunset. The posters shows us some screenshots of the gameplay.
