@@ -41,8 +41,10 @@ The artist responsible for the characters designs and illustrations is Shiroi Ei
 ### Earthquake
 ![](https://pbs.twimg.com/media/CjO_AxqUYAAvH8x.jpg:large)
 ## Game manual
+
 ![](https://www.arcade-museum.com/images/118/1181242157309.jpg)
 ## Promotional posters and covers
+Official posters and covers have both the same image of a realistic representation of haohmaru at sunset. The posters shows us some screenshots of the gameplay.
 ![](https://http2.mlstatic.com/poster-exclusivo-game-samurai-shodown-neo-geo-30x42cm-D_NQ_NP_21246-MLB20207271220_122014-F.jpg)
 ![](https://upload.wikimedia.org/wikipedia/en/thumb/7/70/Samurai_Shodown_cover.jpg/220px-Samurai_Shodown_cover.jpg)
 ## Samurai Shodown graphic novel
