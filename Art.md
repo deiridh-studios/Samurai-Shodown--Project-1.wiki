@@ -2,8 +2,15 @@
 
 1. [Mood analysis](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/wiki/Art#mood-analysis)
 2. [Concept art](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/wiki/Art#concept-art)
+   * 
+   * 
+   * 
+   * 
+   * [Samurai Shodown movie](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/wiki/Art#samurai-shodown-movie)
 3. [Level art](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/wiki/Art#level-art)
 4. [Sprites](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/wiki/Art#sprites)
+   * [Stage sprites](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/wiki/Art#stage-sprites)
+   * [Characters sprites](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/wiki/Art#characters-sprites)
 5. [References](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/wiki/Art#references)
 ***
 
