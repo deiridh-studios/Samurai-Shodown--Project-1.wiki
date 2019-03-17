@@ -1,16 +1,19 @@
 # Mood analysis
-Samurai Shodown is a versus fighting game set in the 18th century Japan, The game runs across 1788, during the Sakoku or seclusion period of japan, a period where japan was isolated, nobody could get in or get out the country, and relationships with other country where limited. 
+Samurai Shodown is a versus fighting game set in the 18th century Japan, The game runs across 1788, during the Sakoku or seclusion period of Japan, a period where Japan was isolated, nobody could get in or get out the country, and relationships with other country where limited. 
 ![](https://upload.wikimedia.org/wikipedia/commons/thumb/1/11/Tokugawa_Ieyasu2.JPG/1683px-Tokugawa_Ieyasu2.JPG)
 The culture of the 18th century Japan is reflected on the different stages, representing buddhist temples, 18th century palaces or different locations inspired in spots of Japan.
 ![](https://cdn.wallpapersafari.com/85/54/VXdDra.jpg)
 About the characters, there are characters from different countries and the design and the clothes they’re wearing are based on the culture of the places they allegedly come from.
 
 The characters from Japan wear hakamas of different colors and styles along with different samurai accessories. But as a japanese character, Hanzo Hattori is the exception, he wears an Uwa-Obi, a type of belt worn by Samurais in feudal Japan.
+
 ![](http://www.angelfire.com/hi5/interactive_learning/Japan/feudal_system/samurai2.png)
+
 In the Cast, there’s a monster, Genan SHiranui, who comes from  Onigami isle, he is based in the Japanese culture monsters called Yokais.![](https://c-lj.gnst.jp/public/article/detail/a/00/00/a0000695/img/basic/a0000695_main.jpg?20181030144344)
 A couple more characters are from U.S.A but it’s art and clothes are inspired also in the japanese style of the 18th century.
 
 The only character with a different style is Charlotte, who is from Paris and it’s clothes are inspired by french armors.
+
 ![](http://1.bp.blogspot.com/_2S3zBTjSXk4/R9AUhlIAFAI/AAAAAAAAARE/qT2aHGm6c3o/s400/esgrima+4.jpg)
 
 The artist responsible for the characters designs and illustrations is Shiroi Eiji. The artist  illustrations feature traditional Japanese calligraphy, based on the texts of the 18th century japan.
