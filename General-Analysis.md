@@ -184,7 +184,7 @@ _Tomoku Fukui_
 
 _Norio Tate_
 
-Samurai Shodown originally was planned as an action game which had a lot of monsters, however, after realizing that a fighting game with distinct Japanese characters would sell more, they changed the concept (being [Genan](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/wiki/Design#characters) the only character who was reused as a character). After that, they also created foreign characters and stages to interest a global and wider audience. The rage gauge (or Pow bar) was integrated after a fight in Street Fighter which Adachi lost, after being so frustrated, the team though of putting that rage of losing into the game.
+Samurai Shodown originally was planned as an action game which had a lot of monsters, however, after realizing that a fighting game with distinct Japanese characters would sell more, they changed the concept (being [Genan](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/wiki/Design#genan-shiranui-the-taloned-fiend) the only character who was reused as a character). After that, they also created foreign characters and stages to interest a global and wider audience. The rage gauge (or Pow bar) was integrated after a fight in Street Fighter which Adachi lost, after being so frustrated, the team though of putting that rage of losing into the game.
 
 ![](https://raw.githubusercontent.com/deiridh-studios/Samurai-Shodown--Project-1/master/Wiki%20files/General%20Analysis/History%20of%20the%20game/genan.png)
 
