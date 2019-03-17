@@ -24,7 +24,7 @@ The artist responsible for the characters designs and illustrations is Shiroi Ei
 ### Galford
 ![](https://vignette.wikia.nocookie.net/snk/images/e/e0/Galford-1.jpg/revision/latest?cb=20080625194339)
 ### Ukyo
-![](https://i.pinimg.com/originals/97/57/d8/9757d83f52fbb6865f9c865b25875217.jpg)
+![](https://vignette.wikia.nocookie.net/snk/images/d/d9/UKYO_TACHIBANA_001.jpg/revision/latest/scale-to-width-down/2000?cb=20121031181129)
 ### Charlotte
 ![](http://www.fightersgeneration.com/nz3/character/ss6/charlotte-samurai-shodown-6-tenka-artwork.jpg)
 ### Kyoshiro Senryo
