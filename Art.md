@@ -51,9 +51,11 @@ He is a serious man, who feels superior to his enemies. Hanzo wears a ninja blac
 ### Wan-fu
  He is an old-fashioned warrior. He wears white shorts and no t-shirt with a buddhist black necklace.
 ![](https://i.pinimg.com/originals/29/c0/e6/29c0e6a87217c0188699433c79b8aee2.jpg)
+Wan Fu from Samurai Shodown Sen.
 ### Jubei
 Jubei wears a green long hakama with a green jacket on, he wears a patch on his left eye.
 ![](https://i.pinimg.com/originals/89/1c/b5/891cb575e5878dc1e5b347b54e8f8473.jpg)
+Jubei from Samurai Shodown Sen.
 ### Earthquake
 He is a big fat man. He wears a pink vest and pink pants. He also has blue wristbands. He has red tattoos in his face and arms, that represent flames.
 ![](https://pbs.twimg.com/media/CjO_AxqUYAAvH8x.jpg:large)
