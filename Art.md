@@ -71,7 +71,7 @@ The manga takes place during the events of Samurai Shodown and before Samurai Sh
 ## Samurai shodown movie
 Samurai Shodown movie was released in 1994, based on the videogame story of the series, with all the fighters appearing on it.
 
-Movie sinopsin:
+Movie sinopsis:
 "One hundred years after their deaths, six legendary holy warriors are reborn to seek justice against the former comrade who betrayed them into the hands of an evil god! The six warriors search the feudal province of Edo questing for the last Saint Soldier, Haohmaru, and their sworn nemesis Shirou Amakusa. Will the followers of the divine light triumph over the forces of darkness, or is history destined to repeat itself? Before their hundred-year journey has ended, six samurai will prove that the only thing stronger than their holy blades is the steel of their wills"
 
 ![](https://images-na.ssl-images-amazon.com/images/I/61EWAF2G11L._SY445_.jpg)
